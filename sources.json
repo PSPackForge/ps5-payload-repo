@@ -185,6 +185,15 @@
       "icon_key": "387c4fe438ad456bcd112eedac8fdddec2709eae319865c3f45b0cdd67d01ad6"
     },
     {
+      "id": "ps5-discord-ng",
+      "name": "ps5-discord-ng",
+      "source": "https://github.com/geodox/ps5-discord-ng",
+      "category": "Networking & Servers",
+      "asset_pattern": "^ps5-discord-ng\\.elf$",
+      "description": "Native Discord Game Base voice chat and Go Live streaming (up to 4K60) on jailbroken PS5 with no PSN required (FW 11.00-13.60)",
+      "icon_key": "0fa1d61fee19d5e98c4fa19a102dbb91d660dd3f103056e18709b061d07a11b8"
+    },
+    {
       "id": "websrv",
       "name": "websrv",
       "source": "https://github.com/ps5-payload-dev/websrv",
