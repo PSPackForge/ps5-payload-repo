@@ -3,6 +3,21 @@
   "icons_url": "icons.json",
   "payloads": [
     {
+      "id": "ps5-discord-ng",
+      "name": "ps5-discord-ng",
+      "filename": "ps5-discord-ng_1.0.2.elf",
+      "url": "https://github.com/enyutech/ps5-payload-repo/releases/download/payloads-mirror/ps5-discord-ng_1.0.2.elf",
+      "version": "1.0.2",
+      "last_update": "2026-12-15",
+      "checksum": "e5aeeb7e2f1e002667a0fd8bb003bd9250d01f23e516bb89473dda7319176c2b",
+      "category": "Networking & Servers",
+      "description": "Native Discord Game Base voice chat and Go Live streaming (up to 4K60) on jailbroken PS5 with no PSN required (FW 11.00-13.60)",
+      "author": "geodox",
+      "source": "https://github.com/geodox/ps5-discord-ng/releases",
+      "source_direct": "https://github.com/geodox/ps5-discord-ng/releases/download/1.0.2/ps5-discord-ng.elf",
+      "icon_key": "0fa1d61fee19d5e98c4fa19a102dbb91d660dd3f103056e18709b061d07a11b8"
+    },
+    {
       "id": "ps5upload",
       "name": "ps5upload",
       "filename": "ps5upload_v13.1.38.elf",

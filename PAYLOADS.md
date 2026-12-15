@@ -3,12 +3,13 @@
 > **Auto-generated file:** Maintained automatically by `scripts/sync_payloads.py` and `.github/workflows/sync.yml`.
 > Stays strictly in sync with [`sources.json`](./sources.json) and [`payloads.json`](./payloads.json) whenever upstream releases update or watched sources change.
 
-**Total Watched Payloads:** 32
+**Total Watched Payloads:** 33
 
 ## Summary Table
 
 | Payload | Version | Description | Last Updated | Source | Direct Download |
 | :--- | :--- | :--- | :--- | :--- | :--- |
+| **ps5-discord-ng** | `1.0.2` | Native Discord Game Base voice chat and Go Live streaming (up to 4K60) on jailbroken PS5 with no PSN required (FW 11.00-13.60) | `2026-12-15` | [Source](https://github.com/geodox/ps5-discord-ng/releases) | [Download `.elf`](https://github.com/enyutech/ps5-payload-repo/releases/download/payloads-mirror/ps5-discord-ng_1.0.2.elf) |
 | **ps5upload** | `v13.1.38` | Fast, reliable transfers from your computer or phone to your PS5 (requires companion app) | `2026-12-14` | [Source](https://github.com/phantomptr/ps5upload/releases) | [Download `.elf`](https://github.com/enyutech/ps5-payload-repo/releases/download/payloads-mirror/ps5upload_v13.1.38.elf) |
 | **PS5 Dump Forge** | `v0.6.4` | Converts and edits PS5 game dumps (folders, exFAT, FPKG, archives) with a web UI on port 8095 | `2026-12-12` | [Source](https://github.com/quer3q/ps5-dump-forge/releases) | [Download `.elf`](https://github.com/enyutech/ps5-payload-repo/releases/download/payloads-mirror/ps5-dump-forge_v0.6.4.elf) |
 | **PS5 Web File Manager** | `v1.16` | PS5 file manager with HTTP web UI (port 8888) for copying dumps, uploading/downloading files, and launching payloads | `2026-12-09` | [Source](https://github.com/owendswang/ps5-web-file-manager/releases) | [Download `.elf`](https://github.com/enyutech/ps5-payload-repo/releases/download/payloads-mirror/ps5-web-file-manager_v1.16.elf) |
@@ -207,6 +208,20 @@ Lets you sideload system libraries into PS5 games
 - **Upstream Release Asset:** https://github.com/BestPig/BackPork/releases/download/0.1/ps5-backpork.elf
 
 ### Networking & Servers
+
+#### ps5-discord-ng (`1.0.2`)
+
+Native Discord Game Base voice chat and Go Live streaming (up to 4K60) on jailbroken PS5 with no PSN required (FW 11.00-13.60)
+
+- **Payload ID:** `ps5-discord-ng`
+- **Author:** `geodox`
+- **Version:** `1.0.2`
+- **Last Updated:** `2026-12-15`
+- **Mirrored Filename:** `ps5-discord-ng_1.0.2.elf`
+- **SHA-256 Checksum:** `e5aeeb7e2f1e002667a0fd8bb003bd9250d01f23e516bb89473dda7319176c2b`
+- **Source Repository:** https://github.com/geodox/ps5-discord-ng/releases
+- **Direct Download (Mirror):** https://github.com/enyutech/ps5-payload-repo/releases/download/payloads-mirror/ps5-discord-ng_1.0.2.elf
+- **Upstream Release Asset:** https://github.com/geodox/ps5-discord-ng/releases/download/1.0.2/ps5-discord-ng.elf
 
 #### ps5upload (`v13.1.38`)
 
