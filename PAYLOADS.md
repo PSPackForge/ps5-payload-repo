@@ -9,6 +9,7 @@
 
 | Payload | Version | Description | Last Updated | Source | Direct Download |
 | :--- | :--- | :--- | :--- | :--- | :--- |
+| **PrefBar** | `v0.4.0` | On-screen performance overlay: FPS, CPU/GPU usage, temperatures, fan speed, and memory | `2026-12-16` | [Source](https://github.com/X1NONs/PrefBar/releases) | [Download `.elf`](https://github.com/enyutech/ps5-payload-repo/releases/download/payloads-mirror/prefbar_v0.4.0.elf) |
 | **ps5-discord-ng** | `1.0.2` | Native Discord Game Base voice chat and Go Live streaming (up to 4K60) on jailbroken PS5 with no PSN required (FW 11.00-13.60) | `2026-12-15` | [Source](https://github.com/geodox/ps5-discord-ng/releases) | [Download `.elf`](https://github.com/enyutech/ps5-payload-repo/releases/download/payloads-mirror/ps5-discord-ng_1.0.2.elf) |
 | **ps5upload** | `v13.1.38` | Fast, reliable transfers from your computer or phone to your PS5 (requires companion app) | `2026-12-14` | [Source](https://github.com/phantomptr/ps5upload/releases) | [Download `.elf`](https://github.com/enyutech/ps5-payload-repo/releases/download/payloads-mirror/ps5upload_v13.1.38.elf) |
 | **PS5 Dump Forge** | `v0.6.4` | Converts and edits PS5 game dumps (folders, exFAT, FPKG, archives) with a web UI on port 8095 | `2026-12-12` | [Source](https://github.com/quer3q/ps5-dump-forge/releases) | [Download `.elf`](https://github.com/enyutech/ps5-payload-repo/releases/download/payloads-mirror/ps5-dump-forge_v0.6.4.elf) |
@@ -24,7 +25,6 @@
 | **RecompStore** | `v3.0.0` | Homebrew app store for jailbroken PS5: installs and updates recompiled game ports, emulators, apps, and tools | `2026-11-30` | [Source](https://github.com/elripalda/RecompStore/releases) | [Download `.elf`](https://github.com/enyutech/ps5-payload-repo/releases/download/payloads-mirror/recompstore_v3.0.0.elf) |
 | **PS5SX2 Installer** | `vk-285-355` | Installer and auto-updater payload for PS5SX2 (native Vulkan PCSX2 port for PS5) | `2026-11-29` | [Source](https://github.com/Swordpdf/PS5SX2/releases) | [Download `.elf`](https://github.com/enyutech/ps5-payload-repo/releases/download/payloads-mirror/ps5sx2-installer_vk-285-355.elf) |
 | **PS5SX2 Helper** | `vk-285-355` | Runtime helper payload for PS5SX2 (native Vulkan PCSX2 port); pair with PS5SX2 Installer in Autoload | `2026-11-29` | [Source](https://github.com/Swordpdf/PS5SX2/releases) | [Download `.elf`](https://github.com/enyutech/ps5-payload-repo/releases/download/payloads-mirror/ps5sx2-helper_vk-285-355.elf) |
-| **PrefBar** | `v0.3.1` | On-screen performance overlay: FPS, CPU/GPU usage, temperatures, fan speed, and memory | `2026-11-24` | [Source](https://github.com/X1NONs/PrefBar/releases) | [Download `.elf`](https://github.com/enyutech/ps5-payload-repo/releases/download/payloads-mirror/prefbar_v0.3.1.elf) |
 | **NoUpdate** | `v1.0.0` | Removes 'Update Required' launch restrictions across installed PS5 games automatically | `2026-11-22` | [Source](https://github.com/zerodayofficial/NoUpdate/releases) | [Download `.elf`](https://github.com/enyutech/ps5-payload-repo/releases/download/payloads-mirror/noupdate_v1.0.0.elf) |
 | **elfldr** | `v0.28` | An ELF loader for jailbroken PS5s that accepts payloads on port 9021 | `2026-11-19` | [Source](https://github.com/ps5-payload-dev/elfldr/releases) | [Download `.elf`](https://github.com/enyutech/ps5-payload-repo/releases/download/payloads-mirror/elfldr_v0.28.elf) |
 | **Transmission PS5** | `0.4` | The Transmission BitTorrent client as a homebrew payload for jailbroken PS5 | `2026-11-11` | [Source](https://github.com/freefelt/Transmission-PS5/releases) | [Download `.elf`](https://github.com/enyutech/ps5-payload-repo/releases/download/payloads-mirror/transmission-ps5_0.4.elf) |
@@ -367,6 +367,20 @@ Dumps PS5 games and apps from pfsmnt to USB storage with a web UI (port 8081), b
 
 ### Monitoring & Debugging
 
+#### PrefBar (`v0.4.0`)
+
+On-screen performance overlay: FPS, CPU/GPU usage, temperatures, fan speed, and memory
+
+- **Payload ID:** `prefbar`
+- **Author:** `X1NONs`
+- **Version:** `v0.4.0`
+- **Last Updated:** `2026-12-16`
+- **Mirrored Filename:** `prefbar_v0.4.0.elf`
+- **SHA-256 Checksum:** `908113b94f2411b258e691b66094ab8e5678021f998f459a5f24498285a4efd4`
+- **Source Repository:** https://github.com/X1NONs/PrefBar/releases
+- **Direct Download (Mirror):** https://github.com/enyutech/ps5-payload-repo/releases/download/payloads-mirror/prefbar_v0.4.0.elf
+- **Upstream Release Asset:** https://github.com/X1NONs/PrefBar/releases/download/v0.4.0/Prefbar_V0.4.0.elf
+
 #### PS5 Medic (`v0.6.3`)
 
 System check-up, plain-language diagnosis, and safe repair app with backup and undo for jailbroken PS5
@@ -380,20 +394,6 @@ System check-up, plain-language diagnosis, and safe repair app with backup and u
 - **Source Repository:** https://github.com/strongt1me/ps5-medic-ui-tool/releases
 - **Direct Download (Mirror):** https://github.com/enyutech/ps5-payload-repo/releases/download/payloads-mirror/ps5-medic_v0.6.3.elf
 - **Upstream Release Asset:** https://github.com/strongt1me/ps5-medic-ui-tool/releases/download/v0.6.3/ps5medic-launcher.elf
-
-#### PrefBar (`v0.3.1`)
-
-On-screen performance overlay: FPS, CPU/GPU usage, temperatures, fan speed, and memory
-
-- **Payload ID:** `prefbar`
-- **Author:** `X1NONs`
-- **Version:** `v0.3.1`
-- **Last Updated:** `2026-11-24`
-- **Mirrored Filename:** `prefbar_v0.3.1.elf`
-- **SHA-256 Checksum:** `b876836d4597e28e519ae6bc80df0eeceefde2e8648491c66d4983a779dff134`
-- **Source Repository:** https://github.com/X1NONs/PrefBar/releases
-- **Direct Download (Mirror):** https://github.com/enyutech/ps5-payload-repo/releases/download/payloads-mirror/prefbar_v0.3.1.elf
-- **Upstream Release Asset:** https://github.com/X1NONs/PrefBar/releases/download/v0.3.1/Prefbar_V0.3.1.elf
 
 #### PS5 Thermal Doctor (`v0.2.3`)
 

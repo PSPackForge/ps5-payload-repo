@@ -3,6 +3,21 @@
   "icons_url": "icons.json",
   "payloads": [
     {
+      "id": "prefbar",
+      "name": "PrefBar",
+      "filename": "prefbar_v0.4.0.elf",
+      "url": "https://github.com/enyutech/ps5-payload-repo/releases/download/payloads-mirror/prefbar_v0.4.0.elf",
+      "version": "v0.4.0",
+      "last_update": "2026-12-16",
+      "checksum": "908113b94f2411b258e691b66094ab8e5678021f998f459a5f24498285a4efd4",
+      "category": "Monitoring & Debugging",
+      "description": "On-screen performance overlay: FPS, CPU/GPU usage, temperatures, fan speed, and memory",
+      "author": "X1NONs",
+      "source": "https://github.com/X1NONs/PrefBar/releases",
+      "source_direct": "https://github.com/X1NONs/PrefBar/releases/download/v0.4.0/Prefbar_V0.4.0.elf",
+      "icon_key": "ce6f33eff9c54e5dbf7cd2955d2dc48b2f772666f04e07a73ed010244bb7c36a"
+    },
+    {
       "id": "ps5-discord-ng",
       "name": "ps5-discord-ng",
       "filename": "ps5-discord-ng_1.0.2.elf",
@@ -227,21 +242,6 @@
       "source": "https://github.com/Swordpdf/PS5SX2/releases",
       "source_direct": "https://github.com/Swordpdf/PS5SX2/releases/download/vk-285-355/PS5SXHelper.elf",
       "icon_key": "abb4cac5bdf6aa6f1fdbec710a251398705cc2d4282eb1324ec48d4ef2d3171b"
-    },
-    {
-      "id": "prefbar",
-      "name": "PrefBar",
-      "filename": "prefbar_v0.3.1.elf",
-      "url": "https://github.com/enyutech/ps5-payload-repo/releases/download/payloads-mirror/prefbar_v0.3.1.elf",
-      "version": "v0.3.1",
-      "last_update": "2026-11-24",
-      "checksum": "b876836d4597e28e519ae6bc80df0eeceefde2e8648491c66d4983a779dff134",
-      "category": "Monitoring & Debugging",
-      "description": "On-screen performance overlay: FPS, CPU/GPU usage, temperatures, fan speed, and memory",
-      "author": "X1NONs",
-      "source": "https://github.com/X1NONs/PrefBar/releases",
-      "source_direct": "https://github.com/X1NONs/PrefBar/releases/download/v0.3.1/Prefbar_V0.3.1.elf",
-      "icon_key": "ce6f33eff9c54e5dbf7cd2955d2dc48b2f772666f04e07a73ed010244bb7c36a"
     },
     {
       "id": "noupdate",
