@@ -3,6 +3,21 @@
   "icons_url": "icons.json",
   "payloads": [
     {
+      "id": "ps5-web-file-manager",
+      "name": "PS5 Web File Manager",
+      "filename": "ps5-web-file-manager_v1.17.elf",
+      "url": "https://github.com/enyutech/ps5-payload-repo/releases/download/payloads-mirror/ps5-web-file-manager_v1.17.elf",
+      "version": "v1.17",
+      "last_update": "2026-12-16",
+      "checksum": "0f15a7c4599b95f9e587ed72453b05dec117187dd6f2724c913d58050f2b0b06",
+      "category": "Files & Saves",
+      "description": "PS5 file manager with HTTP web UI (port 8888) for copying dumps, uploading/downloading files, and launching payloads",
+      "author": "owendswang",
+      "source": "https://github.com/owendswang/ps5-web-file-manager/releases",
+      "source_direct": "https://github.com/owendswang/ps5-web-file-manager/releases/download/v1.17/web-file-mgr-v1.17.elf",
+      "icon_key": "8c8475732c5d4a3dc8b3d45769f438be2c20c0930e7f47341694ad0ca118123a"
+    },
+    {
       "id": "prefbar",
       "name": "PrefBar",
       "filename": "prefbar_v0.4.0.elf",
@@ -16,6 +31,36 @@
       "source": "https://github.com/X1NONs/PrefBar/releases",
       "source_direct": "https://github.com/X1NONs/PrefBar/releases/download/v0.4.0/Prefbar_V0.4.0.elf",
       "icon_key": "ce6f33eff9c54e5dbf7cd2955d2dc48b2f772666f04e07a73ed010244bb7c36a"
+    },
+    {
+      "id": "kstuff-ng",
+      "name": "kstuff-ng",
+      "filename": "kstuff-ng_v1.05.elf",
+      "url": "https://github.com/enyutech/ps5-payload-repo/releases/download/payloads-mirror/kstuff-ng_v1.05.elf",
+      "version": "v1.05",
+      "last_update": "2026-12-16",
+      "checksum": "9eaf97eb17fe570ae8d30d553ff4b980252304ee06826070a5c565245e20bdcf",
+      "category": "System & Jailbreak",
+      "description": "Next-generation kstuff payload for jailbroken PS5 consoles (FW 1.00-13.60)",
+      "author": "EchoStretch",
+      "source": "https://github.com/EchoStretch/kstuff-ng/releases",
+      "source_direct": "https://github.com/EchoStretch/kstuff-ng/releases/download/v1.05/kstuff.elf",
+      "icon_key": "bfb17e40ad9e638c1eaae93bc8d9a336dab35fd51eaeb7251f122e0b1fd53f8b"
+    },
+    {
+      "id": "ftpsrv",
+      "name": "ftpsrv",
+      "filename": "ftpsrv_v0.23.elf",
+      "url": "https://github.com/enyutech/ps5-payload-repo/releases/download/payloads-mirror/ftpsrv_v0.23.elf",
+      "version": "v0.23",
+      "last_update": "2026-12-16",
+      "checksum": "93a20d6279e41af4a3d7c5d19edfa7954711a30e6dee921f7a33f3e447ef2ab9",
+      "category": "Networking & Servers",
+      "description": "An FTP server payload for jailbroken PS5s",
+      "author": "ps5-payload-dev",
+      "source": "https://github.com/ps5-payload-dev/ftpsrv/releases",
+      "source_direct": "https://github.com/ps5-payload-dev/ftpsrv/releases/download/v0.23/ftpsrv-ps5.elf",
+      "icon_key": "7065761edeac9695ac2e858fc7f9f0f63470488f2686f3f859eb4bf29a6f674d"
     },
     {
       "id": "ps5-discord-ng",
@@ -62,21 +107,6 @@
       "source_direct": "https://github.com/quer3q/ps5-dump-forge/releases/download/v0.6.4/ps5-dump-forge-0.6.4-ps5.elf",
       "details_url": "https://github.com/quer3q/ps5-dump-forge#readme",
       "icon_key": "0ea6c1a0418e62e455df3e1210508dcb9e817d4ffeb1036adb3fb018ba02e8a0"
-    },
-    {
-      "id": "ps5-web-file-manager",
-      "name": "PS5 Web File Manager",
-      "filename": "ps5-web-file-manager_v1.16.elf",
-      "url": "https://github.com/enyutech/ps5-payload-repo/releases/download/payloads-mirror/ps5-web-file-manager_v1.16.elf",
-      "version": "v1.16",
-      "last_update": "2026-12-09",
-      "checksum": "ffbcb33767ff746a6a756b2b2835b27b08e58678b054cab6f46fcb0769f15471",
-      "category": "Files & Saves",
-      "description": "PS5 file manager with HTTP web UI (port 8888) for copying dumps, uploading/downloading files, and launching payloads",
-      "author": "owendswang",
-      "source": "https://github.com/owendswang/ps5-web-file-manager/releases",
-      "source_direct": "https://github.com/owendswang/ps5-web-file-manager/releases/download/v1.16/web-file-mgr-v1.16.elf",
-      "icon_key": "8c8475732c5d4a3dc8b3d45769f438be2c20c0930e7f47341694ad0ca118123a"
     },
     {
       "id": "ps5-sync-clock-auto",
@@ -152,21 +182,6 @@
       "source": "https://github.com/consolecenterstudio/ps5-backup-center/releases",
       "source_direct": "https://github.com/consolecenterstudio/ps5-backup-center/releases/download/v3.3.0/ps5-backup-center-3.3.0-engine.elf",
       "icon_key": "e70483803eb8b915e201500661c062c23c2bd87d7036a892024ef3910484c2ba"
-    },
-    {
-      "id": "kstuff-ng",
-      "name": "kstuff-ng",
-      "filename": "kstuff-ng_v1.04.elf",
-      "url": "https://github.com/enyutech/ps5-payload-repo/releases/download/payloads-mirror/kstuff-ng_v1.04.elf",
-      "version": "v1.04",
-      "last_update": "2026-12-04",
-      "checksum": "e026e08c000faba8a9efc22e37380f689f4978133ed2bfaff7f2f7d863bb0d00",
-      "category": "System & Jailbreak",
-      "description": "Next-generation kstuff payload for jailbroken PS5 consoles (FW 1.00-13.60)",
-      "author": "EchoStretch",
-      "source": "https://github.com/EchoStretch/kstuff-ng/releases",
-      "source_direct": "https://github.com/EchoStretch/kstuff-ng/releases/download/v1.04/kstuff.elf",
-      "icon_key": "bfb17e40ad9e638c1eaae93bc8d9a336dab35fd51eaeb7251f122e0b1fd53f8b"
     },
     {
       "id": "ps5-tailscale",
@@ -302,21 +317,6 @@
       "source": "https://github.com/drakmor/ShadowMountPlus/releases",
       "source_direct": "https://github.com/drakmor/ShadowMountPlus/releases/download/1.7beta12/shadowmountplus.elf",
       "icon_key": "2d83b692b57d424d0165cad9be37d9e0abe47a17dca0d7c6b9c05c30c4a0ab90"
-    },
-    {
-      "id": "ftpsrv",
-      "name": "ftpsrv",
-      "filename": "ftpsrv_v0.22.elf",
-      "url": "https://github.com/enyutech/ps5-payload-repo/releases/download/payloads-mirror/ftpsrv_v0.22.elf",
-      "version": "v0.22",
-      "last_update": "2026-11-08",
-      "checksum": "41148c2c1cad1ea9e7cfde03e389fa918e3338e896d06167346de09adbdc8757",
-      "category": "Networking & Servers",
-      "description": "An FTP server payload for jailbroken PS5s",
-      "author": "ps5-payload-dev",
-      "source": "https://github.com/ps5-payload-dev/ftpsrv/releases",
-      "source_direct": "https://github.com/ps5-payload-dev/ftpsrv/releases/download/v0.22/ftpsrv-ps5.elf",
-      "icon_key": "7065761edeac9695ac2e858fc7f9f0f63470488f2686f3f859eb4bf29a6f674d"
     },
     {
       "id": "ps5-thermal-doctor",

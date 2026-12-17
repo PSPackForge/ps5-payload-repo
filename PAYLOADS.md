@@ -9,17 +9,18 @@
 
 | Payload | Version | Description | Last Updated | Source | Direct Download |
 | :--- | :--- | :--- | :--- | :--- | :--- |
+| **PS5 Web File Manager** | `v1.17` | PS5 file manager with HTTP web UI (port 8888) for copying dumps, uploading/downloading files, and launching payloads | `2026-12-16` | [Source](https://github.com/owendswang/ps5-web-file-manager/releases) | [Download `.elf`](https://github.com/enyutech/ps5-payload-repo/releases/download/payloads-mirror/ps5-web-file-manager_v1.17.elf) |
 | **PrefBar** | `v0.4.0` | On-screen performance overlay: FPS, CPU/GPU usage, temperatures, fan speed, and memory | `2026-12-16` | [Source](https://github.com/X1NONs/PrefBar/releases) | [Download `.elf`](https://github.com/enyutech/ps5-payload-repo/releases/download/payloads-mirror/prefbar_v0.4.0.elf) |
+| **kstuff-ng** | `v1.05` | Next-generation kstuff payload for jailbroken PS5 consoles (FW 1.00-13.60) | `2026-12-16` | [Source](https://github.com/EchoStretch/kstuff-ng/releases) | [Download `.elf`](https://github.com/enyutech/ps5-payload-repo/releases/download/payloads-mirror/kstuff-ng_v1.05.elf) |
+| **ftpsrv** | `v0.23` | An FTP server payload for jailbroken PS5s | `2026-12-16` | [Source](https://github.com/ps5-payload-dev/ftpsrv/releases) | [Download `.elf`](https://github.com/enyutech/ps5-payload-repo/releases/download/payloads-mirror/ftpsrv_v0.23.elf) |
 | **ps5-discord-ng** | `1.0.2` | Native Discord Game Base voice chat and Go Live streaming (up to 4K60) on jailbroken PS5 with no PSN required (FW 11.00-13.60) | `2026-12-15` | [Source](https://github.com/geodox/ps5-discord-ng/releases) | [Download `.elf`](https://github.com/enyutech/ps5-payload-repo/releases/download/payloads-mirror/ps5-discord-ng_1.0.2.elf) |
 | **ps5upload** | `v13.1.38` | Fast, reliable transfers from your computer or phone to your PS5 (requires companion app) | `2026-12-14` | [Source](https://github.com/phantomptr/ps5upload/releases) | [Download `.elf`](https://github.com/enyutech/ps5-payload-repo/releases/download/payloads-mirror/ps5upload_v13.1.38.elf) |
 | **PS5 Dump Forge** | `v0.6.4` | Converts and edits PS5 game dumps (folders, exFAT, FPKG, archives) with a web UI on port 8095 | `2026-12-12` | [Source](https://github.com/quer3q/ps5-dump-forge/releases) | [Download `.elf`](https://github.com/enyutech/ps5-payload-repo/releases/download/payloads-mirror/ps5-dump-forge_v0.6.4.elf) |
-| **PS5 Web File Manager** | `v1.16` | PS5 file manager with HTTP web UI (port 8888) for copying dumps, uploading/downloading files, and launching payloads | `2026-12-09` | [Source](https://github.com/owendswang/ps5-web-file-manager/releases) | [Download `.elf`](https://github.com/enyutech/ps5-payload-repo/releases/download/payloads-mirror/ps5-web-file-manager_v1.16.elf) |
 | **PS5 Sync Clock (Auto)** | `v1.0.2` | Background daemon that automatically syncs the PS5 system clock via NTP at startup and after rest mode | `2026-12-08` | [Source](https://github.com/Zubastic/PS5-Sync-Clock/releases) | [Download `.elf`](https://github.com/enyutech/ps5-payload-repo/releases/download/payloads-mirror/ps5-sync-clock-auto_v1.0.2.elf) |
 | **PS5 Sync Clock** | `v1.0.2` | Web UI (port 5915) for manual NTP system clock sync and SRTC diagnostics on PS5 consoles with dead CMOS batteries | `2026-12-08` | [Source](https://github.com/Zubastic/PS5-Sync-Clock/releases) | [Download `.elf`](https://github.com/enyutech/ps5-payload-repo/releases/download/payloads-mirror/ps5-sync-clock_v1.0.2.elf) |
 | **PS5SX3 Installer (Fast)** | `TB24.1` | Speed-optimized build installer and auto-updater for PS5SX3 (RPCS3 PS3 emulator for PS5), compiled for higher performance; tracks the fast update channel | `2026-12-06` | [Source](https://ps5sx3-updates.ps5sx2.workers.dev/latest-fast.json) | [Download `.elf`](https://github.com/enyutech/ps5-payload-repo/releases/download/payloads-mirror/ps5sx3-installer-fast_TB24.1.elf) |
 | **PS5SX3 Installer** | `TB24.1` | Standard build installer and auto-updater for PS5SX3 (RPCS3 PS3 emulator for PS5); run to install or switch back from the Fast build | `2026-12-06` | [Source](https://ps5sx3-updates.ps5sx2.workers.dev/latest.json) | [Download `.elf`](https://github.com/enyutech/ps5-payload-repo/releases/download/payloads-mirror/ps5sx3-installer_TB24.1.elf) |
 | **PS5 Backup Center** | `v3.3.0` | Back up, compare, sync, and install PS5 games, saves, apps, and DLC across PS5s, USB, NAS, and browser | `2026-12-05` | [Source](https://github.com/consolecenterstudio/ps5-backup-center/releases) | [Download `.elf`](https://github.com/enyutech/ps5-payload-repo/releases/download/payloads-mirror/ps5-backup-center_v3.3.0.elf) |
-| **kstuff-ng** | `v1.04` | Next-generation kstuff payload for jailbroken PS5 consoles (FW 1.00-13.60) | `2026-12-04` | [Source](https://github.com/EchoStretch/kstuff-ng/releases) | [Download `.elf`](https://github.com/enyutech/ps5-payload-repo/releases/download/payloads-mirror/kstuff-ng_v1.04.elf) |
 | **Tailscale** | `v0.7.6` | Tailscale for jailbroken PS5: reach your console over your tailnet for Remote Play or Moonlight/Sunshine | `2026-12-02` | [Source](https://github.com/holdmysocks/ps5-tailscale/releases) | [Download `.elf`](https://github.com/enyutech/ps5-payload-repo/releases/download/payloads-mirror/ps5-tailscale_v0.7.6.elf) |
 | **PS5 Medic** | `v0.6.3` | System check-up, plain-language diagnosis, and safe repair app with backup and undo for jailbroken PS5 | `2026-12-01` | [Source](https://github.com/strongt1me/ps5-medic-ui-tool/releases) | [Download `.elf`](https://github.com/enyutech/ps5-payload-repo/releases/download/payloads-mirror/ps5-medic_v0.6.3.elf) |
 | **RecompStore** | `v3.0.0` | Homebrew app store for jailbroken PS5: installs and updates recompiled game ports, emulators, apps, and tools | `2026-11-30` | [Source](https://github.com/elripalda/RecompStore/releases) | [Download `.elf`](https://github.com/enyutech/ps5-payload-repo/releases/download/payloads-mirror/recompstore_v3.0.0.elf) |
@@ -29,7 +30,6 @@
 | **elfldr** | `v0.28` | An ELF loader for jailbroken PS5s that accepts payloads on port 9021 | `2026-11-19` | [Source](https://github.com/ps5-payload-dev/elfldr/releases) | [Download `.elf`](https://github.com/enyutech/ps5-payload-repo/releases/download/payloads-mirror/elfldr_v0.28.elf) |
 | **Transmission PS5** | `0.4` | The Transmission BitTorrent client as a homebrew payload for jailbroken PS5 | `2026-11-11` | [Source](https://github.com/freefelt/Transmission-PS5/releases) | [Download `.elf`](https://github.com/enyutech/ps5-payload-repo/releases/download/payloads-mirror/transmission-ps5_0.4.elf) |
 | **ShadowMountPlus** | `1.7beta12` | Automated background auto-mounter for PS5 game backups from internal or external storage | `2026-11-08` | [Source](https://github.com/drakmor/ShadowMountPlus/releases) | [Download `.elf`](https://github.com/enyutech/ps5-payload-repo/releases/download/payloads-mirror/shadowmountplus_1.7beta12.elf) |
-| **ftpsrv** | `v0.22` | An FTP server payload for jailbroken PS5s | `2026-11-08` | [Source](https://github.com/ps5-payload-dev/ftpsrv/releases) | [Download `.elf`](https://github.com/enyutech/ps5-payload-repo/releases/download/payloads-mirror/ftpsrv_v0.22.elf) |
 | **PS5 Thermal Doctor** | `v0.2.3` | Background cooling health monitor comparing fan speed, temperature, and power against console baseline | `2026-11-07` | [Source](https://github.com/Jlozde/PS5-Thermal-Doctor/releases) | [Download `.elf`](https://github.com/enyutech/ps5-payload-repo/releases/download/payloads-mirror/ps5-thermal-doctor_v0.2.3.elf) |
 | **PS5 Themes (Stop)** | `v1.80` | Cleanly stops the PS5 Themes overlay daemon and restores the stock PS5 home screen | `2026-10-30` | [Source](https://github.com/Blaze414/ps5-theme/releases) | [Download `.elf`](https://github.com/enyutech/ps5-payload-repo/releases/download/payloads-mirror/ps5-theme-stop_v1.80.elf) |
 | **PS5 Themes** | `v1.80` | Custom read-only home-screen themes (backgrounds, icons, sounds, fonts, and home music) with web UI | `2026-10-30` | [Source](https://github.com/Blaze414/ps5-theme/releases) | [Download `.elf`](https://github.com/enyutech/ps5-payload-repo/releases/download/payloads-mirror/ps5-theme_v1.80.elf) |
@@ -49,19 +49,19 @@
 
 ### System & Jailbreak
 
-#### kstuff-ng (`v1.04`)
+#### kstuff-ng (`v1.05`)
 
 Next-generation kstuff payload for jailbroken PS5 consoles (FW 1.00-13.60)
 
 - **Payload ID:** `kstuff-ng`
 - **Author:** `EchoStretch`
-- **Version:** `v1.04`
-- **Last Updated:** `2026-12-04`
-- **Mirrored Filename:** `kstuff-ng_v1.04.elf`
-- **SHA-256 Checksum:** `e026e08c000faba8a9efc22e37380f689f4978133ed2bfaff7f2f7d863bb0d00`
+- **Version:** `v1.05`
+- **Last Updated:** `2026-12-16`
+- **Mirrored Filename:** `kstuff-ng_v1.05.elf`
+- **SHA-256 Checksum:** `9eaf97eb17fe570ae8d30d553ff4b980252304ee06826070a5c565245e20bdcf`
 - **Source Repository:** https://github.com/EchoStretch/kstuff-ng/releases
-- **Direct Download (Mirror):** https://github.com/enyutech/ps5-payload-repo/releases/download/payloads-mirror/kstuff-ng_v1.04.elf
-- **Upstream Release Asset:** https://github.com/EchoStretch/kstuff-ng/releases/download/v1.04/kstuff.elf
+- **Direct Download (Mirror):** https://github.com/enyutech/ps5-payload-repo/releases/download/payloads-mirror/kstuff-ng_v1.05.elf
+- **Upstream Release Asset:** https://github.com/EchoStretch/kstuff-ng/releases/download/v1.05/kstuff.elf
 
 ### Loaders
 
@@ -209,6 +209,20 @@ Lets you sideload system libraries into PS5 games
 
 ### Networking & Servers
 
+#### ftpsrv (`v0.23`)
+
+An FTP server payload for jailbroken PS5s
+
+- **Payload ID:** `ftpsrv`
+- **Author:** `ps5-payload-dev`
+- **Version:** `v0.23`
+- **Last Updated:** `2026-12-16`
+- **Mirrored Filename:** `ftpsrv_v0.23.elf`
+- **SHA-256 Checksum:** `93a20d6279e41af4a3d7c5d19edfa7954711a30e6dee921f7a33f3e447ef2ab9`
+- **Source Repository:** https://github.com/ps5-payload-dev/ftpsrv/releases
+- **Direct Download (Mirror):** https://github.com/enyutech/ps5-payload-repo/releases/download/payloads-mirror/ftpsrv_v0.23.elf
+- **Upstream Release Asset:** https://github.com/ps5-payload-dev/ftpsrv/releases/download/v0.23/ftpsrv-ps5.elf
+
 #### ps5-discord-ng (`1.0.2`)
 
 Native Discord Game Base voice chat and Go Live streaming (up to 4K60) on jailbroken PS5 with no PSN required (FW 11.00-13.60)
@@ -265,20 +279,6 @@ The Transmission BitTorrent client as a homebrew payload for jailbroken PS5
 - **Direct Download (Mirror):** https://github.com/enyutech/ps5-payload-repo/releases/download/payloads-mirror/transmission-ps5_0.4.elf
 - **Upstream Release Asset:** https://github.com/freefelt/Transmission-PS5/releases/download/0.4/Transmission-0.4.elf
 
-#### ftpsrv (`v0.22`)
-
-An FTP server payload for jailbroken PS5s
-
-- **Payload ID:** `ftpsrv`
-- **Author:** `ps5-payload-dev`
-- **Version:** `v0.22`
-- **Last Updated:** `2026-11-08`
-- **Mirrored Filename:** `ftpsrv_v0.22.elf`
-- **SHA-256 Checksum:** `41148c2c1cad1ea9e7cfde03e389fa918e3338e896d06167346de09adbdc8757`
-- **Source Repository:** https://github.com/ps5-payload-dev/ftpsrv/releases
-- **Direct Download (Mirror):** https://github.com/enyutech/ps5-payload-repo/releases/download/payloads-mirror/ftpsrv_v0.22.elf
-- **Upstream Release Asset:** https://github.com/ps5-payload-dev/ftpsrv/releases/download/v0.22/ftpsrv-ps5.elf
-
 #### PS5 Discord RPC (`v2`)
 
 Console-native Discord Rich Presence & Voice Chat daemon with web dashboard (port 6767)
@@ -323,19 +323,19 @@ A web server for jailbroken PS5s that accepts connections on port 8080
 
 ### Files & Saves
 
-#### PS5 Web File Manager (`v1.16`)
+#### PS5 Web File Manager (`v1.17`)
 
 PS5 file manager with HTTP web UI (port 8888) for copying dumps, uploading/downloading files, and launching payloads
 
 - **Payload ID:** `ps5-web-file-manager`
 - **Author:** `owendswang`
-- **Version:** `v1.16`
-- **Last Updated:** `2026-12-09`
-- **Mirrored Filename:** `ps5-web-file-manager_v1.16.elf`
-- **SHA-256 Checksum:** `ffbcb33767ff746a6a756b2b2835b27b08e58678b054cab6f46fcb0769f15471`
+- **Version:** `v1.17`
+- **Last Updated:** `2026-12-16`
+- **Mirrored Filename:** `ps5-web-file-manager_v1.17.elf`
+- **SHA-256 Checksum:** `0f15a7c4599b95f9e587ed72453b05dec117187dd6f2724c913d58050f2b0b06`
 - **Source Repository:** https://github.com/owendswang/ps5-web-file-manager/releases
-- **Direct Download (Mirror):** https://github.com/enyutech/ps5-payload-repo/releases/download/payloads-mirror/ps5-web-file-manager_v1.16.elf
-- **Upstream Release Asset:** https://github.com/owendswang/ps5-web-file-manager/releases/download/v1.16/web-file-mgr-v1.16.elf
+- **Direct Download (Mirror):** https://github.com/enyutech/ps5-payload-repo/releases/download/payloads-mirror/ps5-web-file-manager_v1.17.elf
+- **Upstream Release Asset:** https://github.com/owendswang/ps5-web-file-manager/releases/download/v1.17/web-file-mgr-v1.17.elf
 
 #### PS5 Backup Center (`v3.3.0`)
 
