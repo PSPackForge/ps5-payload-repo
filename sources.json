@@ -120,6 +120,15 @@
       "icon_key": "dfde01f3d9e5bcdd4588db68fe304252a73693b8839e95fb856580288e24ee46"
     },
     {
+      "id": "gt7patcher",
+      "name": "GT7Patcher",
+      "source": "https://github.com/jimnastic89/gt7patcher",
+      "category": "Games",
+      "asset_pattern": "^gt7patcher\\.elf$",
+      "description": "Runtime patcher for Gran Turismo 7 (PPSA01317 01.710.000) on PS5 with offline mode, DLC unlock, credit editor, and web UI on port 7210",
+      "icon_key": "c7436fb5ca20cfdf8f8b54afd523c44c6d634c744613fff5ae3f340ec96089cf"
+    },
+    {
       "id": "ps-play",
       "name": "PS Play",
       "source": "https://github.com/MounirHero/PS-Play",
