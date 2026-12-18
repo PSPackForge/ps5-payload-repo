@@ -3,21 +3,6 @@
   "icons_url": "icons.json",
   "payloads": [
     {
-      "id": "pspackforge-helper",
-      "name": "PSPackForge-Helper",
-      "filename": "PSPackForge-Helper_v0.2.0.elf",
-      "url": "https://github.com/enyutech/ps5-payload-repo/releases/download/payloads-mirror/PSPackForge-Helper_v0.2.0.elf",
-      "version": "v0.2.0",
-      "last_update": "2026-12-18",
-      "checksum": "7b65e418c111b521e3e209dd9154f45a9497eece832434b1877b31da13b058dc",
-      "category": "Networking & Servers",
-      "description": "PSPackForge companion daemon (port 7773) for HTTP Range Stream & Install, instant on-console Delete/Copy, and SHA-256 verification",
-      "author": "Enyutech LLC",
-      "source": "https://pspackforge.com",
-      "source_direct": "https://github.com/enyutech/ps5-payload-repo/releases/download/payloads-mirror/PSPackForge-Helper_v0.2.0.elf",
-      "icon_key": "4d20980fc581658ef861a19f6769a5cc8503cce930995e09382dcb743f940936"
-    },
-    {
       "id": "ps5upload",
       "name": "ps5upload",
       "filename": "ps5upload_v13.1.42.elf",
@@ -35,16 +20,16 @@
     {
       "id": "ps5-discord-ng",
       "name": "ps5-discord-ng",
-      "filename": "ps5-discord-ng_1.0.3.elf",
-      "url": "https://github.com/enyutech/ps5-payload-repo/releases/download/payloads-mirror/ps5-discord-ng_1.0.3.elf",
-      "version": "1.0.3",
+      "filename": "ps5-discord-ng_1.0.4.elf",
+      "url": "https://github.com/enyutech/ps5-payload-repo/releases/download/payloads-mirror/ps5-discord-ng_1.0.4.elf",
+      "version": "1.0.4",
       "last_update": "2026-12-18",
-      "checksum": "9745c544206b573013b759794b7eb3eecc419db51b1a3352b644c0f84141e44c",
+      "checksum": "b4b6d5862331e8ef89419d35c1b4e651c6d0c20e66040b82a9b892275617047f",
       "category": "Networking & Servers",
       "description": "Native Discord Game Base voice chat and Go Live streaming (up to 4K60) on jailbroken PS5 with no PSN required (FW 11.00-13.60)",
       "author": "geodox",
       "source": "https://github.com/geodox/ps5-discord-ng/releases",
-      "source_direct": "https://github.com/geodox/ps5-discord-ng/releases/download/1.0.3/ps5-discord-ng.elf",
+      "source_direct": "https://github.com/geodox/ps5-discord-ng/releases/download/1.0.4/ps5-discord-ng.elf",
       "icon_key": "0fa1d61fee19d5e98c4fa19a102dbb91d660dd3f103056e18709b061d07a11b8"
     },
     {

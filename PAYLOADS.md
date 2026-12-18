@@ -10,7 +10,7 @@
 | Payload | Version | Description | Last Updated | Source | Direct Download |
 | :--- | :--- | :--- | :--- | :--- | :--- |
 | **ps5upload** | `v13.1.42` | Fast, reliable transfers from your computer or phone to your PS5 (requires companion app) | `2026-12-18` | [Source](https://github.com/phantomptr/ps5upload/releases) | [Download `.elf`](https://github.com/enyutech/ps5-payload-repo/releases/download/payloads-mirror/ps5upload_v13.1.42.elf) |
-| **ps5-discord-ng** | `1.0.3` | Native Discord Game Base voice chat and Go Live streaming (up to 4K60) on jailbroken PS5 with no PSN required (FW 11.00-13.60) | `2026-12-18` | [Source](https://github.com/geodox/ps5-discord-ng/releases) | [Download `.elf`](https://github.com/enyutech/ps5-payload-repo/releases/download/payloads-mirror/ps5-discord-ng_1.0.3.elf) |
+| **ps5-discord-ng** | `1.0.4` | Native Discord Game Base voice chat and Go Live streaming (up to 4K60) on jailbroken PS5 with no PSN required (FW 11.00-13.60) | `2026-12-18` | [Source](https://github.com/geodox/ps5-discord-ng/releases) | [Download `.elf`](https://github.com/enyutech/ps5-payload-repo/releases/download/payloads-mirror/ps5-discord-ng_1.0.4.elf) |
 | **PS5 Themes (Stop)** | `v2.05` | Cleanly stops the PS5 Themes overlay daemon and restores the stock PS5 home screen | `2026-12-17` | [Source](https://github.com/Blaze414/ps5-theme/releases) | [Download `.elf`](https://github.com/enyutech/ps5-payload-repo/releases/download/payloads-mirror/ps5-theme-stop_v2.05.elf) |
 | **PS5 Themes** | `v2.05` | Custom read-only home-screen themes (backgrounds, icons, sounds, fonts, and home music) with web UI | `2026-12-17` | [Source](https://github.com/Blaze414/ps5-theme/releases) | [Download `.elf`](https://github.com/enyutech/ps5-payload-repo/releases/download/payloads-mirror/ps5-theme_v2.05.elf) |
 | **PS5 Medic** | `v0.6.4` | System check-up, plain-language diagnosis, and safe repair app with backup and undo for jailbroken PS5 | `2026-12-17` | [Source](https://github.com/strongt1me/ps5-medic-ui-tool/releases) | [Download `.elf`](https://github.com/enyutech/ps5-payload-repo/releases/download/payloads-mirror/ps5-medic_v0.6.4.elf) |
@@ -238,19 +238,19 @@ Fast, reliable transfers from your computer or phone to your PS5 (requires compa
 - **Direct Download (Mirror):** https://github.com/enyutech/ps5-payload-repo/releases/download/payloads-mirror/ps5upload_v13.1.42.elf
 - **Upstream Release Asset:** https://github.com/phantomptr/ps5upload/releases/download/v13.1.42/ps5upload-13.1.42.elf
 
-#### ps5-discord-ng (`1.0.3`)
+#### ps5-discord-ng (`1.0.4`)
 
 Native Discord Game Base voice chat and Go Live streaming (up to 4K60) on jailbroken PS5 with no PSN required (FW 11.00-13.60)
 
 - **Payload ID:** `ps5-discord-ng`
 - **Author:** `geodox`
-- **Version:** `1.0.3`
+- **Version:** `1.0.4`
 - **Last Updated:** `2026-12-18`
-- **Mirrored Filename:** `ps5-discord-ng_1.0.3.elf`
-- **SHA-256 Checksum:** `9745c544206b573013b759794b7eb3eecc419db51b1a3352b644c0f84141e44c`
+- **Mirrored Filename:** `ps5-discord-ng_1.0.4.elf`
+- **SHA-256 Checksum:** `b4b6d5862331e8ef89419d35c1b4e651c6d0c20e66040b82a9b892275617047f`
 - **Source Repository:** https://github.com/geodox/ps5-discord-ng/releases
-- **Direct Download (Mirror):** https://github.com/enyutech/ps5-payload-repo/releases/download/payloads-mirror/ps5-discord-ng_1.0.3.elf
-- **Upstream Release Asset:** https://github.com/geodox/ps5-discord-ng/releases/download/1.0.3/ps5-discord-ng.elf
+- **Direct Download (Mirror):** https://github.com/enyutech/ps5-payload-repo/releases/download/payloads-mirror/ps5-discord-ng_1.0.4.elf
+- **Upstream Release Asset:** https://github.com/geodox/ps5-discord-ng/releases/download/1.0.4/ps5-discord-ng.elf
 
 #### ftpsrv (`v0.23`)
 
