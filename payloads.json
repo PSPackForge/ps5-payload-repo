@@ -48,6 +48,21 @@
       "icon_key": "18bc4f1b60165bd7146be5d633386c2428ba11a4660174a587c1da5144ce7623"
     },
     {
+      "id": "ps5-medic",
+      "name": "PS5 Medic",
+      "filename": "ps5-medic_v0.6.4.elf",
+      "url": "https://github.com/enyutech/ps5-payload-repo/releases/download/payloads-mirror/ps5-medic_v0.6.4.elf",
+      "version": "v0.6.4",
+      "last_update": "2026-12-17",
+      "checksum": "9c6e01811d49a2827b9a82e0103e9a5a82e94ff62b69cca969358bf3f406a8a4",
+      "category": "Monitoring & Debugging",
+      "description": "System check-up, plain-language diagnosis, and safe repair app with backup and undo for jailbroken PS5",
+      "author": "strongt1me",
+      "source": "https://github.com/strongt1me/ps5-medic-ui-tool/releases",
+      "source_direct": "https://github.com/strongt1me/ps5-medic-ui-tool/releases/download/v0.6.4/ps5medic-launcher.elf",
+      "icon_key": "d23da6e4ec5b770186868a30f2c53c1ada96419699b7641ca30d22273f7792ca"
+    },
+    {
       "id": "ps5-web-file-manager",
       "name": "PS5 Web File Manager",
       "filename": "ps5-web-file-manager_v1.17.elf",
@@ -227,21 +242,6 @@
       "source": "https://github.com/holdmysocks/ps5-tailscale/releases",
       "source_direct": "https://github.com/holdmysocks/ps5-tailscale/releases/download/v0.7.6/tailscale-0.7.6.elf",
       "icon_key": "de55a2e1af78346018f6e7870b93abfec65d40047779c2c75705b7f5bf2254c4"
-    },
-    {
-      "id": "ps5-medic",
-      "name": "PS5 Medic",
-      "filename": "ps5-medic_v0.6.3.elf",
-      "url": "https://github.com/enyutech/ps5-payload-repo/releases/download/payloads-mirror/ps5-medic_v0.6.3.elf",
-      "version": "v0.6.3",
-      "last_update": "2026-12-01",
-      "checksum": "8cb79439744606785a0100f4c4bdef15818bd88d806dee4ad132d97664b19fa4",
-      "category": "Monitoring & Debugging",
-      "description": "System check-up, plain-language diagnosis, and safe repair app with backup and undo for jailbroken PS5",
-      "author": "strongt1me",
-      "source": "https://github.com/strongt1me/ps5-medic-ui-tool/releases",
-      "source_direct": "https://github.com/strongt1me/ps5-medic-ui-tool/releases/download/v0.6.3/ps5medic-launcher.elf",
-      "icon_key": "d23da6e4ec5b770186868a30f2c53c1ada96419699b7641ca30d22273f7792ca"
     },
     {
       "id": "recompstore",
