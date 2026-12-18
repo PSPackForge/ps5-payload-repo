@@ -3,13 +3,14 @@
 > **Auto-generated file:** Maintained automatically by `scripts/sync_payloads.py` and `.github/workflows/sync.yml`.
 > Stays strictly in sync with [`sources.json`](./sources.json) and [`payloads.json`](./payloads.json) whenever upstream releases update or watched sources change.
 
-**Total Watched Payloads:** 33
+**Total Watched Payloads:** 34
 
 ## Summary Table
 
 | Payload | Version | Description | Last Updated | Source | Direct Download |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| **ps5upload** | `v13.1.41` | Fast, reliable transfers from your computer or phone to your PS5 (requires companion app) | `2026-12-18` | [Source](https://github.com/phantomptr/ps5upload/releases) | [Download `.elf`](https://github.com/enyutech/ps5-payload-repo/releases/download/payloads-mirror/ps5upload_v13.1.41.elf) |
+| **ps5upload** | `v13.1.42` | Fast, reliable transfers from your computer or phone to your PS5 (requires companion app) | `2026-12-18` | [Source](https://github.com/phantomptr/ps5upload/releases) | [Download `.elf`](https://github.com/enyutech/ps5-payload-repo/releases/download/payloads-mirror/ps5upload_v13.1.42.elf) |
+| **ps5-discord-ng** | `1.0.3` | Native Discord Game Base voice chat and Go Live streaming (up to 4K60) on jailbroken PS5 with no PSN required (FW 11.00-13.60) | `2026-12-18` | [Source](https://github.com/geodox/ps5-discord-ng/releases) | [Download `.elf`](https://github.com/enyutech/ps5-payload-repo/releases/download/payloads-mirror/ps5-discord-ng_1.0.3.elf) |
 | **PS5 Themes (Stop)** | `v2.05` | Cleanly stops the PS5 Themes overlay daemon and restores the stock PS5 home screen | `2026-12-17` | [Source](https://github.com/Blaze414/ps5-theme/releases) | [Download `.elf`](https://github.com/enyutech/ps5-payload-repo/releases/download/payloads-mirror/ps5-theme-stop_v2.05.elf) |
 | **PS5 Themes** | `v2.05` | Custom read-only home-screen themes (backgrounds, icons, sounds, fonts, and home music) with web UI | `2026-12-17` | [Source](https://github.com/Blaze414/ps5-theme/releases) | [Download `.elf`](https://github.com/enyutech/ps5-payload-repo/releases/download/payloads-mirror/ps5-theme_v2.05.elf) |
 | **PS5 Medic** | `v0.6.4` | System check-up, plain-language diagnosis, and safe repair app with backup and undo for jailbroken PS5 | `2026-12-17` | [Source](https://github.com/strongt1me/ps5-medic-ui-tool/releases) | [Download `.elf`](https://github.com/enyutech/ps5-payload-repo/releases/download/payloads-mirror/ps5-medic_v0.6.4.elf) |
@@ -17,7 +18,6 @@
 | **PrefBar** | `v0.4.0` | On-screen performance overlay: FPS, CPU/GPU usage, temperatures, fan speed, and memory | `2026-12-16` | [Source](https://github.com/X1NONs/PrefBar/releases) | [Download `.elf`](https://github.com/enyutech/ps5-payload-repo/releases/download/payloads-mirror/prefbar_v0.4.0.elf) |
 | **kstuff-ng** | `v1.05` | Next-generation kstuff payload for jailbroken PS5 consoles (FW 1.00-13.60) | `2026-12-16` | [Source](https://github.com/EchoStretch/kstuff-ng/releases) | [Download `.elf`](https://github.com/enyutech/ps5-payload-repo/releases/download/payloads-mirror/kstuff-ng_v1.05.elf) |
 | **ftpsrv** | `v0.23` | An FTP server payload for jailbroken PS5s | `2026-12-16` | [Source](https://github.com/ps5-payload-dev/ftpsrv/releases) | [Download `.elf`](https://github.com/enyutech/ps5-payload-repo/releases/download/payloads-mirror/ftpsrv_v0.23.elf) |
-| **ps5-discord-ng** | `1.0.2` | Native Discord Game Base voice chat and Go Live streaming (up to 4K60) on jailbroken PS5 with no PSN required (FW 11.00-13.60) | `2026-12-15` | [Source](https://github.com/geodox/ps5-discord-ng/releases) | [Download `.elf`](https://github.com/enyutech/ps5-payload-repo/releases/download/payloads-mirror/ps5-discord-ng_1.0.2.elf) |
 | **PS5 Dump Forge** | `v0.6.4` | Converts and edits PS5 game dumps (folders, exFAT, FPKG, archives) with a web UI on port 8095 | `2026-12-12` | [Source](https://github.com/quer3q/ps5-dump-forge/releases) | [Download `.elf`](https://github.com/enyutech/ps5-payload-repo/releases/download/payloads-mirror/ps5-dump-forge_v0.6.4.elf) |
 | **PS5 Sync Clock (Auto)** | `v1.0.2` | Background daemon that automatically syncs the PS5 system clock via NTP at startup and after rest mode | `2026-12-08` | [Source](https://github.com/Zubastic/PS5-Sync-Clock/releases) | [Download `.elf`](https://github.com/enyutech/ps5-payload-repo/releases/download/payloads-mirror/ps5-sync-clock-auto_v1.0.2.elf) |
 | **PS5 Sync Clock** | `v1.0.2` | Web UI (port 5915) for manual NTP system clock sync and SRTC diagnostics on PS5 consoles with dead CMOS batteries | `2026-12-08` | [Source](https://github.com/Zubastic/PS5-Sync-Clock/releases) | [Download `.elf`](https://github.com/enyutech/ps5-payload-repo/releases/download/payloads-mirror/ps5-sync-clock_v1.0.2.elf) |
@@ -29,6 +29,7 @@
 | **PS5SX2 Installer** | `vk-285-355` | Installer and auto-updater payload for PS5SX2 (native Vulkan PCSX2 port for PS5) | `2026-11-29` | [Source](https://github.com/Swordpdf/PS5SX2/releases) | [Download `.elf`](https://github.com/enyutech/ps5-payload-repo/releases/download/payloads-mirror/ps5sx2-installer_vk-285-355.elf) |
 | **PS5SX2 Helper** | `vk-285-355` | Runtime helper payload for PS5SX2 (native Vulkan PCSX2 port); pair with PS5SX2 Installer in Autoload | `2026-11-29` | [Source](https://github.com/Swordpdf/PS5SX2/releases) | [Download `.elf`](https://github.com/enyutech/ps5-payload-repo/releases/download/payloads-mirror/ps5sx2-helper_vk-285-355.elf) |
 | **NoUpdate** | `v1.0.0` | Removes 'Update Required' launch restrictions across installed PS5 games automatically | `2026-11-22` | [Source](https://github.com/zerodayofficial/NoUpdate/releases) | [Download `.elf`](https://github.com/enyutech/ps5-payload-repo/releases/download/payloads-mirror/noupdate_v1.0.0.elf) |
+| **GT7Patcher** | `0.41` | Runtime patcher for Gran Turismo 7 (PPSA01317 01.710.000) on PS5 with offline mode, DLC unlock, credit editor, and web UI on port 7210 | `2026-11-22` | [Source](https://github.com/jimnastic89/gt7patcher/releases) | [Download `.elf`](https://github.com/enyutech/ps5-payload-repo/releases/download/payloads-mirror/gt7patcher_0.41.elf) |
 | **elfldr** | `v0.28` | An ELF loader for jailbroken PS5s that accepts payloads on port 9021 | `2026-11-19` | [Source](https://github.com/ps5-payload-dev/elfldr/releases) | [Download `.elf`](https://github.com/enyutech/ps5-payload-repo/releases/download/payloads-mirror/elfldr_v0.28.elf) |
 | **Transmission PS5** | `0.4` | The Transmission BitTorrent client as a homebrew payload for jailbroken PS5 | `2026-11-11` | [Source](https://github.com/freefelt/Transmission-PS5/releases) | [Download `.elf`](https://github.com/enyutech/ps5-payload-repo/releases/download/payloads-mirror/transmission-ps5_0.4.elf) |
 | **ShadowMountPlus** | `1.7beta12` | Automated background auto-mounter for PS5 game backups from internal or external storage | `2026-11-08` | [Source](https://github.com/drakmor/ShadowMountPlus/releases) | [Download `.elf`](https://github.com/enyutech/ps5-payload-repo/releases/download/payloads-mirror/shadowmountplus_1.7beta12.elf) |
@@ -179,6 +180,20 @@ Removes 'Update Required' launch restrictions across installed PS5 games automat
 - **Direct Download (Mirror):** https://github.com/enyutech/ps5-payload-repo/releases/download/payloads-mirror/noupdate_v1.0.0.elf
 - **Upstream Release Asset:** https://github.com/zerodayofficial/NoUpdate/releases/download/v1.0.0/NoUpdate.elf
 
+#### GT7Patcher (`0.41`)
+
+Runtime patcher for Gran Turismo 7 (PPSA01317 01.710.000) on PS5 with offline mode, DLC unlock, credit editor, and web UI on port 7210
+
+- **Payload ID:** `gt7patcher`
+- **Author:** `jimnastic89`
+- **Version:** `0.41`
+- **Last Updated:** `2026-11-22`
+- **Mirrored Filename:** `gt7patcher_0.41.elf`
+- **SHA-256 Checksum:** `4f9902f4bda459b782b6bcd82b0232f36996dfa2f9b8c8d1d1d81edccaa97d6f`
+- **Source Repository:** https://github.com/jimnastic89/gt7patcher/releases
+- **Direct Download (Mirror):** https://github.com/enyutech/ps5-payload-repo/releases/download/payloads-mirror/gt7patcher_0.41.elf
+- **Upstream Release Asset:** https://github.com/jimnastic89/gt7patcher/releases/download/0.41/gt7patcher.elf
+
 #### ShadowMountPlus (`1.7beta12`)
 
 Automated background auto-mounter for PS5 game backups from internal or external storage
@@ -209,19 +224,33 @@ Lets you sideload system libraries into PS5 games
 
 ### Networking & Servers
 
-#### ps5upload (`v13.1.41`)
+#### ps5upload (`v13.1.42`)
 
 Fast, reliable transfers from your computer or phone to your PS5 (requires companion app)
 
 - **Payload ID:** `ps5upload`
 - **Author:** `phantomptr`
-- **Version:** `v13.1.41`
+- **Version:** `v13.1.42`
 - **Last Updated:** `2026-12-18`
-- **Mirrored Filename:** `ps5upload_v13.1.41.elf`
-- **SHA-256 Checksum:** `e668e3c27509ed3d42d0434c9d88089ece54c20a22ebc6e70079f79ae0d68c4c`
+- **Mirrored Filename:** `ps5upload_v13.1.42.elf`
+- **SHA-256 Checksum:** `c093d6782ae4cb35e8c03343389bd10a83bddae0cf727ced110a6478ffa21b31`
 - **Source Repository:** https://github.com/phantomptr/ps5upload/releases
-- **Direct Download (Mirror):** https://github.com/enyutech/ps5-payload-repo/releases/download/payloads-mirror/ps5upload_v13.1.41.elf
-- **Upstream Release Asset:** https://github.com/phantomptr/ps5upload/releases/download/v13.1.41/ps5upload-13.1.41.elf
+- **Direct Download (Mirror):** https://github.com/enyutech/ps5-payload-repo/releases/download/payloads-mirror/ps5upload_v13.1.42.elf
+- **Upstream Release Asset:** https://github.com/phantomptr/ps5upload/releases/download/v13.1.42/ps5upload-13.1.42.elf
+
+#### ps5-discord-ng (`1.0.3`)
+
+Native Discord Game Base voice chat and Go Live streaming (up to 4K60) on jailbroken PS5 with no PSN required (FW 11.00-13.60)
+
+- **Payload ID:** `ps5-discord-ng`
+- **Author:** `geodox`
+- **Version:** `1.0.3`
+- **Last Updated:** `2026-12-18`
+- **Mirrored Filename:** `ps5-discord-ng_1.0.3.elf`
+- **SHA-256 Checksum:** `9745c544206b573013b759794b7eb3eecc419db51b1a3352b644c0f84141e44c`
+- **Source Repository:** https://github.com/geodox/ps5-discord-ng/releases
+- **Direct Download (Mirror):** https://github.com/enyutech/ps5-payload-repo/releases/download/payloads-mirror/ps5-discord-ng_1.0.3.elf
+- **Upstream Release Asset:** https://github.com/geodox/ps5-discord-ng/releases/download/1.0.3/ps5-discord-ng.elf
 
 #### ftpsrv (`v0.23`)
 
@@ -236,20 +265,6 @@ An FTP server payload for jailbroken PS5s
 - **Source Repository:** https://github.com/ps5-payload-dev/ftpsrv/releases
 - **Direct Download (Mirror):** https://github.com/enyutech/ps5-payload-repo/releases/download/payloads-mirror/ftpsrv_v0.23.elf
 - **Upstream Release Asset:** https://github.com/ps5-payload-dev/ftpsrv/releases/download/v0.23/ftpsrv-ps5.elf
-
-#### ps5-discord-ng (`1.0.2`)
-
-Native Discord Game Base voice chat and Go Live streaming (up to 4K60) on jailbroken PS5 with no PSN required (FW 11.00-13.60)
-
-- **Payload ID:** `ps5-discord-ng`
-- **Author:** `geodox`
-- **Version:** `1.0.2`
-- **Last Updated:** `2026-12-15`
-- **Mirrored Filename:** `ps5-discord-ng_1.0.2.elf`
-- **SHA-256 Checksum:** `e5aeeb7e2f1e002667a0fd8bb003bd9250d01f23e516bb89473dda7319176c2b`
-- **Source Repository:** https://github.com/geodox/ps5-discord-ng/releases
-- **Direct Download (Mirror):** https://github.com/enyutech/ps5-payload-repo/releases/download/payloads-mirror/ps5-discord-ng_1.0.2.elf
-- **Upstream Release Asset:** https://github.com/geodox/ps5-discord-ng/releases/download/1.0.2/ps5-discord-ng.elf
 
 #### Tailscale (`v0.7.6`)
 

@@ -5,17 +5,32 @@
     {
       "id": "ps5upload",
       "name": "ps5upload",
-      "filename": "ps5upload_v13.1.41.elf",
-      "url": "https://github.com/enyutech/ps5-payload-repo/releases/download/payloads-mirror/ps5upload_v13.1.41.elf",
-      "version": "v13.1.41",
+      "filename": "ps5upload_v13.1.42.elf",
+      "url": "https://github.com/enyutech/ps5-payload-repo/releases/download/payloads-mirror/ps5upload_v13.1.42.elf",
+      "version": "v13.1.42",
       "last_update": "2026-12-18",
-      "checksum": "e668e3c27509ed3d42d0434c9d88089ece54c20a22ebc6e70079f79ae0d68c4c",
+      "checksum": "c093d6782ae4cb35e8c03343389bd10a83bddae0cf727ced110a6478ffa21b31",
       "category": "Networking & Servers",
       "description": "Fast, reliable transfers from your computer or phone to your PS5 (requires companion app)",
       "author": "phantomptr",
       "source": "https://github.com/phantomptr/ps5upload/releases",
-      "source_direct": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.41/ps5upload-13.1.41.elf",
+      "source_direct": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.42/ps5upload-13.1.42.elf",
       "icon_key": "8659496467090d2a8b6c7b1a6887702cc15d5b1be3ca05aee99f2b7c382244b0"
+    },
+    {
+      "id": "ps5-discord-ng",
+      "name": "ps5-discord-ng",
+      "filename": "ps5-discord-ng_1.0.3.elf",
+      "url": "https://github.com/enyutech/ps5-payload-repo/releases/download/payloads-mirror/ps5-discord-ng_1.0.3.elf",
+      "version": "1.0.3",
+      "last_update": "2026-12-18",
+      "checksum": "9745c544206b573013b759794b7eb3eecc419db51b1a3352b644c0f84141e44c",
+      "category": "Networking & Servers",
+      "description": "Native Discord Game Base voice chat and Go Live streaming (up to 4K60) on jailbroken PS5 with no PSN required (FW 11.00-13.60)",
+      "author": "geodox",
+      "source": "https://github.com/geodox/ps5-discord-ng/releases",
+      "source_direct": "https://github.com/geodox/ps5-discord-ng/releases/download/1.0.3/ps5-discord-ng.elf",
+      "icon_key": "0fa1d61fee19d5e98c4fa19a102dbb91d660dd3f103056e18709b061d07a11b8"
     },
     {
       "id": "ps5-theme-stop",
@@ -121,21 +136,6 @@
       "source": "https://github.com/ps5-payload-dev/ftpsrv/releases",
       "source_direct": "https://github.com/ps5-payload-dev/ftpsrv/releases/download/v0.23/ftpsrv-ps5.elf",
       "icon_key": "7065761edeac9695ac2e858fc7f9f0f63470488f2686f3f859eb4bf29a6f674d"
-    },
-    {
-      "id": "ps5-discord-ng",
-      "name": "ps5-discord-ng",
-      "filename": "ps5-discord-ng_1.0.2.elf",
-      "url": "https://github.com/enyutech/ps5-payload-repo/releases/download/payloads-mirror/ps5-discord-ng_1.0.2.elf",
-      "version": "1.0.2",
-      "last_update": "2026-12-15",
-      "checksum": "e5aeeb7e2f1e002667a0fd8bb003bd9250d01f23e516bb89473dda7319176c2b",
-      "category": "Networking & Servers",
-      "description": "Native Discord Game Base voice chat and Go Live streaming (up to 4K60) on jailbroken PS5 with no PSN required (FW 11.00-13.60)",
-      "author": "geodox",
-      "source": "https://github.com/geodox/ps5-discord-ng/releases",
-      "source_direct": "https://github.com/geodox/ps5-discord-ng/releases/download/1.0.2/ps5-discord-ng.elf",
-      "icon_key": "0fa1d61fee19d5e98c4fa19a102dbb91d660dd3f103056e18709b061d07a11b8"
     },
     {
       "id": "ps5-dump-forge",
@@ -302,6 +302,21 @@
       "source": "https://github.com/zerodayofficial/NoUpdate/releases",
       "source_direct": "https://github.com/zerodayofficial/NoUpdate/releases/download/v1.0.0/NoUpdate.elf",
       "icon_key": "dfde01f3d9e5bcdd4588db68fe304252a73693b8839e95fb856580288e24ee46"
+    },
+    {
+      "id": "gt7patcher",
+      "name": "GT7Patcher",
+      "filename": "gt7patcher_0.41.elf",
+      "url": "https://github.com/enyutech/ps5-payload-repo/releases/download/payloads-mirror/gt7patcher_0.41.elf",
+      "version": "0.41",
+      "last_update": "2026-11-22",
+      "checksum": "4f9902f4bda459b782b6bcd82b0232f36996dfa2f9b8c8d1d1d81edccaa97d6f",
+      "category": "Games",
+      "description": "Runtime patcher for Gran Turismo 7 (PPSA01317 01.710.000) on PS5 with offline mode, DLC unlock, credit editor, and web UI on port 7210",
+      "author": "jimnastic89",
+      "source": "https://github.com/jimnastic89/gt7patcher/releases",
+      "source_direct": "https://github.com/jimnastic89/gt7patcher/releases/download/0.41/gt7patcher.elf",
+      "icon_key": "c7436fb5ca20cfdf8f8b54afd523c44c6d634c744613fff5ae3f340ec96089cf"
     },
     {
       "id": "elfldr",
