@@ -3,6 +3,18 @@
   "release_tag": "payloads-mirror",
   "sources": [
     {
+      "id": "pspackforge-helper",
+      "name": "PSPackForge-Helper",
+      "filename_stem": "PSPackForge-Helper",
+      "source": "https://pspackforge.com",
+      "direct_url": "https://github.com/enyutech/ps5-payload-repo/releases/download/payloads-mirror/PSPackForge-Helper_v0.2.0.elf",
+      "version": "v0.2.0",
+      "author": "Enyutech LLC",
+      "category": "Networking & Servers",
+      "description": "PSPackForge companion daemon (port 7773) for HTTP Range Stream & Install, instant on-console Delete/Copy, and SHA-256 verification",
+      "icon_key": "4d20980fc581658ef861a19f6769a5cc8503cce930995e09382dcb743f940936"
+    },
+    {
       "id": "kstuff-ng",
       "name": "kstuff-ng",
       "source": "https://github.com/EchoStretch/kstuff-ng",
