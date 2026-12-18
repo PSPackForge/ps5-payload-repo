@@ -3,12 +3,13 @@
 > **Auto-generated file:** Maintained automatically by `scripts/sync_payloads.py` and `.github/workflows/sync.yml`.
 > Stays strictly in sync with [`sources.json`](./sources.json) and [`payloads.json`](./payloads.json) whenever upstream releases update or watched sources change.
 
-**Total Watched Payloads:** 34
+**Total Watched Payloads:** 35
 
 ## Summary Table
 
 | Payload | Version | Description | Last Updated | Source | Direct Download |
 | :--- | :--- | :--- | :--- | :--- | :--- |
+| **PSPackForge-Helper** | `v0.2.0` | PSPackForge companion daemon (port 7773) for HTTP Range Stream & Install, instant on-console Delete/Copy, and SHA-256 verification | `2026-12-18` | [Source](https://pspackforge.com) | [Download `.elf`](https://github.com/enyutech/ps5-payload-repo/releases/download/payloads-mirror/PSPackForge-Helper_v0.2.0.elf) |
 | **ps5upload** | `v13.1.42` | Fast, reliable transfers from your computer or phone to your PS5 (requires companion app) | `2026-12-18` | [Source](https://github.com/phantomptr/ps5upload/releases) | [Download `.elf`](https://github.com/enyutech/ps5-payload-repo/releases/download/payloads-mirror/ps5upload_v13.1.42.elf) |
 | **ps5-discord-ng** | `1.0.4` | Native Discord Game Base voice chat and Go Live streaming (up to 4K60) on jailbroken PS5 with no PSN required (FW 11.00-13.60) | `2026-12-18` | [Source](https://github.com/geodox/ps5-discord-ng/releases) | [Download `.elf`](https://github.com/enyutech/ps5-payload-repo/releases/download/payloads-mirror/ps5-discord-ng_1.0.4.elf) |
 | **PS5 Themes (Stop)** | `v2.05` | Cleanly stops the PS5 Themes overlay daemon and restores the stock PS5 home screen | `2026-12-17` | [Source](https://github.com/Blaze414/ps5-theme/releases) | [Download `.elf`](https://github.com/enyutech/ps5-payload-repo/releases/download/payloads-mirror/ps5-theme-stop_v2.05.elf) |
@@ -223,6 +224,20 @@ Lets you sideload system libraries into PS5 games
 - **Upstream Release Asset:** https://github.com/BestPig/BackPork/releases/download/0.1/ps5-backpork.elf
 
 ### Networking & Servers
+
+#### PSPackForge-Helper (`v0.2.0`)
+
+PSPackForge companion daemon (port 7773) for HTTP Range Stream & Install, instant on-console Delete/Copy, and SHA-256 verification
+
+- **Payload ID:** `pspackforge-helper`
+- **Author:** `Enyutech LLC`
+- **Version:** `v0.2.0`
+- **Last Updated:** `2026-12-18`
+- **Mirrored Filename:** `PSPackForge-Helper_v0.2.0.elf`
+- **SHA-256 Checksum:** `7b65e418c111b521e3e209dd9154f45a9497eece832434b1877b31da13b058dc`
+- **Source Repository:** https://pspackforge.com
+- **Direct Download (Mirror):** https://github.com/enyutech/ps5-payload-repo/releases/download/payloads-mirror/PSPackForge-Helper_v0.2.0.elf
+- **Upstream Release Asset:** https://github.com/enyutech/ps5-payload-repo/releases/download/pspackforge-helper-v0.2.0/PSPackForge-Helper_v0.2.0.elf
 
 #### ps5upload (`v13.1.42`)
 
