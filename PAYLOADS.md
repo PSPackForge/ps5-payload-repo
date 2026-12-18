@@ -9,7 +9,7 @@
 
 | Payload | Version | Description | Last Updated | Source | Direct Download |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| **ps5upload** | `v13.1.40` | Fast, reliable transfers from your computer or phone to your PS5 (requires companion app) | `2026-12-17` | [Source](https://github.com/phantomptr/ps5upload/releases) | [Download `.elf`](https://github.com/enyutech/ps5-payload-repo/releases/download/payloads-mirror/ps5upload_v13.1.40.elf) |
+| **ps5upload** | `v13.1.41` | Fast, reliable transfers from your computer or phone to your PS5 (requires companion app) | `2026-12-18` | [Source](https://github.com/phantomptr/ps5upload/releases) | [Download `.elf`](https://github.com/enyutech/ps5-payload-repo/releases/download/payloads-mirror/ps5upload_v13.1.41.elf) |
 | **PS5 Themes (Stop)** | `v2.05` | Cleanly stops the PS5 Themes overlay daemon and restores the stock PS5 home screen | `2026-12-17` | [Source](https://github.com/Blaze414/ps5-theme/releases) | [Download `.elf`](https://github.com/enyutech/ps5-payload-repo/releases/download/payloads-mirror/ps5-theme-stop_v2.05.elf) |
 | **PS5 Themes** | `v2.05` | Custom read-only home-screen themes (backgrounds, icons, sounds, fonts, and home music) with web UI | `2026-12-17` | [Source](https://github.com/Blaze414/ps5-theme/releases) | [Download `.elf`](https://github.com/enyutech/ps5-payload-repo/releases/download/payloads-mirror/ps5-theme_v2.05.elf) |
 | **PS5 Medic** | `v0.6.4` | System check-up, plain-language diagnosis, and safe repair app with backup and undo for jailbroken PS5 | `2026-12-17` | [Source](https://github.com/strongt1me/ps5-medic-ui-tool/releases) | [Download `.elf`](https://github.com/enyutech/ps5-payload-repo/releases/download/payloads-mirror/ps5-medic_v0.6.4.elf) |
@@ -209,19 +209,19 @@ Lets you sideload system libraries into PS5 games
 
 ### Networking & Servers
 
-#### ps5upload (`v13.1.40`)
+#### ps5upload (`v13.1.41`)
 
 Fast, reliable transfers from your computer or phone to your PS5 (requires companion app)
 
 - **Payload ID:** `ps5upload`
 - **Author:** `phantomptr`
-- **Version:** `v13.1.40`
-- **Last Updated:** `2026-12-17`
-- **Mirrored Filename:** `ps5upload_v13.1.40.elf`
-- **SHA-256 Checksum:** `58f0f9e0da149c8b5da06101ad02e4eb885811a1ce27f6f5d87b85bd303118a6`
+- **Version:** `v13.1.41`
+- **Last Updated:** `2026-12-18`
+- **Mirrored Filename:** `ps5upload_v13.1.41.elf`
+- **SHA-256 Checksum:** `e668e3c27509ed3d42d0434c9d88089ece54c20a22ebc6e70079f79ae0d68c4c`
 - **Source Repository:** https://github.com/phantomptr/ps5upload/releases
-- **Direct Download (Mirror):** https://github.com/enyutech/ps5-payload-repo/releases/download/payloads-mirror/ps5upload_v13.1.40.elf
-- **Upstream Release Asset:** https://github.com/phantomptr/ps5upload/releases/download/v13.1.40/ps5upload-13.1.40.elf
+- **Direct Download (Mirror):** https://github.com/enyutech/ps5-payload-repo/releases/download/payloads-mirror/ps5upload_v13.1.41.elf
+- **Upstream Release Asset:** https://github.com/phantomptr/ps5upload/releases/download/v13.1.41/ps5upload-13.1.41.elf
 
 #### ftpsrv (`v0.23`)
 
