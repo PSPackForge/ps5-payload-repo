@@ -9,7 +9,8 @@
 
 | Payload | Version | Description | Last Updated | Source | Direct Download |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| **ps5upload** | `v13.1.44` | Fast, reliable transfers from your computer or phone to your PS5 (requires companion app) | `2026-12-19` | [Source](https://github.com/phantomptr/ps5upload/releases) | [Download `.elf`](https://github.com/enyutech/ps5-payload-repo/releases/download/payloads-mirror/ps5upload_v13.1.44.elf) |
+| **ps5upload** | `v13.1.45` | Fast, reliable transfers from your computer or phone to your PS5 (requires companion app) | `2026-12-19` | [Source](https://github.com/phantomptr/ps5upload/releases) | [Download `.elf`](https://github.com/enyutech/ps5-payload-repo/releases/download/payloads-mirror/ps5upload_v13.1.45.elf) |
+| **PS5 Dump Forge** | `v0.7.0` | Converts and edits PS5 game dumps (folders, exFAT, FPKG, archives) with a web UI on port 8095 | `2026-12-19` | [Source](https://github.com/quer3q/ps5-dump-forge/releases) | [Download `.elf`](https://github.com/enyutech/ps5-payload-repo/releases/download/payloads-mirror/ps5-dump-forge_v0.7.0.elf) |
 | **PSPackForge-Helper** | `v0.2.0` | PSPackForge companion daemon (port 7773) for HTTP Range Stream & Install, instant on-console Delete/Copy, and SHA-256 verification | `2026-12-18` | [Source](https://pspackforge.com) | [Download `.elf`](https://github.com/enyutech/ps5-payload-repo/releases/download/payloads-mirror/PSPackForge-Helper_v0.2.0.elf) |
 | **PS5 Medic** | `v0.6.5` | System check-up, plain-language diagnosis, and safe repair app with backup and undo for jailbroken PS5 | `2026-12-18` | [Source](https://github.com/strongt1me/ps5-medic-ui-tool/releases) | [Download `.elf`](https://github.com/enyutech/ps5-payload-repo/releases/download/payloads-mirror/ps5-medic_v0.6.5.elf) |
 | **ps5-discord-ng** | `1.0.4` | Native Discord Game Base voice chat and Go Live streaming (up to 4K60) on jailbroken PS5 with no PSN required (FW 11.00-13.60) | `2026-12-18` | [Source](https://github.com/geodox/ps5-discord-ng/releases) | [Download `.elf`](https://github.com/enyutech/ps5-payload-repo/releases/download/payloads-mirror/ps5-discord-ng_1.0.4.elf) |
@@ -19,7 +20,6 @@
 | **PrefBar** | `v0.4.0` | On-screen performance overlay: FPS, CPU/GPU usage, temperatures, fan speed, and memory | `2026-12-16` | [Source](https://github.com/X1NONs/PrefBar/releases) | [Download `.elf`](https://github.com/enyutech/ps5-payload-repo/releases/download/payloads-mirror/prefbar_v0.4.0.elf) |
 | **kstuff-ng** | `v1.05` | Next-generation kstuff payload for jailbroken PS5 consoles (FW 1.00-13.60) | `2026-12-16` | [Source](https://github.com/EchoStretch/kstuff-ng/releases) | [Download `.elf`](https://github.com/enyutech/ps5-payload-repo/releases/download/payloads-mirror/kstuff-ng_v1.05.elf) |
 | **ftpsrv** | `v0.23` | An FTP server payload for jailbroken PS5s | `2026-12-16` | [Source](https://github.com/ps5-payload-dev/ftpsrv/releases) | [Download `.elf`](https://github.com/enyutech/ps5-payload-repo/releases/download/payloads-mirror/ftpsrv_v0.23.elf) |
-| **PS5 Dump Forge** | `v0.6.4` | Converts and edits PS5 game dumps (folders, exFAT, FPKG, archives) with a web UI on port 8095 | `2026-12-12` | [Source](https://github.com/quer3q/ps5-dump-forge/releases) | [Download `.elf`](https://github.com/enyutech/ps5-payload-repo/releases/download/payloads-mirror/ps5-dump-forge_v0.6.4.elf) |
 | **PS5 Sync Clock (Auto)** | `v1.0.2` | Background daemon that automatically syncs the PS5 system clock via NTP at startup and after rest mode | `2026-12-08` | [Source](https://github.com/Zubastic/PS5-Sync-Clock/releases) | [Download `.elf`](https://github.com/enyutech/ps5-payload-repo/releases/download/payloads-mirror/ps5-sync-clock-auto_v1.0.2.elf) |
 | **PS5 Sync Clock** | `v1.0.2` | Web UI (port 5915) for manual NTP system clock sync and SRTC diagnostics on PS5 consoles with dead CMOS batteries | `2026-12-08` | [Source](https://github.com/Zubastic/PS5-Sync-Clock/releases) | [Download `.elf`](https://github.com/enyutech/ps5-payload-repo/releases/download/payloads-mirror/ps5-sync-clock_v1.0.2.elf) |
 | **PS5SX3 Installer (Fast)** | `TB24.1` | Speed-optimized build installer and auto-updater for PS5SX3 (RPCS3 PS3 emulator for PS5), compiled for higher performance; tracks the fast update channel | `2026-12-06` | [Source](https://ps5sx3-updates.ps5sx2.workers.dev/latest-fast.json) | [Download `.elf`](https://github.com/enyutech/ps5-payload-repo/releases/download/payloads-mirror/ps5sx3-installer-fast_TB24.1.elf) |
@@ -225,19 +225,19 @@ Lets you sideload system libraries into PS5 games
 
 ### Networking & Servers
 
-#### ps5upload (`v13.1.44`)
+#### ps5upload (`v13.1.45`)
 
 Fast, reliable transfers from your computer or phone to your PS5 (requires companion app)
 
 - **Payload ID:** `ps5upload`
 - **Author:** `phantomptr`
-- **Version:** `v13.1.44`
+- **Version:** `v13.1.45`
 - **Last Updated:** `2026-12-19`
-- **Mirrored Filename:** `ps5upload_v13.1.44.elf`
-- **SHA-256 Checksum:** `2c3a1c49a16b88475a3eeb3f448a7b9547f493c0d1db16e91b374a7b46ae092f`
+- **Mirrored Filename:** `ps5upload_v13.1.45.elf`
+- **SHA-256 Checksum:** `4d97df6fd17574ffb8fc233d68a2e8d05b510b2cf4a2664be535dba6b6c80a0d`
 - **Source Repository:** https://github.com/phantomptr/ps5upload/releases
-- **Direct Download (Mirror):** https://github.com/enyutech/ps5-payload-repo/releases/download/payloads-mirror/ps5upload_v13.1.44.elf
-- **Upstream Release Asset:** https://github.com/phantomptr/ps5upload/releases/download/v13.1.44/ps5upload-13.1.44.elf
+- **Direct Download (Mirror):** https://github.com/enyutech/ps5-payload-repo/releases/download/payloads-mirror/ps5upload_v13.1.45.elf
+- **Upstream Release Asset:** https://github.com/phantomptr/ps5upload/releases/download/v13.1.45/ps5upload-13.1.45.elf
 
 #### PSPackForge-Helper (`v0.2.0`)
 
@@ -441,6 +441,20 @@ Background cooling health monitor comparing fan speed, temperature, and power ag
 
 ### Utilities & Tools
 
+#### PS5 Dump Forge (`v0.7.0`)
+
+Converts and edits PS5 game dumps (folders, exFAT, FPKG, archives) with a web UI on port 8095
+
+- **Payload ID:** `ps5-dump-forge`
+- **Author:** `quer3q`
+- **Version:** `v0.7.0`
+- **Last Updated:** `2026-12-19`
+- **Mirrored Filename:** `ps5-dump-forge_v0.7.0.elf`
+- **SHA-256 Checksum:** `f7d33b34ae368b5b9b5d4ab778d300d9230d6e62fcf9ae53e2c76bac6f547824`
+- **Source Repository:** https://github.com/quer3q/ps5-dump-forge/releases
+- **Direct Download (Mirror):** https://github.com/enyutech/ps5-payload-repo/releases/download/payloads-mirror/ps5-dump-forge_v0.7.0.elf
+- **Upstream Release Asset:** https://github.com/quer3q/ps5-dump-forge/releases/download/v0.7.0/ps5-dump-forge-0.7.0-ps5.elf
+
 #### PS5 Themes (Stop) (`v2.05`)
 
 Cleanly stops the PS5 Themes overlay daemon and restores the stock PS5 home screen
@@ -468,20 +482,6 @@ Custom read-only home-screen themes (backgrounds, icons, sounds, fonts, and home
 - **Source Repository:** https://github.com/Blaze414/ps5-theme/releases
 - **Direct Download (Mirror):** https://github.com/enyutech/ps5-payload-repo/releases/download/payloads-mirror/ps5-theme_v2.05.elf
 - **Upstream Release Asset:** https://github.com/Blaze414/ps5-theme/releases/download/v2.05/ps5-theme.elf
-
-#### PS5 Dump Forge (`v0.6.4`)
-
-Converts and edits PS5 game dumps (folders, exFAT, FPKG, archives) with a web UI on port 8095
-
-- **Payload ID:** `ps5-dump-forge`
-- **Author:** `quer3q`
-- **Version:** `v0.6.4`
-- **Last Updated:** `2026-12-12`
-- **Mirrored Filename:** `ps5-dump-forge_v0.6.4.elf`
-- **SHA-256 Checksum:** `033ae5e174f536ca416ab74c3bd0142d80bcc275fe9f128eaaf5c0a166795883`
-- **Source Repository:** https://github.com/quer3q/ps5-dump-forge/releases
-- **Direct Download (Mirror):** https://github.com/enyutech/ps5-payload-repo/releases/download/payloads-mirror/ps5-dump-forge_v0.6.4.elf
-- **Upstream Release Asset:** https://github.com/quer3q/ps5-dump-forge/releases/download/v0.6.4/ps5-dump-forge-0.6.4-ps5.elf
 
 #### PS5 Sync Clock (Auto) (`v1.0.2`)
 
