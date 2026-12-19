@@ -9,12 +9,12 @@
 
 | Payload | Version | Description | Last Updated | Source | Direct Download |
 | :--- | :--- | :--- | :--- | :--- | :--- |
+| **ps5upload** | `v13.1.44` | Fast, reliable transfers from your computer or phone to your PS5 (requires companion app) | `2026-12-19` | [Source](https://github.com/phantomptr/ps5upload/releases) | [Download `.elf`](https://github.com/enyutech/ps5-payload-repo/releases/download/payloads-mirror/ps5upload_v13.1.44.elf) |
 | **PSPackForge-Helper** | `v0.2.0` | PSPackForge companion daemon (port 7773) for HTTP Range Stream & Install, instant on-console Delete/Copy, and SHA-256 verification | `2026-12-18` | [Source](https://pspackforge.com) | [Download `.elf`](https://github.com/enyutech/ps5-payload-repo/releases/download/payloads-mirror/PSPackForge-Helper_v0.2.0.elf) |
-| **ps5upload** | `v13.1.42` | Fast, reliable transfers from your computer or phone to your PS5 (requires companion app) | `2026-12-18` | [Source](https://github.com/phantomptr/ps5upload/releases) | [Download `.elf`](https://github.com/enyutech/ps5-payload-repo/releases/download/payloads-mirror/ps5upload_v13.1.42.elf) |
+| **PS5 Medic** | `v0.6.5` | System check-up, plain-language diagnosis, and safe repair app with backup and undo for jailbroken PS5 | `2026-12-18` | [Source](https://github.com/strongt1me/ps5-medic-ui-tool/releases) | [Download `.elf`](https://github.com/enyutech/ps5-payload-repo/releases/download/payloads-mirror/ps5-medic_v0.6.5.elf) |
 | **ps5-discord-ng** | `1.0.4` | Native Discord Game Base voice chat and Go Live streaming (up to 4K60) on jailbroken PS5 with no PSN required (FW 11.00-13.60) | `2026-12-18` | [Source](https://github.com/geodox/ps5-discord-ng/releases) | [Download `.elf`](https://github.com/enyutech/ps5-payload-repo/releases/download/payloads-mirror/ps5-discord-ng_1.0.4.elf) |
 | **PS5 Themes (Stop)** | `v2.05` | Cleanly stops the PS5 Themes overlay daemon and restores the stock PS5 home screen | `2026-12-17` | [Source](https://github.com/Blaze414/ps5-theme/releases) | [Download `.elf`](https://github.com/enyutech/ps5-payload-repo/releases/download/payloads-mirror/ps5-theme-stop_v2.05.elf) |
 | **PS5 Themes** | `v2.05` | Custom read-only home-screen themes (backgrounds, icons, sounds, fonts, and home music) with web UI | `2026-12-17` | [Source](https://github.com/Blaze414/ps5-theme/releases) | [Download `.elf`](https://github.com/enyutech/ps5-payload-repo/releases/download/payloads-mirror/ps5-theme_v2.05.elf) |
-| **PS5 Medic** | `v0.6.4` | System check-up, plain-language diagnosis, and safe repair app with backup and undo for jailbroken PS5 | `2026-12-17` | [Source](https://github.com/strongt1me/ps5-medic-ui-tool/releases) | [Download `.elf`](https://github.com/enyutech/ps5-payload-repo/releases/download/payloads-mirror/ps5-medic_v0.6.4.elf) |
 | **PS5 Web File Manager** | `v1.17` | PS5 file manager with HTTP web UI (port 8888) for copying dumps, uploading/downloading files, and launching payloads | `2026-12-16` | [Source](https://github.com/owendswang/ps5-web-file-manager/releases) | [Download `.elf`](https://github.com/enyutech/ps5-payload-repo/releases/download/payloads-mirror/ps5-web-file-manager_v1.17.elf) |
 | **PrefBar** | `v0.4.0` | On-screen performance overlay: FPS, CPU/GPU usage, temperatures, fan speed, and memory | `2026-12-16` | [Source](https://github.com/X1NONs/PrefBar/releases) | [Download `.elf`](https://github.com/enyutech/ps5-payload-repo/releases/download/payloads-mirror/prefbar_v0.4.0.elf) |
 | **kstuff-ng** | `v1.05` | Next-generation kstuff payload for jailbroken PS5 consoles (FW 1.00-13.60) | `2026-12-16` | [Source](https://github.com/EchoStretch/kstuff-ng/releases) | [Download `.elf`](https://github.com/enyutech/ps5-payload-repo/releases/download/payloads-mirror/kstuff-ng_v1.05.elf) |
@@ -225,6 +225,20 @@ Lets you sideload system libraries into PS5 games
 
 ### Networking & Servers
 
+#### ps5upload (`v13.1.44`)
+
+Fast, reliable transfers from your computer or phone to your PS5 (requires companion app)
+
+- **Payload ID:** `ps5upload`
+- **Author:** `phantomptr`
+- **Version:** `v13.1.44`
+- **Last Updated:** `2026-12-19`
+- **Mirrored Filename:** `ps5upload_v13.1.44.elf`
+- **SHA-256 Checksum:** `2c3a1c49a16b88475a3eeb3f448a7b9547f493c0d1db16e91b374a7b46ae092f`
+- **Source Repository:** https://github.com/phantomptr/ps5upload/releases
+- **Direct Download (Mirror):** https://github.com/enyutech/ps5-payload-repo/releases/download/payloads-mirror/ps5upload_v13.1.44.elf
+- **Upstream Release Asset:** https://github.com/phantomptr/ps5upload/releases/download/v13.1.44/ps5upload-13.1.44.elf
+
 #### PSPackForge-Helper (`v0.2.0`)
 
 PSPackForge companion daemon (port 7773) for HTTP Range Stream & Install, instant on-console Delete/Copy, and SHA-256 verification
@@ -238,20 +252,6 @@ PSPackForge companion daemon (port 7773) for HTTP Range Stream & Install, instan
 - **Source Repository:** https://pspackforge.com
 - **Direct Download (Mirror):** https://github.com/enyutech/ps5-payload-repo/releases/download/payloads-mirror/PSPackForge-Helper_v0.2.0.elf
 - **Upstream Release Asset:** https://github.com/enyutech/ps5-payload-repo/releases/download/pspackforge-helper-v0.2.0/PSPackForge-Helper_v0.2.0.elf
-
-#### ps5upload (`v13.1.42`)
-
-Fast, reliable transfers from your computer or phone to your PS5 (requires companion app)
-
-- **Payload ID:** `ps5upload`
-- **Author:** `phantomptr`
-- **Version:** `v13.1.42`
-- **Last Updated:** `2026-12-18`
-- **Mirrored Filename:** `ps5upload_v13.1.42.elf`
-- **SHA-256 Checksum:** `c093d6782ae4cb35e8c03343389bd10a83bddae0cf727ced110a6478ffa21b31`
-- **Source Repository:** https://github.com/phantomptr/ps5upload/releases
-- **Direct Download (Mirror):** https://github.com/enyutech/ps5-payload-repo/releases/download/payloads-mirror/ps5upload_v13.1.42.elf
-- **Upstream Release Asset:** https://github.com/phantomptr/ps5upload/releases/download/v13.1.42/ps5upload-13.1.42.elf
 
 #### ps5-discord-ng (`1.0.4`)
 
@@ -397,19 +397,19 @@ Dumps PS5 games and apps from pfsmnt to USB storage with a web UI (port 8081), b
 
 ### Monitoring & Debugging
 
-#### PS5 Medic (`v0.6.4`)
+#### PS5 Medic (`v0.6.5`)
 
 System check-up, plain-language diagnosis, and safe repair app with backup and undo for jailbroken PS5
 
 - **Payload ID:** `ps5-medic`
 - **Author:** `strongt1me`
-- **Version:** `v0.6.4`
-- **Last Updated:** `2026-12-17`
-- **Mirrored Filename:** `ps5-medic_v0.6.4.elf`
-- **SHA-256 Checksum:** `9c6e01811d49a2827b9a82e0103e9a5a82e94ff62b69cca969358bf3f406a8a4`
+- **Version:** `v0.6.5`
+- **Last Updated:** `2026-12-18`
+- **Mirrored Filename:** `ps5-medic_v0.6.5.elf`
+- **SHA-256 Checksum:** `26e7c7d88e7578f36917f5efe584b9cb61522412d3c2bece32112084aef8bc7c`
 - **Source Repository:** https://github.com/strongt1me/ps5-medic-ui-tool/releases
-- **Direct Download (Mirror):** https://github.com/enyutech/ps5-payload-repo/releases/download/payloads-mirror/ps5-medic_v0.6.4.elf
-- **Upstream Release Asset:** https://github.com/strongt1me/ps5-medic-ui-tool/releases/download/v0.6.4/ps5medic-launcher.elf
+- **Direct Download (Mirror):** https://github.com/enyutech/ps5-payload-repo/releases/download/payloads-mirror/ps5-medic_v0.6.5.elf
+- **Upstream Release Asset:** https://github.com/strongt1me/ps5-medic-ui-tool/releases/download/v0.6.5/ps5medic-launcher.elf
 
 #### PrefBar (`v0.4.0`)
 
