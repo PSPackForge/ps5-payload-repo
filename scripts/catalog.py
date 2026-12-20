@@ -564,6 +564,8 @@ def render_index_html(
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>{escaped_title} — PSPackForge</title>
   <meta name="description" content="Search, filter, and download curated PS5 homebrew payloads and add {escaped_url} directly to PS5 Payload Manager.">
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <meta name="theme-color" content="#0F172A">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet">
@@ -1065,15 +1067,37 @@ def render_index_html(
   <nav class="nav">
     <div class="nav-inner">
       <a href="/" class="brand">
-        <svg width="32" height="32" viewBox="0 0 64 64" fill="none" aria-hidden="true">
+        <svg width="36" height="36" viewBox="0 0 128 128" fill="none" aria-hidden="true">
           <defs>
-            <linearGradient id="pf-grad" x1="8" y1="8" x2="56" y2="56" gradientUnits="userSpaceOnUse">
-              <stop offset="0%" stop-color="#4F46E5"/>
-              <stop offset="100%" stop-color="#06B6D4"/>
+            <linearGradient id="pf-cf-core" x1="64" y1="16" x2="64" y2="116" gradientUnits="userSpaceOnUse">
+              <stop offset="0%" stop-color="#1E293B"/>
+              <stop offset="55%" stop-color="#0F172A"/>
+              <stop offset="100%" stop-color="#070B14"/>
+            </linearGradient>
+            <linearGradient id="pf-cf-blade-l" x1="18" y1="14" x2="42" y2="116" gradientUnits="userSpaceOnUse">
+              <stop offset="0%" stop-color="#F8FAFC"/>
+              <stop offset="60%" stop-color="#E2E8F0"/>
+              <stop offset="100%" stop-color="#CBD5E1"/>
+            </linearGradient>
+            <linearGradient id="pf-cf-blade-r" x1="110" y1="14" x2="86" y2="116" gradientUnits="userSpaceOnUse">
+              <stop offset="0%" stop-color="#F8FAFC"/>
+              <stop offset="60%" stop-color="#E2E8F0"/>
+              <stop offset="100%" stop-color="#CBD5E1"/>
+            </linearGradient>
+            <linearGradient id="pf-cf-led" x1="64" y1="18" x2="64" y2="114" gradientUnits="userSpaceOnUse">
+              <stop offset="0%" stop-color="#22D3EE"/>
+              <stop offset="52%" stop-color="#06B6D4"/>
+              <stop offset="100%" stop-color="#4F46E5"/>
             </linearGradient>
           </defs>
-          <rect x="4" y="4" width="56" height="56" rx="14" fill="#0F172A" stroke="url(#pf-grad)" stroke-width="3"/>
-          <path d="M20 44V20h14.5c5.8 0 9.5 3.4 9.5 8.6 0 5.3-3.7 8.7-9.5 8.7H27.5V44H20zm7.5-12.5h6.3c2.3 0 3.7-1.1 3.7-2.9 0-1.8-1.4-2.8-3.7-2.8h-6.3v5.7z" fill="url(#pf-grad)"/>
+          <path d="M37 25C43 20.5 53 18.5 64 18.5C75 18.5 85 20.5 91 25L95 114C95 115.657 93.657 117 92 117H36C34.343 117 33 115.657 33 114L37 25Z" fill="url(#pf-cf-core)"/>
+          <path d="M39.5 28.5C37.2 54 36.2 82 36 113.5" stroke="url(#pf-cf-led)" stroke-width="3.2" stroke-linecap="round"/>
+          <path d="M88.5 28.5C90.8 54 91.8 82 92 113.5" stroke="url(#pf-cf-led)" stroke-width="3.2" stroke-linecap="round"/>
+          <path d="M21 15.5C20.6 13.8 22.3 12.6 23.8 13.5L36.2 21C37.3 21.7 37.9 22.9 37.8 24.2C35.2 53.5 34.4 83.2 34.4 114.5C34.4 115.9 33.3 117 31.9 117H22.2C20.7 117 19.6 115.7 19.8 114.2C22.4 88 23.5 55.5 21 15.5Z" fill="url(#pf-cf-blade-l)"/>
+          <path d="M107 15.5C107.4 13.8 105.7 12.6 104.2 13.5L91.8 21C90.7 21.7 90.1 22.9 90.2 24.2C92.8 53.5 93.6 83.2 93.6 114.5C93.6 115.9 94.7 117 96.1 117H105.8C107.3 117 108.4 115.7 108.2 114.2C105.6 88 104.5 55.5 107 15.5Z" fill="url(#pf-cf-blade-r)"/>
+          <path d="M48 62L63.2 70.6V88L48 79.4V62Z" fill="#4F46E5"/>
+          <path d="M80 62L64.8 70.6V88L80 79.4V62Z" fill="#06B6D4"/>
+          <path d="M64 43L79 51.6L64 60L49 51.6L64 43Z" fill="#67E8F9"/>
         </svg>
         <div>
           <div class="brand-title font-heading">PSPackForge Payloads</div>
@@ -1117,6 +1141,8 @@ def render_index_html(
         </ol>
       </div>
     </section>
+
+    <section id="featured-helper" class="panel" style="display:none;margin-bottom:1.25rem;border-color:color-mix(in srgb, var(--accent-2) 55%, var(--border));background:linear-gradient(135deg, color-mix(in srgb, var(--accent) 9%, var(--surface)), color-mix(in srgb, var(--accent-2) 8%, var(--surface)));"></section>
 
     <section class="toolbar" aria-label="Filter and sort payloads">
       <div class="toolbar-top">
@@ -1275,16 +1301,49 @@ def render_index_html(
             .some((v) => String(v || '').toLowerCase().includes(q));
         }});
         filtered.sort((a, b) => {{
+          if (state.sort === 'updated') {{
+            if (a.id === 'pspackforge-helper' && b.id !== 'pspackforge-helper') return -1;
+            if (b.id === 'pspackforge-helper' && a.id !== 'pspackforge-helper') return 1;
+            const d = String(b.last_update || '').localeCompare(String(a.last_update || ''));
+            return d !== 0 ? d : String(a.name).localeCompare(String(b.name));
+          }}
           if (state.sort === 'name-asc') return String(a.name).localeCompare(String(b.name));
           if (state.sort === 'name-desc') return String(b.name).localeCompare(String(a.name));
-          if (state.sort === 'category') {{
-            const c = String(a.category).localeCompare(String(b.category));
-            return c !== 0 ? c : String(a.name).localeCompare(String(b.name));
-          }}
-          const d = String(b.last_update || '').localeCompare(String(a.last_update || ''));
-          return d !== 0 ? d : String(a.name).localeCompare(String(b.name));
+          const c = String(a.category).localeCompare(String(b.category));
+          return c !== 0 ? c : String(a.name).localeCompare(String(b.name));
         }});
         return filtered;
+      }}
+
+      function renderFeaturedHelper() {{
+        const elFeatured = document.getElementById('featured-helper');
+        const helper = allPayloads.find((p) => p.id === 'pspackforge-helper');
+        if (!helper || !elFeatured) return;
+        const iconHtml = helper.icon
+          ? `<img class="payload-icon" style="width:56px;height:56px;" src="${{esc(helper.icon)}}" alt="">`
+          : `<div class="payload-icon" style="width:56px;height:56px;">PF</div>`;
+        elFeatured.style.display = 'block';
+        elFeatured.innerHTML = `
+          <div style="display:flex;justify-content:space-between;align-items:center;gap:1.1rem;flex-wrap:wrap;">
+            <div style="display:flex;gap:0.95rem;align-items:flex-start;flex:1;min-width:260px;">
+              ${{iconHtml}}
+              <div>
+                <div style="display:flex;flex-wrap:wrap;gap:0.45rem;align-items:center;">
+                  <span class="badge">Official PSPackForge Companion ELF</span>
+                  ${{helper.version ? `<span class="badge badge-neutral font-mono">${{esc(helper.version)}}</span>` : ''}}
+                  <span class="badge badge-neutral font-mono">Port 7773</span>
+                </div>
+                <h2 class="font-heading" style="margin:0.35rem 0 0.25rem;font-size:1.25rem;">${{esc(helper.name)}}</h2>
+                <p style="margin:0;font-size:0.86rem;color:var(--text-muted);">${{esc(helper.description || '')}}</p>
+              </div>
+            </div>
+            <div style="display:flex;gap:0.55rem;flex-wrap:wrap;align-items:center;">
+              <button type="button" class="btn-secondary" data-featured-detail="pspackforge-helper">Details &amp; SHA-256</button>
+              <a class="btn-secondary" href="https://pspackforge.com/downloads" target="_blank" rel="noopener">Get Desktop App</a>
+              <a class="btn-primary" href="${{esc(helper.url)}}">Download .elf</a>
+            </div>
+          </div>`;
+        elFeatured.querySelector('[data-featured-detail]')?.addEventListener('click', () => openModal('pspackforge-helper'));
       }}
 
       function render() {{
@@ -1405,7 +1464,8 @@ def render_index_html(
         if (!btn) return;
         state.category = btn.getAttribute('data-cat');
         state.page = 1;
-        render();
+        renderFeaturedHelper();
+      render();
       }});
       elGrid.addEventListener('click', (e) => {{
         const btn = e.target.closest('[data-detail]');
@@ -1415,30 +1475,35 @@ def render_index_html(
         const btn = e.target.closest('[data-page]');
         if (!btn || btn.disabled) return;
         state.page = Number(btn.getAttribute('data-page'));
-        render();
+        renderFeaturedHelper();
+      render();
         window.scrollTo({{ top: 0, behavior: 'smooth' }});
       }});
       elSearch.addEventListener('input', () => {{
         state.query = elSearch.value;
         state.page = 1;
-        render();
+        renderFeaturedHelper();
+      render();
       }});
       elSort.addEventListener('change', () => {{
         state.sort = elSort.value;
         state.page = 1;
-        render();
+        renderFeaturedHelper();
+      render();
       }});
       elPageSize.addEventListener('change', () => {{
         state.pageSize = elPageSize.value;
         state.page = 1;
-        render();
+        renderFeaturedHelper();
+      render();
       }});
       elReset.addEventListener('click', () => {{
         state.query = '';
         state.category = 'all';
         state.page = 1;
         elSearch.value = '';
-        render();
+        renderFeaturedHelper();
+      render();
       }});
       window.addEventListener('keydown', (e) => {{
         if (e.key === '/' && document.activeElement !== elSearch && !modal.classList.contains('open')) {{
@@ -1449,6 +1514,7 @@ def render_index_html(
         }}
       }});
 
+      renderFeaturedHelper();
       render();
     }})();
   </script>
@@ -1488,6 +1554,10 @@ def build_pages_site(
     details_src = ROOT_DIR / "details"
     if details_src.is_dir():
         shutil.copytree(details_src, site_dir / "details")
+
+    favicon_src = ROOT_DIR / "assets" / "favicon.svg"
+    if favicon_src.is_file():
+        shutil.copy2(favicon_src, site_dir / "favicon.svg")
 
     owner, repo = detect_github_repo(config)
     configured_url = config.get("catalog_url")

@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" fill="none">
+  <defs>
+    <linearGradient id="pf-fav-bg" x1="16" y1="16" x2="112" y2="112" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#1E293B" />
+      <stop offset="100%" stop-color="#0B1120" />
+    </linearGradient>
+    <linearGradient id="pf-fav-led" x1="64" y1="24" x2="64" y2="108" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#22D3EE" />
+      <stop offset="55%" stop-color="#06B6D4" />
+      <stop offset="100%" stop-color="#4F46E5" />
+    </linearGradient>
+  </defs>
+  <rect width="128" height="128" rx="28" fill="url(#pf-fav-bg)" />
+  <rect x="2" y="2" width="124" height="124" rx="26" stroke="#334155" stroke-width="2" />
+
+  <!-- Core -->
+  <path d="M40 28C45.5 24 54.5 22.5 64 22.5C73.5 22.5 82.5 24 88 28L91.5 106H36.5L40 28Z" fill="#090E1A" />
+  <!-- LED Lightbars -->
+  <path d="M42.5 31C40.5 53 39.6 78 39.4 104" stroke="url(#pf-fav-led)" stroke-width="3.6" stroke-linecap="round" />
+  <path d="M85.5 31C87.5 53 88.4 78 88.6 104" stroke="url(#pf-fav-led)" stroke-width="3.6" stroke-linecap="round" />
+  <!-- Outer Blades -->
+  <path d="M25.5 19.5C25.1 17.8 26.7 16.7 28.2 17.6L39.5 24.4C40.5 25 41 26.2 40.9 27.4C38.6 53 37.8 79 37.8 106H26.5C25.1 106 24.1 104.8 24.3 103.4C26.7 80 27.8 52.5 25.5 19.5Z" fill="#E2E8F0" />
+  <path d="M102.5 19.5C102.9 17.8 101.3 16.7 99.8 17.6L88.5 24.4C87.5 25 87 26.2 87.1 27.4C89.4 53 90.2 79 90.2 106H101.5C102.9 106 103.9 104.8 103.7 103.4C101.3 80 100.2 52.5 102.5 19.5Z" fill="#E2E8F0" />
+  <!-- Center Unlocked Cube -->
+  <path d="M50 61.5L63.2 69V84.5L50 77V61.5Z" fill="#4F46E5" />
+  <path d="M78 61.5L64.8 69V84.5L78 77V61.5Z" fill="#06B6D4" />
+  <path d="M64 44.5L77.5 52.2L64 59.8L50.5 52.2L64 44.5Z" fill="#67E8F9" />
+</svg>
