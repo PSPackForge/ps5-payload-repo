@@ -9,7 +9,7 @@
 
 | Payload | Version | Description | Last Updated | Source | Direct Download |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| **PSPackForge-Helper** | `v0.2.0` | PSPackForge companion daemon (port 7773) for HTTP Range Stream & Install, instant on-console Delete/Copy, and SHA-256 verification | `2026-12-20` | [Source](https://pspackforge.com) | [Download `.elf`](https://github.com/PSPackForge/ps5-payload-repo/releases/download/payloads-mirror/PSPackForge-Helper_v0.2.0.elf) |
+| **PSPackForge-Helper** | `v0.3.0` | PSPackForge companion daemon (port 7773) for HTTP Range Stream & Install, instant on-console Delete/Copy, and SHA-256 verification | `2026-12-20` | [Source](https://pspackforge.com) | [Download `.elf`](https://github.com/PSPackForge/ps5-payload-repo/releases/download/payloads-mirror/PSPackForge-Helper_v0.3.0.elf) |
 | **ps5upload** | `v13.1.49` | Fast, reliable transfers from your computer or phone to your PS5 (requires companion app) | `2026-12-20` | [Source](https://github.com/phantomptr/ps5upload/releases) | [Download `.elf`](https://github.com/PSPackForge/ps5-payload-repo/releases/download/payloads-mirror/ps5upload_v13.1.49.elf) |
 | **PS5 Dump Forge** | `v0.7.0` | Converts and edits PS5 game dumps (folders, exFAT, FPKG, archives) with a web UI on port 8095 | `2026-12-19` | [Source](https://github.com/quer3q/ps5-dump-forge/releases) | [Download `.elf`](https://github.com/PSPackForge/ps5-payload-repo/releases/download/payloads-mirror/ps5-dump-forge_v0.7.0.elf) |
 | **PS5 Medic** | `v0.6.5` | System check-up, plain-language diagnosis, and safe repair app with backup and undo for jailbroken PS5 | `2026-12-18` | [Source](https://github.com/strongt1me/ps5-medic-ui-tool/releases) | [Download `.elf`](https://github.com/PSPackForge/ps5-payload-repo/releases/download/payloads-mirror/ps5-medic_v0.6.5.elf) |
@@ -225,19 +225,19 @@ Lets you sideload system libraries into PS5 games
 
 ### Networking & Servers
 
-#### PSPackForge-Helper (`v0.2.0`)
+#### PSPackForge-Helper (`v0.3.0`)
 
 PSPackForge companion daemon (port 7773) for HTTP Range Stream & Install, instant on-console Delete/Copy, and SHA-256 verification
 
 - **Payload ID:** `pspackforge-helper`
 - **Author:** `Enyutech LLC`
-- **Version:** `v0.2.0`
+- **Version:** `v0.3.0`
 - **Last Updated:** `2026-12-20`
-- **Mirrored Filename:** `PSPackForge-Helper_v0.2.0.elf`
-- **SHA-256 Checksum:** `d3ce6b44155045fbc961a5229ed05bca0c439d3b8017319779a4e28570d4b2e7`
+- **Mirrored Filename:** `PSPackForge-Helper_v0.3.0.elf`
+- **SHA-256 Checksum:** `0ec4f8498e2b7f43acefbffbd8d54aa31cf24850ccaed12192175e6ad16f4427`
 - **Source Repository:** https://pspackforge.com
-- **Direct Download (Mirror):** https://github.com/PSPackForge/ps5-payload-repo/releases/download/payloads-mirror/PSPackForge-Helper_v0.2.0.elf
-- **Upstream Release Asset:** https://pspackforge.com/downloads/v0.2.0/PSPackForge-Helper.elf
+- **Direct Download (Mirror):** https://github.com/PSPackForge/ps5-payload-repo/releases/download/payloads-mirror/PSPackForge-Helper_v0.3.0.elf
+- **Upstream Release Asset:** https://pspackforge.com/downloads/v0.3.0/PSPackForge-Helper.elf
 
 #### ps5upload (`v13.1.49`)
 

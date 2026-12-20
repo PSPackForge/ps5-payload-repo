@@ -5,16 +5,16 @@
     {
       "id": "pspackforge-helper",
       "name": "PSPackForge-Helper",
-      "filename": "PSPackForge-Helper_v0.2.0.elf",
-      "url": "https://github.com/PSPackForge/ps5-payload-repo/releases/download/payloads-mirror/PSPackForge-Helper_v0.2.0.elf",
-      "version": "v0.2.0",
+      "filename": "PSPackForge-Helper_v0.3.0.elf",
+      "url": "https://github.com/PSPackForge/ps5-payload-repo/releases/download/payloads-mirror/PSPackForge-Helper_v0.3.0.elf",
+      "version": "v0.3.0",
       "last_update": "2026-12-20",
-      "checksum": "d3ce6b44155045fbc961a5229ed05bca0c439d3b8017319779a4e28570d4b2e7",
+      "checksum": "0ec4f8498e2b7f43acefbffbd8d54aa31cf24850ccaed12192175e6ad16f4427",
       "category": "Networking & Servers",
       "description": "PSPackForge companion daemon (port 7773) for HTTP Range Stream & Install, instant on-console Delete/Copy, and SHA-256 verification",
       "author": "Enyutech LLC",
       "source": "https://pspackforge.com",
-      "source_direct": "https://pspackforge.com/downloads/v0.2.0/PSPackForge-Helper.elf",
+      "source_direct": "https://pspackforge.com/downloads/v0.3.0/PSPackForge-Helper.elf",
       "icon_key": "4d20980fc581658ef861a19f6769a5cc8503cce930995e09382dcb743f940936"
     },
     {
