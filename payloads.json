@@ -3,6 +3,21 @@
   "icons_url": "icons.json",
   "payloads": [
     {
+      "id": "pspackforge-helper",
+      "name": "PSPackForge-Helper",
+      "filename": "PSPackForge-Helper_v0.2.0.elf",
+      "url": "https://github.com/PSPackForge/ps5-payload-repo/releases/download/payloads-mirror/PSPackForge-Helper_v0.2.0.elf",
+      "version": "v0.2.0",
+      "last_update": "2026-12-20",
+      "checksum": "ccc4ca5de4b0c0ceb04bac7b7698645e5922bd4d0b93e7d8d189e7e74766aeca",
+      "category": "Networking & Servers",
+      "description": "PSPackForge companion daemon (port 7773) for HTTP Range Stream & Install, instant on-console Delete/Copy, and SHA-256 verification",
+      "author": "Enyutech LLC",
+      "source": "https://pspackforge.com",
+      "source_direct": "https://pspackforge.com/downloads/latest/PSPackForge-Helper.elf",
+      "icon_key": "4d20980fc581658ef861a19f6769a5cc8503cce930995e09382dcb743f940936"
+    },
+    {
       "id": "ps5upload",
       "name": "ps5upload",
       "filename": "ps5upload_v13.1.46.elf",
@@ -32,21 +47,6 @@
       "source_direct": "https://github.com/quer3q/ps5-dump-forge/releases/download/v0.7.0/ps5-dump-forge-0.7.0-ps5.elf",
       "details_url": "https://github.com/quer3q/ps5-dump-forge#readme",
       "icon_key": "0ea6c1a0418e62e455df3e1210508dcb9e817d4ffeb1036adb3fb018ba02e8a0"
-    },
-    {
-      "id": "pspackforge-helper",
-      "name": "PSPackForge-Helper",
-      "filename": "PSPackForge-Helper_v0.2.0.elf",
-      "url": "https://github.com/enyutech/ps5-payload-repo/releases/download/payloads-mirror/PSPackForge-Helper_v0.2.0.elf",
-      "version": "v0.2.0",
-      "last_update": "2026-12-18",
-      "checksum": "7b65e418c111b521e3e209dd9154f45a9497eece832434b1877b31da13b058dc",
-      "category": "Networking & Servers",
-      "description": "PSPackForge companion daemon (port 7773) for HTTP Range Stream & Install, instant on-console Delete/Copy, and SHA-256 verification",
-      "author": "Enyutech LLC",
-      "source": "https://pspackforge.com",
-      "source_direct": "https://github.com/enyutech/ps5-payload-repo/releases/download/pspackforge-helper-v0.2.0/PSPackForge-Helper_v0.2.0.elf",
-      "icon_key": "4d20980fc581658ef861a19f6769a5cc8503cce930995e09382dcb743f940936"
     },
     {
       "id": "ps5-medic",

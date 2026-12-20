@@ -9,9 +9,9 @@
 
 | Payload | Version | Description | Last Updated | Source | Direct Download |
 | :--- | :--- | :--- | :--- | :--- | :--- |
+| **PSPackForge-Helper** | `v0.2.0` | PSPackForge companion daemon (port 7773) for HTTP Range Stream & Install, instant on-console Delete/Copy, and SHA-256 verification | `2026-12-20` | [Source](https://pspackforge.com) | [Download `.elf`](https://github.com/PSPackForge/ps5-payload-repo/releases/download/payloads-mirror/PSPackForge-Helper_v0.2.0.elf) |
 | **ps5upload** | `v13.1.46` | Fast, reliable transfers from your computer or phone to your PS5 (requires companion app) | `2026-12-19` | [Source](https://github.com/phantomptr/ps5upload/releases) | [Download `.elf`](https://github.com/PSPackForge/ps5-payload-repo/releases/download/payloads-mirror/ps5upload_v13.1.46.elf) |
 | **PS5 Dump Forge** | `v0.7.0` | Converts and edits PS5 game dumps (folders, exFAT, FPKG, archives) with a web UI on port 8095 | `2026-12-19` | [Source](https://github.com/quer3q/ps5-dump-forge/releases) | [Download `.elf`](https://github.com/PSPackForge/ps5-payload-repo/releases/download/payloads-mirror/ps5-dump-forge_v0.7.0.elf) |
-| **PSPackForge-Helper** | `v0.2.0` | PSPackForge companion daemon (port 7773) for HTTP Range Stream & Install, instant on-console Delete/Copy, and SHA-256 verification | `2026-12-18` | [Source](https://pspackforge.com) | [Download `.elf`](https://github.com/enyutech/ps5-payload-repo/releases/download/payloads-mirror/PSPackForge-Helper_v0.2.0.elf) |
 | **PS5 Medic** | `v0.6.5` | System check-up, plain-language diagnosis, and safe repair app with backup and undo for jailbroken PS5 | `2026-12-18` | [Source](https://github.com/strongt1me/ps5-medic-ui-tool/releases) | [Download `.elf`](https://github.com/PSPackForge/ps5-payload-repo/releases/download/payloads-mirror/ps5-medic_v0.6.5.elf) |
 | **ps5-discord-ng** | `1.0.4` | Native Discord Game Base voice chat and Go Live streaming (up to 4K60) on jailbroken PS5 with no PSN required (FW 11.00-13.60) | `2026-12-18` | [Source](https://github.com/geodox/ps5-discord-ng/releases) | [Download `.elf`](https://github.com/PSPackForge/ps5-payload-repo/releases/download/payloads-mirror/ps5-discord-ng_1.0.4.elf) |
 | **PS5 Themes (Stop)** | `v2.05` | Cleanly stops the PS5 Themes overlay daemon and restores the stock PS5 home screen | `2026-12-17` | [Source](https://github.com/Blaze414/ps5-theme/releases) | [Download `.elf`](https://github.com/PSPackForge/ps5-payload-repo/releases/download/payloads-mirror/ps5-theme-stop_v2.05.elf) |
@@ -225,6 +225,20 @@ Lets you sideload system libraries into PS5 games
 
 ### Networking & Servers
 
+#### PSPackForge-Helper (`v0.2.0`)
+
+PSPackForge companion daemon (port 7773) for HTTP Range Stream & Install, instant on-console Delete/Copy, and SHA-256 verification
+
+- **Payload ID:** `pspackforge-helper`
+- **Author:** `Enyutech LLC`
+- **Version:** `v0.2.0`
+- **Last Updated:** `2026-12-20`
+- **Mirrored Filename:** `PSPackForge-Helper_v0.2.0.elf`
+- **SHA-256 Checksum:** `ccc4ca5de4b0c0ceb04bac7b7698645e5922bd4d0b93e7d8d189e7e74766aeca`
+- **Source Repository:** https://pspackforge.com
+- **Direct Download (Mirror):** https://github.com/PSPackForge/ps5-payload-repo/releases/download/payloads-mirror/PSPackForge-Helper_v0.2.0.elf
+- **Upstream Release Asset:** https://pspackforge.com/downloads/latest/PSPackForge-Helper.elf
+
 #### ps5upload (`v13.1.46`)
 
 Fast, reliable transfers from your computer or phone to your PS5 (requires companion app)
@@ -238,20 +252,6 @@ Fast, reliable transfers from your computer or phone to your PS5 (requires compa
 - **Source Repository:** https://github.com/phantomptr/ps5upload/releases
 - **Direct Download (Mirror):** https://github.com/PSPackForge/ps5-payload-repo/releases/download/payloads-mirror/ps5upload_v13.1.46.elf
 - **Upstream Release Asset:** https://github.com/phantomptr/ps5upload/releases/download/v13.1.46/ps5upload-13.1.46.elf
-
-#### PSPackForge-Helper (`v0.2.0`)
-
-PSPackForge companion daemon (port 7773) for HTTP Range Stream & Install, instant on-console Delete/Copy, and SHA-256 verification
-
-- **Payload ID:** `pspackforge-helper`
-- **Author:** `Enyutech LLC`
-- **Version:** `v0.2.0`
-- **Last Updated:** `2026-12-18`
-- **Mirrored Filename:** `PSPackForge-Helper_v0.2.0.elf`
-- **SHA-256 Checksum:** `7b65e418c111b521e3e209dd9154f45a9497eece832434b1877b31da13b058dc`
-- **Source Repository:** https://pspackforge.com
-- **Direct Download (Mirror):** https://github.com/enyutech/ps5-payload-repo/releases/download/payloads-mirror/PSPackForge-Helper_v0.2.0.elf
-- **Upstream Release Asset:** https://github.com/enyutech/ps5-payload-repo/releases/download/pspackforge-helper-v0.2.0/PSPackForge-Helper_v0.2.0.elf
 
 #### ps5-discord-ng (`1.0.4`)
 
