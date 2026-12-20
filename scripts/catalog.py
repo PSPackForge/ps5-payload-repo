@@ -517,11 +517,24 @@ def render_index_html(
     entries: list[dict[str, Any]],
     catalog_url: str,
     icons: dict[str, str] | None = None,
+    ga_measurement_id: str = "",
 ) -> str:
     escaped_title = html.escape(catalog_name)
     escaped_url = html.escape(catalog_url)
     generated_at = datetime.now(timezone.utc).strftime("%Y-%m-%d %H:%M UTC")
     icons_map = icons or {}
+    clean_ga_id = ga_measurement_id.strip()
+    ga_snippet = (
+        f"""  <script async src="https://www.googletagmanager.com/gtag/js?id={html.escape(clean_ga_id)}" fetchpriority="low"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){{dataLayer.push(arguments);}}
+    gtag('js', new Date());
+    gtag('config', '{html.escape(clean_ga_id)}');
+  </script>\n"""
+        if clean_ga_id
+        else ""
+    )
 
     payload_records: list[dict[str, Any]] = []
     categories_set: set[str] = set()
@@ -580,7 +593,7 @@ def render_index_html(
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet">
-  <style>
+{ga_snippet}  <style>
     :root {{
       --bg: #f8fafc;
       --surface: #ffffff;
@@ -1323,6 +1336,7 @@ def render_index_html(
           ? window.location.href.replace(/\\/(index\\.html)?([?#].*)?$/, '') + '/payloads.json'
           : data.catalogUrl;
         navigator.clipboard.writeText(originUrl || data.catalogUrl).then(() => {{
+          if (typeof window.gtag === 'function') window.gtag('event', 'copy_repo_url', {{ repo_url: originUrl || data.catalogUrl }});
           const prev = btn.textContent;
           btn.textContent = 'Copied!';
           setTimeout(() => {{ btn.textContent = prev; }}, 1800);
@@ -1453,7 +1467,7 @@ def render_index_html(
                   <button type="button" class="btn-secondary" data-detail="${{esc(p.id)}}">Details</button>
                   ${{p.source ? `<a class="btn-secondary" href="${{esc(p.source)}}" target="_blank" rel="noopener">Source</a>` : ''}}
                 </div>
-                <a class="btn-primary" href="${{esc(p.url)}}">Download</a>
+                <a class="btn-primary" href="${{esc(p.url)}}" data-dl-id="${{esc(p.id)}}">Download</a>
               </div>
             </article>`;
         }}).join('');
@@ -1526,6 +1540,10 @@ def render_index_html(
       elGrid.addEventListener('click', (e) => {{
         const btn = e.target.closest('[data-detail]');
         if (btn) openModal(btn.getAttribute('data-detail'));
+        const dl = e.target.closest('[data-dl-id]');
+        if (dl && typeof window.gtag === 'function') {{
+          window.gtag('event', 'download_payload', {{ payload_id: dl.getAttribute('data-dl-id') }});
+        }}
       }});
       elPagination.addEventListener('click', (e) => {{
         const btn = e.target.closest('[data-page]');
@@ -1622,9 +1640,16 @@ def build_pages_site(
         if isinstance(configured_url, str) and configured_url.strip()
         else compute_pages_catalog_url(owner, repo)
     )
+    ga_id = os.environ.get("GA_MEASUREMENT_ID", "").strip()
     atomic_write_text(
         site_dir / "index.html",
-        render_index_html(catalog_name=catalog_name, entries=entries, catalog_url=catalog_url, icons=icons),
+        render_index_html(
+            catalog_name=catalog_name,
+            entries=entries,
+            catalog_url=catalog_url,
+            icons=icons,
+            ga_measurement_id=ga_id,
+        ),
     )
     atomic_write_text(site_dir / ".nojekyll", "")
     return site_dir

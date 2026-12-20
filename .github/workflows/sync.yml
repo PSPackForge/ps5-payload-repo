@@ -55,6 +55,7 @@ jobs:
         id: sync
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GA_MEASUREMENT_ID: ${{ vars.GA_MEASUREMENT_ID }}
         run: |
           EXTRA_ARGS=""
           if [ "${{ inputs.force_refresh }}" = "true" ]; then
