@@ -558,10 +558,21 @@ def render_index_html(
     ).replace("</", "<\\/")
 
     return f"""<!DOCTYPE html>
-<html lang="en" class="dark">
+<html lang="en">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <script>
+    try {{
+      var stored = localStorage.getItem('pspf_payloads_theme');
+      var prefersDark = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
+      var useDark = stored === 'dark' ? true : stored === 'light' ? false : prefersDark;
+      document.documentElement.classList.toggle('dark', useDark);
+    }} catch (e) {{
+      document.documentElement.classList.add('dark');
+    }}
+  </script>
   <title>{escaped_title} — PSPackForge</title>
   <meta name="description" content="Search, filter, and download curated PS5 homebrew payloads and add {escaped_url} directly to PS5 Payload Manager.">
   <link rel="icon" type="image/svg+xml" href="favicon.svg">
@@ -663,14 +674,32 @@ def render_index_html(
       background: var(--surface);
       border-color: var(--border);
     }}
-    .theme-btn {{
-      padding: 0.42rem 0.75rem;
-      border-radius: 8px;
-      font-size: 0.8rem;
-      font-weight: 600;
+    .theme-group {{
+      display: inline-flex;
+      align-items: center;
+      gap: 2px;
+      padding: 2px;
+      border-radius: 9px;
       border: 1px solid var(--border);
       background: var(--surface);
-      color: var(--text);
+    }}
+    .theme-btn {{
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 28px;
+      height: 28px;
+      padding: 0;
+      border-radius: 7px;
+      border: none;
+      background: transparent;
+      color: var(--text-muted);
+      transition: all 0.15s ease;
+    }}
+    .theme-btn:hover {{ color: var(--text); }}
+    .theme-btn.active {{
+      background: var(--accent-2);
+      color: var(--accent-2-text);
     }}
 
     .container {{
@@ -1108,7 +1137,17 @@ def render_index_html(
         <a class="nav-link" href="https://pspackforge.com" target="_blank" rel="noopener">PSPackForge App</a>
         <a class="nav-link" href="https://github.com/PSPackForge/ps5-payload-repo" target="_blank" rel="noopener">GitHub Repo</a>
         <a class="nav-link font-mono" href="payloads.json">payloads.json</a>
-        <button type="button" class="theme-btn" id="theme-toggle" aria-label="Toggle color theme">Light</button>
+        <div class="theme-group" role="group" aria-label="Color theme">
+          <button type="button" class="theme-btn" data-theme-opt="system" aria-label="System theme" title="System theme">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8"/><path d="M12 17v4"/></svg>
+          </button>
+          <button type="button" class="theme-btn" data-theme-opt="light" aria-label="Light theme" title="Light theme">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2"/><path d="M12 20v2"/><path d="m4.93 4.93 1.41 1.41"/><path d="m17.66 17.66 1.41 1.41"/><path d="M2 12h2"/><path d="M20 12h2"/><path d="m6.34 17.66-1.41 1.41"/><path d="m19.07 4.93-1.41 1.41"/></svg>
+          </button>
+          <button type="button" class="theme-btn" data-theme-opt="dark" aria-label="Dark theme" title="Dark theme">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></svg>
+          </button>
+        </div>
       </div>
     </div>
   </nav>
@@ -1249,17 +1288,34 @@ def render_index_html(
       const elPageSize = document.getElementById('page-size-select');
 
       const rootEl = document.documentElement;
-      const themeBtn = document.getElementById('theme-toggle');
-      const savedTheme = localStorage.getItem('pspf_payloads_theme');
-      if (savedTheme === 'light') {{
-        rootEl.classList.remove('dark');
-        themeBtn.textContent = 'Dark';
-      }}
-      themeBtn.addEventListener('click', () => {{
-        const isDark = rootEl.classList.toggle('dark');
-        localStorage.setItem('pspf_payloads_theme', isDark ? 'dark' : 'light');
-        themeBtn.textContent = isDark ? 'Light' : 'Dark';
+      const themeBtns = Array.from(document.querySelectorAll('[data-theme-opt]'));
+      const mediaDark = window.matchMedia ? window.matchMedia('(prefers-color-scheme: dark)') : null;
+      const getPref = () => {{
+        const v = localStorage.getItem('pspf_payloads_theme');
+        return (v === 'light' || v === 'dark') ? v : 'system';
+      }};
+      const applyTheme = () => {{
+        const pref = getPref();
+        const isDark = pref === 'dark' || (pref === 'system' && (!mediaDark || mediaDark.matches));
+        rootEl.classList.toggle('dark', isDark);
+        const meta = document.querySelector('meta[name="color-scheme"]');
+        if (meta) meta.content = pref === 'system' ? 'light dark' : pref;
+        for (const btn of themeBtns) {{
+          const active = btn.getAttribute('data-theme-opt') === pref;
+          btn.classList.toggle('active', active);
+          btn.setAttribute('aria-pressed', active ? 'true' : 'false');
+        }}
+      }};
+      themeBtns.forEach((btn) => {{
+        btn.addEventListener('click', () => {{
+          const next = btn.getAttribute('data-theme-opt');
+          if (next === 'system') localStorage.removeItem('pspf_payloads_theme');
+          else localStorage.setItem('pspf_payloads_theme', next);
+          applyTheme();
+        }});
       }});
+      if (mediaDark) mediaDark.addEventListener('change', applyTheme);
+      applyTheme();
 
       document.getElementById('copy-url-btn').addEventListener('click', (e) => {{
         const btn = e.currentTarget;
