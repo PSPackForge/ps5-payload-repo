@@ -199,4 +199,4 @@ jobs:
 
           SSH_OPTS="-i $RUNNER_TEMP/ssh/deploy_key -o IdentitiesOnly=yes -o UserKnownHostsFile=$RUNNER_TEMP/ssh/known_hosts -o StrictHostKeyChecking=yes"
           ssh $SSH_OPTS "${VPS_USER}@${VPS_HOST}" "mkdir -p /var/www/ps5-payloads/dist"
-          rsync -avz --delete -e "ssh $SSH_OPTS" "site-dist/" "${VPS_USER}@${VPS_HOST}:/var/www/ps5-payloads/dist/"
+          rsync -avz --delete --chmod=D755,F644 -e "ssh $SSH_OPTS" "site-dist/" "${VPS_USER}@${VPS_HOST}:/var/www/ps5-payloads/dist/"
