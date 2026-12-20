@@ -1,5 +1,6 @@
 {
-  "catalog_name": "Enyutech Curated Payloads",
+  "catalog_name": "PSPackForge Curated Payloads",
+  "catalog_url": "https://payloads.pspackforge.com/payloads.json",
   "release_tag": "payloads-mirror",
   "sources": [
     {
@@ -7,7 +8,7 @@
       "name": "PSPackForge-Helper",
       "filename_stem": "PSPackForge-Helper",
       "source": "https://pspackforge.com",
-      "direct_url": "https://github.com/enyutech/ps5-payload-repo/releases/download/pspackforge-helper-v0.2.0/PSPackForge-Helper_v0.2.0.elf",
+      "direct_url": "https://github.com/PSPackForge/ps5-payload-repo/releases/download/pspackforge-helper-v0.2.0/PSPackForge-Helper_v0.2.0.elf",
       "version": "v0.2.0",
       "author": "Enyutech LLC",
       "category": "Networking & Servers",

@@ -523,208 +523,934 @@ def render_index_html(
     generated_at = datetime.now(timezone.utc).strftime("%Y-%m-%d %H:%M UTC")
     icons_map = icons or {}
 
-    rows_html: list[str] = []
+    payload_records: list[dict[str, Any]] = []
+    categories_set: set[str] = set()
     for item in entries:
-        name = html.escape(item.get("name", item["id"]))
-        pid = html.escape(item["id"])
-        cat = html.escape(item.get("category", "Uncategorized"))
-        ver = html.escape(item.get("version", "—"))
-        updated = html.escape(item.get("last_update", "—"))
-        desc = html.escape(item.get("description", ""))
-        checksum = item.get("checksum", "")
-        short_hash = html.escape(checksum[:12] + "…") if checksum else "—"
-        dl_url = html.escape(item["url"])
-        src_url = html.escape(item.get("source", ""))
-        src_link = (
-            f'<a href="{src_url}" target="_blank" rel="noopener">Upstream</a> · ' if src_url else ""
-        )
+        cat = str(item.get("category") or "Uncategorized").strip() or "Uncategorized"
+        categories_set.add(cat)
         icon_uri = icons_map.get(item.get("icon_key", ""), "")
-        icon_html = (
-            f'<img class="payload-icon" src="{html.escape(icon_uri)}" alt="" loading="lazy">'
-            if icon_uri
-            else '<div class="payload-icon placeholder"></div>'
+        payload_records.append(
+            {
+                "id": item["id"],
+                "name": item.get("name", item["id"]),
+                "filename": item.get("filename", ""),
+                "url": item["url"],
+                "version": item.get("version", ""),
+                "last_update": item.get("last_update", ""),
+                "checksum": item.get("checksum", ""),
+                "category": cat,
+                "description": item.get("description", ""),
+                "author": item.get("author", ""),
+                "source": item.get("source", ""),
+                "source_direct": item.get("source_direct", ""),
+                "icon": icon_uri,
+            }
         )
 
-        rows_html.append(
-            f"""
-            <tr>
-              <td>
-                <div class="payload-cell">
-                  {icon_html}
-                  <div>
-                    <div class="payload-name">{name}</div>
-                    <div class="payload-id">id: <code>{pid}</code></div>
-                    {f'<div class="payload-desc">{desc}</div>' if desc else ''}
-                  </div>
-                </div>
-              </td>
-              <td><span class="badge">{cat}</span></td>
-              <td><code>{ver}</code></td>
-              <td><code>{updated}</code></td>
-              <td title="{html.escape(checksum)}"><code>{short_hash}</code></td>
-              <td class="actions">{src_link}<a href="{dl_url}">Download</a></td>
-            </tr>"""
-        )
-
-    table_section = (
-        f"""
-        <div class="table-wrap">
-          <table>
-            <thead>
-              <tr>
-                <th>Payload</th>
-                <th>Category</th>
-                <th>Version</th>
-                <th>Updated</th>
-                <th>SHA-256</th>
-                <th>Links</th>
-              </tr>
-            </thead>
-            <tbody>
-              {''.join(rows_html)}
-            </tbody>
-          </table>
-        </div>
-        """
-        if rows_html
-        else """
-        <div class="empty">
-          <p>No payloads synced yet. Add upstream repositories to <code>sources.json</code> and push to <code>main</code> (or trigger the GitHub Action).</p>
-        </div>
-        """
-    )
+    embedded_data = json.dumps(
+        {
+            "catalogUrl": catalog_url,
+            "generatedAt": generated_at,
+            "payloads": payload_records,
+            "categories": sorted(categories_set, key=lambda c: c.lower()),
+        },
+        separators=(",", ":"),
+    ).replace("</", "<\\/")
 
     return f"""<!DOCTYPE html>
-<html lang="en">
+<html lang="en" class="dark">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>{escaped_title} — PS5 Payload Manager Repository</title>
+  <title>{escaped_title} — PSPackForge</title>
+  <meta name="description" content="Search, filter, and download curated PS5 homebrew payloads and add {escaped_url} directly to PS5 Payload Manager.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet">
   <style>
     :root {{
+      --bg: #f8fafc;
+      --surface: #ffffff;
+      --surface-alt: #f1f5f9;
+      --border: #e2e8f0;
+      --text: #0f172a;
+      --text-muted: #475569;
+      --accent: #4f46e5;
+      --accent-2: #0e7490;
+      --accent-2-text: #ffffff;
+      --badge-bg: rgba(79, 70, 229, 0.1);
+      --badge-text: #3730a3;
+      --badge-border: rgba(79, 70, 229, 0.25);
+      --shadow: 0 10px 30px -12px rgba(15, 23, 42, 0.12);
+    }}
+    html.dark {{
       color-scheme: dark;
-      --bg: #0b0f19;
-      --panel: #131a2a;
-      --border: #23304d;
-      --text: #e6edf7;
-      --muted: #93a4c3;
-      --accent: #3b82f6;
-      --accent-hover: #60a5fa;
+      --bg: #0b1120;
+      --surface: #0f172a;
+      --surface-alt: #131f38;
+      --border: #1e293b;
+      --text: #f8fafc;
+      --text-muted: #94a3b8;
+      --accent: #6366f1;
+      --accent-2: #06b6d4;
+      --accent-2-text: #020617;
+      --badge-bg: rgba(6, 182, 212, 0.12);
+      --badge-text: #67e8f9;
+      --badge-border: rgba(6, 182, 212, 0.32);
+      --shadow: 0 18px 40px -18px rgba(0, 0, 0, 0.65);
     }}
     * {{ box-sizing: border-box; }}
     body {{
       margin: 0;
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
-      background: var(--bg);
+      font-family: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      background:
+        radial-gradient(900px 420px at 15% -10%, rgba(79, 70, 229, 0.18), transparent 60%),
+        radial-gradient(800px 380px at 85% -10%, rgba(6, 182, 212, 0.14), transparent 60%),
+        var(--bg);
       color: var(--text);
-      line-height: 1.5;
-      padding: 2rem 1rem 4rem;
+      line-height: 1.55;
+      min-height: 100vh;
     }}
-    .container {{ max-width: 1040px; margin: 0 auto; }}
-    header {{ margin-bottom: 1.75rem; }}
-    h1 {{ margin: 0 0 0.35rem; font-size: 1.75rem; }}
-    .subtitle {{ color: var(--muted); font-size: 0.95rem; margin: 0; }}
-    .card {{
-      background: var(--panel);
+    .font-heading {{ font-family: "Space Grotesk", "Plus Jakarta Sans", sans-serif; }}
+    .font-mono {{ font-family: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace; }}
+    a {{ color: inherit; text-decoration: none; }}
+    button {{ font-family: inherit; cursor: pointer; }}
+
+    .nav {{
+      position: sticky;
+      top: 0;
+      z-index: 30;
+      backdrop-filter: blur(14px);
+      background: color-mix(in srgb, var(--bg) 82%, transparent);
+      border-bottom: 1px solid var(--border);
+    }}
+    .nav-inner {{
+      max-width: 1180px;
+      margin: 0 auto;
+      padding: 0.85rem 1.25rem;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1rem;
+      flex-wrap: wrap;
+    }}
+    .brand {{
+      display: flex;
+      align-items: center;
+      gap: 0.75rem;
+    }}
+    .brand-title {{ font-size: 1.05rem; font-weight: 700; letter-spacing: -0.02em; }}
+    .brand-sub {{ font-size: 0.72rem; color: var(--text-muted); }}
+    .nav-links {{
+      display: flex;
+      align-items: center;
+      gap: 0.6rem;
+      flex-wrap: wrap;
+    }}
+    .nav-link {{
+      padding: 0.42rem 0.75rem;
+      border-radius: 8px;
+      font-size: 0.82rem;
+      font-weight: 600;
+      color: var(--text-muted);
+      border: 1px solid transparent;
+      transition: all 0.15s ease;
+    }}
+    .nav-link:hover {{
+      color: var(--text);
+      background: var(--surface);
+      border-color: var(--border);
+    }}
+    .theme-btn {{
+      padding: 0.42rem 0.75rem;
+      border-radius: 8px;
+      font-size: 0.8rem;
+      font-weight: 600;
       border: 1px solid var(--border);
-      border-radius: 12px;
-      padding: 1.25rem;
-      margin-bottom: 1.5rem;
+      background: var(--surface);
+      color: var(--text);
     }}
+
+    .container {{
+      max-width: 1180px;
+      margin: 0 auto;
+      padding: 2rem 1.25rem 4rem;
+    }}
+    .hero {{
+      display: grid;
+      gap: 1.25rem;
+      grid-template-columns: 1.3fr 1fr;
+      align-items: stretch;
+      margin-bottom: 1.75rem;
+    }}
+    @media (max-width: 900px) {{
+      .hero {{ grid-template-columns: 1fr; }}
+    }}
+    .panel {{
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 1.35rem;
+      box-shadow: var(--shadow);
+    }}
+    .eyebrow {{
+      display: inline-flex;
+      align-items: center;
+      gap: 0.45rem;
+      font-size: 0.74rem;
+      font-weight: 700;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      color: var(--accent-2);
+    }}
+    h1 {{
+      margin: 0.45rem 0 0.5rem;
+      font-size: clamp(1.65rem, 3vw, 2.3rem);
+      line-height: 1.15;
+      letter-spacing: -0.025em;
+    }}
+    .hero-copy {{
+      margin: 0;
+      color: var(--text-muted);
+      font-size: 0.94rem;
+    }}
+    .stats-row {{
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.6rem;
+      margin-top: 1rem;
+    }}
+    .stat-pill {{
+      font-size: 0.76rem;
+      font-weight: 600;
+      padding: 0.3rem 0.68rem;
+      border-radius: 999px;
+      border: 1px solid var(--border);
+      background: var(--surface-alt);
+      color: var(--text-muted);
+    }}
+    .stat-pill strong {{ color: var(--text); }}
+
     .url-row {{
       display: flex;
-      gap: 0.65rem;
-      flex-wrap: wrap;
+      gap: 0.55rem;
       margin-top: 0.65rem;
+      flex-wrap: wrap;
     }}
     .url-box {{
       flex: 1;
-      min-width: 240px;
-      background: #080c14;
+      min-width: 210px;
+      background: var(--surface-alt);
       border: 1px solid var(--border);
-      border-radius: 8px;
-      padding: 0.6rem 0.85rem;
-      color: #93c5fd;
-      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
-      font-size: 0.9rem;
+      border-radius: 10px;
+      padding: 0.58rem 0.8rem;
+      font-size: 0.82rem;
+      color: var(--accent-2);
       overflow-x: auto;
       white-space: nowrap;
     }}
-    button {{
-      background: var(--accent);
-      color: #fff;
+    .btn-primary {{
+      background: var(--accent-2);
+      color: var(--accent-2-text);
       border: none;
-      border-radius: 8px;
-      padding: 0.6rem 1.1rem;
+      border-radius: 10px;
+      padding: 0.58rem 1rem;
+      font-size: 0.82rem;
+      font-weight: 700;
+      transition: opacity 0.15s ease;
+    }}
+    .btn-primary:hover {{ opacity: 0.92; }}
+    .btn-secondary {{
+      background: var(--surface-alt);
+      color: var(--text);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 0.52rem 0.85rem;
+      font-size: 0.8rem;
       font-weight: 600;
-      cursor: pointer;
     }}
-    button:hover {{ background: var(--accent-hover); }}
-    .steps {{ margin: 0.75rem 0 0; padding-left: 1.25rem; color: var(--muted); font-size: 0.9rem; }}
-    .table-wrap {{ overflow-x: auto; }}
-    table {{ width: 100%; border-collapse: collapse; font-size: 0.92rem; }}
-    th, td {{ text-align: left; padding: 0.85rem 0.75rem; border-bottom: 1px solid var(--border); vertical-align: top; }}
-    th {{ color: var(--muted); font-weight: 600; font-size: 0.8rem; text-transform: uppercase; letter-spacing: 0.04em; }}
-    .payload-cell {{ display: flex; align-items: flex-start; gap: 0.75rem; }}
-    .payload-icon {{ width: 40px; height: 40px; border-radius: 9px; object-fit: cover; flex-shrink: 0; background: #080c14; border: 1px solid var(--border); }}
-    .payload-name {{ font-weight: 600; }}
-    .payload-id {{ font-size: 0.78rem; color: var(--muted); }}
-    .payload-desc {{ font-size: 0.85rem; color: var(--muted); margin-top: 0.25rem; }}
-    .badge {{
-      display: inline-block;
-      background: rgba(59, 130, 246, 0.15);
-      color: #93c5fd;
-      border: 1px solid rgba(59, 130, 246, 0.35);
+    .btn-secondary:hover {{ border-color: var(--accent-2); }}
+    .steps {{
+      margin: 0.75rem 0 0;
+      padding-left: 1.15rem;
+      font-size: 0.82rem;
+      color: var(--text-muted);
+    }}
+    .steps li + li {{ margin-top: 0.2rem; }}
+
+    .toolbar {{
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 1rem 1.15rem;
+      margin-bottom: 1.25rem;
+      display: flex;
+      flex-direction: column;
+      gap: 0.85rem;
+    }}
+    .toolbar-top {{
+      display: flex;
+      gap: 0.75rem;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+    }}
+    .search-wrap {{
+      position: relative;
+      flex: 1;
+      min-width: 240px;
+    }}
+    .search-input {{
+      width: 100%;
+      padding: 0.62rem 4.2rem 0.62rem 0.9rem;
+      border-radius: 10px;
+      border: 1px solid var(--border);
+      background: var(--surface-alt);
+      color: var(--text);
+      font-size: 0.88rem;
+      outline: none;
+    }}
+    .search-input:focus {{ border-color: var(--accent-2); }}
+    .search-kbd {{
+      position: absolute;
+      right: 0.65rem;
+      top: 50%;
+      transform: translateY(-50%);
+      font-size: 0.72rem;
+      color: var(--text-muted);
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      padding: 0.1rem 0.42rem;
+      pointer-events: none;
+    }}
+    .select-group {{
+      display: flex;
+      gap: 0.55rem;
+      flex-wrap: wrap;
+      align-items: center;
+    }}
+    select {{
+      padding: 0.58rem 0.75rem;
+      border-radius: 10px;
+      border: 1px solid var(--border);
+      background: var(--surface-alt);
+      color: var(--text);
+      font-size: 0.82rem;
+      font-weight: 600;
+      outline: none;
+    }}
+    .cat-pills {{
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.45rem;
+    }}
+    .cat-pill {{
+      padding: 0.36rem 0.72rem;
       border-radius: 999px;
-      padding: 0.15rem 0.6rem;
+      border: 1px solid var(--border);
+      background: var(--surface-alt);
+      color: var(--text-muted);
       font-size: 0.78rem;
-      white-space: nowrap;
+      font-weight: 600;
+      transition: all 0.15s ease;
     }}
-    a {{ color: var(--accent-hover); text-decoration: none; }}
-    a:hover {{ text-decoration: underline; }}
-    .actions {{ white-space: nowrap; }}
-    .empty {{ text-align: center; color: var(--muted); padding: 2rem 1rem; }}
-    footer {{ margin-top: 2rem; color: var(--muted); font-size: 0.82rem; text-align: center; }}
+    .cat-pill:hover {{ color: var(--text); border-color: var(--accent-2); }}
+    .cat-pill.active {{
+      background: var(--accent-2);
+      color: var(--accent-2-text);
+      border-color: var(--accent-2);
+    }}
+
+    .results-meta {{
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.75rem;
+      flex-wrap: wrap;
+      margin-bottom: 0.9rem;
+      font-size: 0.82rem;
+      color: var(--text-muted);
+    }}
+    .grid {{
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 1rem;
+    }}
+    @media (max-width: 1024px) {{
+      .grid {{ grid-template-columns: repeat(2, minmax(0, 1fr)); }}
+    }}
+    @media (max-width: 640px) {{
+      .grid {{ grid-template-columns: 1fr; }}
+    }}
+    .payload-card {{
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 1.05rem;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 0.85rem;
+      transition: transform 0.15s ease, border-color 0.15s ease;
+    }}
+    .payload-card:hover {{
+      transform: translateY(-2px);
+      border-color: color-mix(in srgb, var(--accent-2) 55%, var(--border));
+    }}
+    .card-head {{
+      display: flex;
+      gap: 0.75rem;
+      align-items: flex-start;
+    }}
+    .payload-icon {{
+      width: 48px;
+      height: 48px;
+      border-radius: 12px;
+      object-fit: cover;
+      flex-shrink: 0;
+      border: 1px solid var(--border);
+      background: var(--surface-alt);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: 700;
+      font-size: 1rem;
+      color: var(--accent-2);
+    }}
+    .payload-title {{
+      margin: 0;
+      font-size: 1rem;
+      font-weight: 700;
+      line-height: 1.25;
+      word-break: break-word;
+    }}
+    .payload-sub {{
+      font-size: 0.74rem;
+      color: var(--text-muted);
+      margin-top: 0.18rem;
+    }}
+    .badge-row {{
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.4rem;
+      margin-top: 0.55rem;
+    }}
+    .badge {{
+      display: inline-flex;
+      align-items: center;
+      padding: 0.16rem 0.55rem;
+      border-radius: 999px;
+      font-size: 0.72rem;
+      font-weight: 600;
+      background: var(--badge-bg);
+      color: var(--badge-text);
+      border: 1px solid var(--badge-border);
+    }}
+    .badge-neutral {{
+      background: var(--surface-alt);
+      color: var(--text-muted);
+      border-color: var(--border);
+    }}
+    .payload-desc {{
+      font-size: 0.84rem;
+      color: var(--text-muted);
+      margin: 0.6rem 0 0;
+      display: -webkit-box;
+      -webkit-line-clamp: 2;
+      -webkit-box-orient: vertical;
+      overflow: hidden;
+    }}
+    .card-actions {{
+      display: flex;
+      gap: 0.5rem;
+      align-items: center;
+      justify-content: space-between;
+      border-top: 1px solid var(--border);
+      padding-top: 0.75rem;
+    }}
+    .action-left {{ display: flex; gap: 0.45rem; }}
+
+    .pagination {{
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      gap: 0.4rem;
+      flex-wrap: wrap;
+      margin-top: 1.6rem;
+    }}
+    .page-btn {{
+      min-width: 36px;
+      height: 36px;
+      padding: 0 0.7rem;
+      border-radius: 9px;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--text);
+      font-size: 0.82rem;
+      font-weight: 600;
+    }}
+    .page-btn.active {{
+      background: var(--accent-2);
+      color: var(--accent-2-text);
+      border-color: var(--accent-2);
+    }}
+    .page-btn:disabled {{ opacity: 0.45; cursor: not-allowed; }}
+
+    .empty {{
+      text-align: center;
+      padding: 3rem 1rem;
+      color: var(--text-muted);
+      background: var(--surface);
+      border: 1px dashed var(--border);
+      border-radius: 16px;
+    }}
+
+    .modal-backdrop {{
+      position: fixed;
+      inset: 0;
+      z-index: 50;
+      background: rgba(2, 6, 23, 0.72);
+      backdrop-filter: blur(4px);
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 1rem;
+    }}
+    .modal-backdrop.open {{ display: flex; }}
+    .modal {{
+      width: 100%;
+      max-width: 580px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 1.35rem;
+      box-shadow: var(--shadow);
+      max-height: 90vh;
+      overflow-y: auto;
+    }}
+    .modal-meta {{
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 0.65rem;
+      margin: 1rem 0;
+    }}
+    @media (max-width: 520px) {{
+      .modal-meta {{ grid-template-columns: 1fr; }}
+    }}
+    .meta-box {{
+      background: var(--surface-alt);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 0.6rem 0.75rem;
+      font-size: 0.78rem;
+    }}
+    .meta-label {{ color: var(--text-muted); font-size: 0.7rem; text-transform: uppercase; letter-spacing: 0.04em; }}
+    .meta-val {{ margin-top: 0.15rem; font-weight: 600; word-break: break-all; }}
+
+    footer {{
+      margin-top: 2.5rem;
+      padding-top: 1.25rem;
+      border-top: 1px solid var(--border);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 0.75rem;
+      flex-wrap: wrap;
+      font-size: 0.8rem;
+      color: var(--text-muted);
+    }}
   </style>
 </head>
 <body>
-  <div class="container">
-    <header>
-      <h1>{escaped_title}</h1>
-      <p class="subtitle">{len(entries)} mirrored payload(s) · Last built {generated_at}</p>
-    </header>
-
-    <section class="card">
-      <strong>Add to PS5 Payload Manager (<code>pldmgr</code>)</strong>
-      <div class="url-row">
-        <div class="url-box" id="repo-url">{escaped_url}</div>
-        <button type="button" onclick="copyRepoUrl(this)">Copy URL</button>
+  <nav class="nav">
+    <div class="nav-inner">
+      <a href="/" class="brand">
+        <svg width="32" height="32" viewBox="0 0 64 64" fill="none" aria-hidden="true">
+          <defs>
+            <linearGradient id="pf-grad" x1="8" y1="8" x2="56" y2="56" gradientUnits="userSpaceOnUse">
+              <stop offset="0%" stop-color="#4F46E5"/>
+              <stop offset="100%" stop-color="#06B6D4"/>
+            </linearGradient>
+          </defs>
+          <rect x="4" y="4" width="56" height="56" rx="14" fill="#0F172A" stroke="url(#pf-grad)" stroke-width="3"/>
+          <path d="M20 44V20h14.5c5.8 0 9.5 3.4 9.5 8.6 0 5.3-3.7 8.7-9.5 8.7H27.5V44H20zm7.5-12.5h6.3c2.3 0 3.7-1.1 3.7-2.9 0-1.8-1.4-2.8-3.7-2.8h-6.3v5.7z" fill="url(#pf-grad)"/>
+        </svg>
+        <div>
+          <div class="brand-title font-heading">PSPackForge Payloads</div>
+          <div class="brand-sub font-mono">payloads.pspackforge.com</div>
+        </div>
+      </a>
+      <div class="nav-links">
+        <a class="nav-link" href="https://pspackforge.com" target="_blank" rel="noopener">PSPackForge App</a>
+        <a class="nav-link" href="https://github.com/PSPackForge/ps5-payload-repo" target="_blank" rel="noopener">GitHub Repo</a>
+        <a class="nav-link font-mono" href="payloads.json">payloads.json</a>
+        <button type="button" class="theme-btn" id="theme-toggle" aria-label="Toggle color theme">Light</button>
       </div>
-      <ol class="steps">
-        <li>Open Payload Manager on your PS5 (or <code>http://&lt;PS5-IP&gt;:8084</code> in a browser).</li>
-        <li>Go to <strong>Settings → Manage Sources → Add Source</strong>.</li>
-        <li>Paste the URL above and click <strong>Add</strong>.</li>
-      </ol>
+    </div>
+  </nav>
+
+  <main class="container">
+    <section class="hero">
+      <div class="panel">
+        <div class="eyebrow font-mono">PS5 Payload Manager Mirror</div>
+        <h1 class="font-heading">{escaped_title}</h1>
+        <p class="hero-copy">
+          Search, filter, and download verified PS5 <code class="font-mono">.elf</code> payloads with SHA-256 checksums, or subscribe directly in PS5 Payload Manager.
+        </p>
+        <div class="stats-row">
+          <span class="stat-pill"><strong id="stat-total">{len(entries)}</strong> mirrored payloads</span>
+          <span class="stat-pill"><strong id="stat-cats">{len(categories_set)}</strong> categories</span>
+          <span class="stat-pill">Synced <strong class="font-mono">{generated_at}</strong></span>
+        </div>
+      </div>
+
+      <div class="panel">
+        <strong class="font-heading" style="font-size:0.96rem;">Add to PS5 Payload Manager (<code class="font-mono">pldmgr</code>)</strong>
+        <div class="url-row">
+          <div class="url-box font-mono" id="repo-url">{escaped_url}</div>
+          <button type="button" class="btn-primary" id="copy-url-btn">Copy URL</button>
+        </div>
+        <ol class="steps">
+          <li>Open Payload Manager on your PS5 (or <code class="font-mono">http://&lt;PS5-IP&gt;:8084</code>).</li>
+          <li>Go to <strong>Settings → Manage Sources → Add Source</strong>.</li>
+          <li>Paste the <code class="font-mono">payloads.json</code> URL above and click <strong>Add</strong>.</li>
+        </ol>
+      </div>
     </section>
 
-    <section class="card">
-      {table_section}
+    <section class="toolbar" aria-label="Filter and sort payloads">
+      <div class="toolbar-top">
+        <div class="search-wrap">
+          <input id="search-input" class="search-input" type="search" placeholder="Search payloads by name, ID, author, or description..." autocomplete="off">
+          <span class="search-kbd font-mono">/</span>
+        </div>
+        <div class="select-group">
+          <select id="sort-select" aria-label="Sort payloads">
+            <option value="updated">Sort: Recently Updated</option>
+            <option value="name-asc">Sort: Name (A → Z)</option>
+            <option value="name-desc">Sort: Name (Z → A)</option>
+            <option value="category">Sort: Category</option>
+          </select>
+          <select id="page-size-select" aria-label="Payloads per page">
+            <option value="12">12 / page</option>
+            <option value="24" selected>24 / page</option>
+            <option value="48">48 / page</option>
+            <option value="all">Show All</option>
+          </select>
+        </div>
+      </div>
+      <div class="cat-pills" id="category-pills" role="tablist" aria-label="Payload categories"></div>
     </section>
+
+    <div class="results-meta">
+      <span id="results-summary">Showing {len(entries)} payload(s)</span>
+      <button type="button" class="btn-secondary" id="reset-filters-btn" style="display:none;">Reset filters</button>
+    </div>
+
+    <div id="payload-grid" class="grid"></div>
+    <div id="empty-state" class="empty" style="display:none;">
+      No payloads matched your current search or category filter.
+    </div>
+    <nav id="pagination" class="pagination" aria-label="Payload pagination"></nav>
 
     <footer>
-      Catalog endpoints: <a href="payloads.json">payloads.json</a> · <a href="icons.json">icons.json</a>
+      <div>
+        Catalog endpoints: <a class="font-mono" href="payloads.json">payloads.json</a> · <a class="font-mono" href="payloads_v1.json">payloads_v1.json</a> · <a class="font-mono" href="icons.json">icons.json</a>
+      </div>
+      <div>
+        Part of <a href="https://pspackforge.com" target="_blank" rel="noopener"><strong>PSPackForge</strong></a> · Enyutech LLC
+      </div>
     </footer>
+  </main>
+
+  <div class="modal-backdrop" id="detail-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div class="modal">
+      <div style="display:flex;justify-content:space-between;align-items:flex-start;gap:1rem;">
+        <div style="display:flex;gap:0.8rem;align-items:center;">
+          <div id="modal-icon" class="payload-icon"></div>
+          <div>
+            <h2 id="modal-title" class="font-heading" style="margin:0;font-size:1.2rem;"></h2>
+            <div id="modal-id" class="font-mono" style="font-size:0.78rem;color:var(--text-muted);"></div>
+          </div>
+        </div>
+        <button type="button" class="btn-secondary" id="modal-close" aria-label="Close modal">Close</button>
+      </div>
+      <p id="modal-desc" style="margin:0.9rem 0 0;font-size:0.9rem;color:var(--text-muted);"></p>
+      <div class="modal-meta">
+        <div class="meta-box"><div class="meta-label">Category</div><div class="meta-val" id="modal-cat"></div></div>
+        <div class="meta-box"><div class="meta-label">Version</div><div class="meta-val font-mono" id="modal-ver"></div></div>
+        <div class="meta-box"><div class="meta-label">Author</div><div class="meta-val" id="modal-author"></div></div>
+        <div class="meta-box"><div class="meta-label">Updated</div><div class="meta-val font-mono" id="modal-updated"></div></div>
+        <div class="meta-box" style="grid-column:1/-1;"><div class="meta-label">Filename</div><div class="meta-val font-mono" id="modal-file"></div></div>
+        <div class="meta-box" style="grid-column:1/-1;">
+          <div style="display:flex;justify-content:space-between;align-items:center;">
+            <span class="meta-label">SHA-256 Checksum</span>
+            <button type="button" class="btn-secondary" id="modal-copy-sha" style="padding:0.2rem 0.55rem;font-size:0.72rem;">Copy</button>
+          </div>
+          <div class="meta-val font-mono" id="modal-sha" style="font-size:0.75rem;"></div>
+        </div>
+      </div>
+      <div style="display:flex;gap:0.6rem;flex-wrap:wrap;justify-content:flex-end;">
+        <a id="modal-source" class="btn-secondary" href="#" target="_blank" rel="noopener">Upstream Source</a>
+        <a id="modal-download" class="btn-primary" href="#">Download .elf</a>
+      </div>
+    </div>
   </div>
+
+  <script id="catalog-data" type="application/json">{embedded_data}</script>
   <script>
-    function copyRepoUrl(btn) {{
-      const url = window.location.href.replace(/\\/(index\\.html)?([?#].*)?$/, '') + '/payloads.json';
-      const target = url.startsWith('http') ? url : document.getElementById('repo-url').textContent.trim();
-      navigator.clipboard.writeText(target).then(() => {{
-        const prev = btn.textContent;
-        btn.textContent = 'Copied!';
-        setTimeout(() => {{ btn.textContent = prev; }}, 1800);
+    (() => {{
+      const data = JSON.parse(document.getElementById('catalog-data').textContent || '{{}}');
+      const allPayloads = Array.isArray(data.payloads) ? data.payloads : [];
+      const categories = Array.isArray(data.categories) ? data.categories : [];
+
+      const state = {{
+        query: '',
+        category: 'all',
+        sort: 'updated',
+        pageSize: 24,
+        page: 1,
+      }};
+
+      const elGrid = document.getElementById('payload-grid');
+      const elEmpty = document.getElementById('empty-state');
+      const elSummary = document.getElementById('results-summary');
+      const elReset = document.getElementById('reset-filters-btn');
+      const elPills = document.getElementById('category-pills');
+      const elPagination = document.getElementById('pagination');
+      const elSearch = document.getElementById('search-input');
+      const elSort = document.getElementById('sort-select');
+      const elPageSize = document.getElementById('page-size-select');
+
+      const rootEl = document.documentElement;
+      const themeBtn = document.getElementById('theme-toggle');
+      const savedTheme = localStorage.getItem('pspf_payloads_theme');
+      if (savedTheme === 'light') {{
+        rootEl.classList.remove('dark');
+        themeBtn.textContent = 'Dark';
+      }}
+      themeBtn.addEventListener('click', () => {{
+        const isDark = rootEl.classList.toggle('dark');
+        localStorage.setItem('pspf_payloads_theme', isDark ? 'dark' : 'light');
+        themeBtn.textContent = isDark ? 'Light' : 'Dark';
       }});
-    }}
+
+      document.getElementById('copy-url-btn').addEventListener('click', (e) => {{
+        const btn = e.currentTarget;
+        const originUrl = window.location.protocol.startsWith('http')
+          ? window.location.href.replace(/\\/(index\\.html)?([?#].*)?$/, '') + '/payloads.json'
+          : data.catalogUrl;
+        navigator.clipboard.writeText(originUrl || data.catalogUrl).then(() => {{
+          const prev = btn.textContent;
+          btn.textContent = 'Copied!';
+          setTimeout(() => {{ btn.textContent = prev; }}, 1800);
+        }});
+      }});
+
+      function esc(str) {{
+        return String(str ?? '').replace(/[&<>"']/g, (m) => ({{
+          '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;'
+        }}[m]));
+      }}
+
+      function renderCategoryPills() {{
+        const counts = {{ all: allPayloads.length }};
+        for (const p of allPayloads) {{
+          counts[p.category] = (counts[p.category] || 0) + 1;
+        }}
+        const items = ['all', ...categories];
+        elPills.innerHTML = items.map((cat) => {{
+          const label = cat === 'all' ? 'All' : cat;
+          const active = state.category === cat ? ' active' : '';
+          return `<button type="button" class="cat-pill${{active}}" data-cat="${{esc(cat)}}">${{esc(label)}} (${{counts[cat] || 0}})</button>`;
+        }}).join('');
+      }}
+
+      function filteredPayloads() {{
+        const q = state.query.trim().toLowerCase();
+        const filtered = allPayloads.filter((p) => {{
+          if (state.category !== 'all' && p.category !== state.category) return false;
+          if (!q) return true;
+          return [p.name, p.id, p.author, p.description, p.filename, p.category]
+            .some((v) => String(v || '').toLowerCase().includes(q));
+        }});
+        filtered.sort((a, b) => {{
+          if (state.sort === 'name-asc') return String(a.name).localeCompare(String(b.name));
+          if (state.sort === 'name-desc') return String(b.name).localeCompare(String(a.name));
+          if (state.sort === 'category') {{
+            const c = String(a.category).localeCompare(String(b.category));
+            return c !== 0 ? c : String(a.name).localeCompare(String(b.name));
+          }}
+          const d = String(b.last_update || '').localeCompare(String(a.last_update || ''));
+          return d !== 0 ? d : String(a.name).localeCompare(String(b.name));
+        }});
+        return filtered;
+      }}
+
+      function render() {{
+        renderCategoryPills();
+        const items = filteredPayloads();
+        const total = items.length;
+        const size = state.pageSize === 'all' ? Math.max(total, 1) : Number(state.pageSize);
+        const totalPages = Math.max(1, Math.ceil(total / size));
+        if (state.page > totalPages) state.page = totalPages;
+        const start = (state.page - 1) * size;
+        const pageItems = items.slice(start, start + size);
+
+        elReset.style.display = (state.query || state.category !== 'all') ? 'inline-block' : 'none';
+        elSummary.textContent = total === 0
+          ? 'Showing 0 payloads'
+          : `Showing ${{start + 1}}–${{Math.min(start + pageItems.length, total)}} of ${{total}} payload(s)`;
+
+        if (pageItems.length === 0) {{
+          elGrid.innerHTML = '';
+          elEmpty.style.display = 'block';
+          elPagination.innerHTML = '';
+          return;
+        }}
+        elEmpty.style.display = 'none';
+
+        elGrid.innerHTML = pageItems.map((p) => {{
+          const initials = esc((p.name || p.id || '?').slice(0, 2).toUpperCase());
+          const iconHtml = p.icon
+            ? `<img class="payload-icon" src="${{esc(p.icon)}}" alt="" loading="lazy">`
+            : `<div class="payload-icon">${{initials}}</div>`;
+          const authorText = p.author ? `by ${{esc(p.author)}}` : esc(p.id);
+          return `
+            <article class="payload-card">
+              <div>
+                <div class="card-head">
+                  ${{iconHtml}}
+                  <div style="min-width:0;">
+                    <h2 class="payload-title font-heading">${{esc(p.name)}}</h2>
+                    <div class="payload-sub font-mono">${{authorText}}</div>
+                  </div>
+                </div>
+                <div class="badge-row">
+                  <span class="badge">${{esc(p.category)}}</span>
+                  ${{p.version ? `<span class="badge badge-neutral font-mono">${{esc(p.version)}}</span>` : ''}}
+                  ${{p.last_update ? `<span class="badge badge-neutral font-mono">${{esc(p.last_update)}}</span>` : ''}}
+                </div>
+                <p class="payload-desc">${{esc(p.description || 'No description provided.')}}</p>
+              </div>
+              <div class="card-actions">
+                <div class="action-left">
+                  <button type="button" class="btn-secondary" data-detail="${{esc(p.id)}}">Details</button>
+                  ${{p.source ? `<a class="btn-secondary" href="${{esc(p.source)}}" target="_blank" rel="noopener">Source</a>` : ''}}
+                </div>
+                <a class="btn-primary" href="${{esc(p.url)}}">Download</a>
+              </div>
+            </article>`;
+        }}).join('');
+
+        if (totalPages <= 1) {{
+          elPagination.innerHTML = '';
+        }} else {{
+          const btns = [];
+          btns.push(`<button type="button" class="page-btn" data-page="${{state.page - 1}}" ${{state.page <= 1 ? 'disabled' : ''}}>Prev</button>`);
+          for (let i = 1; i <= totalPages; i++) {{
+            if (i === 1 || i === totalPages || Math.abs(i - state.page) <= 1) {{
+              btns.push(`<button type="button" class="page-btn${{i === state.page ? ' active' : ''}}" data-page="${{i}}">${{i}}</button>`);
+            }} else if (btns[btns.length - 1] !== '<span style="color:var(--text-muted);padding:0 0.25rem;">…</span>') {{
+              btns.push('<span style="color:var(--text-muted);padding:0 0.25rem;">…</span>');
+            }}
+          }}
+          btns.push(`<button type="button" class="page-btn" data-page="${{state.page + 1}}" ${{state.page >= totalPages ? 'disabled' : ''}}>Next</button>`);
+          elPagination.innerHTML = btns.join('');
+        }}
+      }}
+
+      const modal = document.getElementById('detail-modal');
+      function openModal(id) {{
+        const p = allPayloads.find((x) => x.id === id);
+        if (!p) return;
+        const modalIcon = document.getElementById('modal-icon');
+        modalIcon.innerHTML = p.icon
+          ? `<img src="${{esc(p.icon)}}" alt="" style="width:100%;height:100%;border-radius:12px;object-fit:cover;">`
+          : esc((p.name || p.id).slice(0, 2).toUpperCase());
+        document.getElementById('modal-title').textContent = p.name || p.id;
+        document.getElementById('modal-id').textContent = `id: ${{p.id}}`;
+        document.getElementById('modal-desc').textContent = p.description || 'No description provided.';
+        document.getElementById('modal-cat').textContent = p.category || 'Uncategorized';
+        document.getElementById('modal-ver').textContent = p.version || '—';
+        document.getElementById('modal-author').textContent = p.author || 'Unknown';
+        document.getElementById('modal-updated').textContent = p.last_update || '—';
+        document.getElementById('modal-file').textContent = p.filename || '—';
+        document.getElementById('modal-sha').textContent = p.checksum || '—';
+        const srcBtn = document.getElementById('modal-source');
+        if (p.source) {{
+          srcBtn.href = p.source;
+          srcBtn.style.display = 'inline-block';
+        }} else {{
+          srcBtn.style.display = 'none';
+        }}
+        document.getElementById('modal-download').href = p.url;
+        modal.classList.add('open');
+      }}
+
+      document.getElementById('modal-close').addEventListener('click', () => modal.classList.remove('open'));
+      modal.addEventListener('click', (e) => {{ if (e.target === modal) modal.classList.remove('open'); }});
+      document.getElementById('modal-copy-sha').addEventListener('click', (e) => {{
+        const btn = e.currentTarget;
+        const sha = document.getElementById('modal-sha').textContent.trim();
+        if (!sha || sha === '—') return;
+        navigator.clipboard.writeText(sha).then(() => {{
+          btn.textContent = 'Copied!';
+          setTimeout(() => {{ btn.textContent = 'Copy'; }}, 1500);
+        }});
+      }});
+
+      elPills.addEventListener('click', (e) => {{
+        const btn = e.target.closest('[data-cat]');
+        if (!btn) return;
+        state.category = btn.getAttribute('data-cat');
+        state.page = 1;
+        render();
+      }});
+      elGrid.addEventListener('click', (e) => {{
+        const btn = e.target.closest('[data-detail]');
+        if (btn) openModal(btn.getAttribute('data-detail'));
+      }});
+      elPagination.addEventListener('click', (e) => {{
+        const btn = e.target.closest('[data-page]');
+        if (!btn || btn.disabled) return;
+        state.page = Number(btn.getAttribute('data-page'));
+        render();
+        window.scrollTo({{ top: 0, behavior: 'smooth' }});
+      }});
+      elSearch.addEventListener('input', () => {{
+        state.query = elSearch.value;
+        state.page = 1;
+        render();
+      }});
+      elSort.addEventListener('change', () => {{
+        state.sort = elSort.value;
+        state.page = 1;
+        render();
+      }});
+      elPageSize.addEventListener('change', () => {{
+        state.pageSize = elPageSize.value;
+        state.page = 1;
+        render();
+      }});
+      elReset.addEventListener('click', () => {{
+        state.query = '';
+        state.category = 'all';
+        state.page = 1;
+        elSearch.value = '';
+        render();
+      }});
+      window.addEventListener('keydown', (e) => {{
+        if (e.key === '/' && document.activeElement !== elSearch && !modal.classList.contains('open')) {{
+          e.preventDefault();
+          elSearch.focus();
+        }} else if (e.key === 'Escape' && modal.classList.contains('open')) {{
+          modal.classList.remove('open');
+        }}
+      }});
+
+      render();
+    }})();
   </script>
 </body>
 </html>
@@ -764,7 +1490,12 @@ def build_pages_site(
         shutil.copytree(details_src, site_dir / "details")
 
     owner, repo = detect_github_repo(config)
-    catalog_url = compute_pages_catalog_url(owner, repo)
+    configured_url = config.get("catalog_url")
+    catalog_url = (
+        configured_url.strip()
+        if isinstance(configured_url, str) and configured_url.strip()
+        else compute_pages_catalog_url(owner, repo)
+    )
     atomic_write_text(
         site_dir / "index.html",
         render_index_html(catalog_name=catalog_name, entries=entries, catalog_url=catalog_url, icons=icons),
