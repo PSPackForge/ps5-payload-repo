@@ -9,7 +9,7 @@
 
 | Payload | Version | Description | Last Updated | Source | Direct Download |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| **ps5upload** | `v13.1.51` | Fast, reliable transfers from your computer or phone to your PS5 (requires companion app) | `2026-12-21` | [Source](https://github.com/phantomptr/ps5upload/releases) | [Download `.elf`](https://github.com/PSPackForge/ps5-payload-repo/releases/download/payloads-mirror/ps5upload_v13.1.51.elf) |
+| **ps5upload** | `v13.1.52` | Fast, reliable transfers from your computer or phone to your PS5 (requires companion app) | `2026-12-21` | [Source](https://github.com/phantomptr/ps5upload/releases) | [Download `.elf`](https://github.com/PSPackForge/ps5-payload-repo/releases/download/payloads-mirror/ps5upload_v13.1.52.elf) |
 | **PSPackForge-Helper** | `v0.3.0` | PSPackForge companion daemon (port 7773) for HTTP Range Stream & Install, instant on-console Delete/Copy, and SHA-256 verification | `2026-12-20` | [Source](https://pspackforge.com) | [Download `.elf`](https://github.com/PSPackForge/ps5-payload-repo/releases/download/payloads-mirror/PSPackForge-Helper_v0.3.0.elf) |
 | **PS5 Dump Forge** | `v0.7.0` | Converts and edits PS5 game dumps (folders, exFAT, FPKG, archives) with a web UI on port 8095 | `2026-12-19` | [Source](https://github.com/quer3q/ps5-dump-forge/releases) | [Download `.elf`](https://github.com/PSPackForge/ps5-payload-repo/releases/download/payloads-mirror/ps5-dump-forge_v0.7.0.elf) |
 | **PS5 Medic** | `v0.6.5` | System check-up, plain-language diagnosis, and safe repair app with backup and undo for jailbroken PS5 | `2026-12-18` | [Source](https://github.com/strongt1me/ps5-medic-ui-tool/releases) | [Download `.elf`](https://github.com/PSPackForge/ps5-payload-repo/releases/download/payloads-mirror/ps5-medic_v0.6.5.elf) |
@@ -225,19 +225,19 @@ Lets you sideload system libraries into PS5 games
 
 ### Networking & Servers
 
-#### ps5upload (`v13.1.51`)
+#### ps5upload (`v13.1.52`)
 
 Fast, reliable transfers from your computer or phone to your PS5 (requires companion app)
 
 - **Payload ID:** `ps5upload`
 - **Author:** `phantomptr`
-- **Version:** `v13.1.51`
+- **Version:** `v13.1.52`
 - **Last Updated:** `2026-12-21`
-- **Mirrored Filename:** `ps5upload_v13.1.51.elf`
-- **SHA-256 Checksum:** `b4ee479aac07c7e63f2f93eaf9fe6609d17cefbedcf6ef86db7e66eca46c5da6`
+- **Mirrored Filename:** `ps5upload_v13.1.52.elf`
+- **SHA-256 Checksum:** `b74b1db8ea0a1e552be121f445d06a8a377c1fd7f2afd6572154e17b28893d0f`
 - **Source Repository:** https://github.com/phantomptr/ps5upload/releases
-- **Direct Download (Mirror):** https://github.com/PSPackForge/ps5-payload-repo/releases/download/payloads-mirror/ps5upload_v13.1.51.elf
-- **Upstream Release Asset:** https://github.com/phantomptr/ps5upload/releases/download/v13.1.51/ps5upload-13.1.51.elf
+- **Direct Download (Mirror):** https://github.com/PSPackForge/ps5-payload-repo/releases/download/payloads-mirror/ps5upload_v13.1.52.elf
+- **Upstream Release Asset:** https://github.com/phantomptr/ps5upload/releases/download/v13.1.52/ps5upload-13.1.52.elf
 
 #### PSPackForge-Helper (`v0.3.0`)
 
