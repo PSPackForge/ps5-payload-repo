@@ -626,6 +626,7 @@ def render_index_html(
       --shadow: 0 18px 40px -18px rgba(0, 0, 0, 0.65);
     }}
     * {{ box-sizing: border-box; }}
+    html, body {{ overflow-x: clip; }}
     body {{
       margin: 0;
       font-family: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
@@ -723,14 +724,16 @@ def render_index_html(
     .hero {{
       display: grid;
       gap: 1.25rem;
-      grid-template-columns: 1.3fr 1fr;
+      grid-template-columns: minmax(0, 1.3fr) minmax(0, 1fr);
       align-items: stretch;
       margin-bottom: 1.75rem;
     }}
     @media (max-width: 900px) {{
-      .hero {{ grid-template-columns: 1fr; }}
+      .hero {{ grid-template-columns: minmax(0, 1fr); }}
     }}
     .panel {{
+      min-width: 0;
+      max-width: 100%;
       background: var(--surface);
       border: 1px solid var(--border);
       border-radius: 16px;
@@ -780,10 +783,12 @@ def render_index_html(
       gap: 0.55rem;
       margin-top: 0.65rem;
       flex-wrap: wrap;
+      align-items: stretch;
     }}
     .url-box {{
-      flex: 1;
-      min-width: 210px;
+      flex: 1 1 200px;
+      min-width: 0;
+      max-width: 100%;
       background: var(--surface-alt);
       border: 1px solid var(--border);
       border-radius: 10px;
@@ -924,9 +929,21 @@ def render_index_html(
       .grid {{ grid-template-columns: repeat(2, minmax(0, 1fr)); }}
     }}
     @media (max-width: 640px) {{
-      .grid {{ grid-template-columns: 1fr; }}
+      .grid {{ grid-template-columns: minmax(0, 1fr); }}
+      .nav-inner {{ padding: 0.75rem 1rem; gap: 0.6rem; }}
+      .nav-links {{ width: 100%; justify-content: space-between; gap: 0.35rem; }}
+      .nav-link {{ padding: 0.38rem 0.55rem; font-size: 0.78rem; }}
+      .container {{ padding: 1.25rem 0.9rem 3rem; }}
+      .panel {{ padding: 1.05rem; }}
+      .url-row {{ flex-direction: column; }}
+      .url-box {{ flex: none; width: 100%; }}
+      .url-row .btn-primary {{ width: 100%; }}
+      .search-wrap {{ min-width: 0; width: 100%; flex: 1 1 100%; }}
+      .select-group {{ width: 100%; }}
+      .select-group select {{ flex: 1; min-width: 0; }}
     }}
     .payload-card {{
+      min-width: 0;
       background: var(--surface);
       border: 1px solid var(--border);
       border-radius: 14px;
@@ -1006,13 +1023,14 @@ def render_index_html(
     }}
     .card-actions {{
       display: flex;
+      flex-wrap: wrap;
       gap: 0.5rem;
       align-items: center;
       justify-content: space-between;
       border-top: 1px solid var(--border);
       padding-top: 0.75rem;
     }}
-    .action-left {{ display: flex; gap: 0.45rem; }}
+    .action-left {{ display: flex; flex-wrap: wrap; gap: 0.45rem; }}
 
     .pagination {{
       display: flex;
