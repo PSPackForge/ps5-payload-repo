@@ -3,13 +3,13 @@
 > **Auto-generated file:** Maintained automatically by `scripts/sync_payloads.py` and `.github/workflows/sync.yml`.
 > Stays strictly in sync with [`sources.json`](./sources.json) and [`payloads.json`](./payloads.json) whenever upstream releases update or watched sources change.
 
-**Total Watched Payloads:** 35
+**Total Watched Payloads:** 36
 
 ## Summary Table
 
 | Payload | Version | Description | Last Updated | Source | Direct Download |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| **ps5upload** | `v13.1.52` | Fast, reliable transfers from your computer or phone to your PS5 (requires companion app) | `2026-12-21` | [Source](https://github.com/phantomptr/ps5upload/releases) | [Download `.elf`](https://github.com/PSPackForge/ps5-payload-repo/releases/download/payloads-mirror/ps5upload_v13.1.52.elf) |
+| **ps5upload** | `v13.1.53` | Fast, reliable transfers from your computer or phone to your PS5 (requires companion app) | `2026-12-22` | [Source](https://github.com/phantomptr/ps5upload/releases) | [Download `.elf`](https://github.com/PSPackForge/ps5-payload-repo/releases/download/payloads-mirror/ps5upload_v13.1.53.elf) |
 | **PSPackForge-Helper** | `v0.3.0` | PSPackForge companion daemon (port 7773) for HTTP Range Stream & Install, instant on-console Delete/Copy, and SHA-256 verification | `2026-12-20` | [Source](https://pspackforge.com) | [Download `.elf`](https://github.com/PSPackForge/ps5-payload-repo/releases/download/payloads-mirror/PSPackForge-Helper_v0.3.0.elf) |
 | **PS5 Dump Forge** | `v0.7.0` | Converts and edits PS5 game dumps (folders, exFAT, FPKG, archives) with a web UI on port 8095 | `2026-12-19` | [Source](https://github.com/quer3q/ps5-dump-forge/releases) | [Download `.elf`](https://github.com/PSPackForge/ps5-payload-repo/releases/download/payloads-mirror/ps5-dump-forge_v0.7.0.elf) |
 | **PS5 Medic** | `v0.6.5` | System check-up, plain-language diagnosis, and safe repair app with backup and undo for jailbroken PS5 | `2026-12-18` | [Source](https://github.com/strongt1me/ps5-medic-ui-tool/releases) | [Download `.elf`](https://github.com/PSPackForge/ps5-payload-repo/releases/download/payloads-mirror/ps5-medic_v0.6.5.elf) |
@@ -39,6 +39,7 @@
 | **librespot-ps5** | `v2.0.0` | Background Spotify Connect receiver for jailbroken PS5 (load Kabuki first; requires Spotify Premium) | `2026-10-17` | [Source](https://github.com/stupiditytries/librespot-ps5/releases) | [Download `.elf`](https://github.com/PSPackForge/ps5-payload-repo/releases/download/payloads-mirror/librespot-ps5_v2.0.0.elf) |
 | **Kabuki (librespot-ps5)** | `v2.0.0` | In-game music control overlay (L3 + R3) required by librespot-ps5 v2; load before librespot-ps5.elf | `2026-10-17` | [Source](https://github.com/stupiditytries/librespot-ps5/releases) | [Download `.elf`](https://github.com/PSPackForge/ps5-payload-repo/releases/download/payloads-mirror/kabuki-ps5_v2.0.0.elf) |
 | **PS5 App Dumper** | `v2.10` | Dumps PS5 games and apps from pfsmnt to USB storage with a web UI (port 8081), batch queue, and live progress | `2026-10-03` | [Source](https://github.com/EchoStretch/ps5-app-dumper/releases) | [Download `.elf`](https://github.com/PSPackForge/ps5-payload-repo/releases/download/payloads-mirror/ps5-app-dumper_v2.10.elf) |
+| **NP Fake Signin** | `v1.4` | Fakes PSN sign-in for the foreground offline-activated PS5 user by writing NP files and patching registry/ShellCore state | `2026-10-02` | [Source](https://git.etawen.dev/earthonion/np-fake-signin/releases) | [Download `.elf`](https://github.com/PSPackForge/ps5-payload-repo/releases/download/payloads-mirror/np-fake-signin_v1.4.elf) |
 | **nanoDNS** | `0.4` | Local DNS proxy server for PS5 | `2026-09-20` | [Source](https://github.com/drakmor/nanoDNS/releases) | [Download `.elf`](https://github.com/PSPackForge/ps5-payload-repo/releases/download/payloads-mirror/nanodns_0.4.elf) |
 | **ps5-linux-loader** | `v2.5` | Linux payload implementing HV exploits to run a custom bootloader | `2026-09-05` | [Source](https://github.com/ps5-linux/ps5-linux-loader/releases) | [Download `.elf`](https://github.com/PSPackForge/ps5-payload-repo/releases/download/payloads-mirror/ps5-linux-loader_v2.5.elf) |
 | **PS Play** | `2.1` | All-in-one PS5 media hub with DLNA receiver/browser, Stremio client, IPTV/Live TV, and USB playback | `2026-08-14` | [Source](https://github.com/MounirHero/PS-Play/releases) | [Download `.elf`](https://github.com/PSPackForge/ps5-payload-repo/releases/download/payloads-mirror/ps-play_2.1.elf) |
@@ -64,6 +65,20 @@ Next-generation kstuff payload for jailbroken PS5 consoles (FW 1.00-13.60)
 - **Source Repository:** https://github.com/EchoStretch/kstuff-ng/releases
 - **Direct Download (Mirror):** https://github.com/PSPackForge/ps5-payload-repo/releases/download/payloads-mirror/kstuff-ng_v1.05.elf
 - **Upstream Release Asset:** https://github.com/EchoStretch/kstuff-ng/releases/download/v1.05/kstuff.elf
+
+#### NP Fake Signin (`v1.4`)
+
+Fakes PSN sign-in for the foreground offline-activated PS5 user by writing NP files and patching registry/ShellCore state
+
+- **Payload ID:** `np-fake-signin`
+- **Author:** `earthonion`
+- **Version:** `v1.4`
+- **Last Updated:** `2026-10-02`
+- **Mirrored Filename:** `np-fake-signin_v1.4.elf`
+- **SHA-256 Checksum:** `9ec8562b3e3f6508071e280037e225371d8a6c297e74b8ae4d240e357ee38eca`
+- **Source Repository:** https://git.etawen.dev/earthonion/np-fake-signin/releases
+- **Direct Download (Mirror):** https://github.com/PSPackForge/ps5-payload-repo/releases/download/payloads-mirror/np-fake-signin_v1.4.elf
+- **Upstream Release Asset:** https://git.etawen.dev/earthonion/np-fake-signin/releases/download/v1.4/np-fake-signin-ps5.elf
 
 ### Loaders
 
@@ -225,19 +240,19 @@ Lets you sideload system libraries into PS5 games
 
 ### Networking & Servers
 
-#### ps5upload (`v13.1.52`)
+#### ps5upload (`v13.1.53`)
 
 Fast, reliable transfers from your computer or phone to your PS5 (requires companion app)
 
 - **Payload ID:** `ps5upload`
 - **Author:** `phantomptr`
-- **Version:** `v13.1.52`
-- **Last Updated:** `2026-12-21`
-- **Mirrored Filename:** `ps5upload_v13.1.52.elf`
-- **SHA-256 Checksum:** `b74b1db8ea0a1e552be121f445d06a8a377c1fd7f2afd6572154e17b28893d0f`
+- **Version:** `v13.1.53`
+- **Last Updated:** `2026-12-22`
+- **Mirrored Filename:** `ps5upload_v13.1.53.elf`
+- **SHA-256 Checksum:** `3a8f2df82aaac969b897247846355c56414fd952f1295b057d70edff28409972`
 - **Source Repository:** https://github.com/phantomptr/ps5upload/releases
-- **Direct Download (Mirror):** https://github.com/PSPackForge/ps5-payload-repo/releases/download/payloads-mirror/ps5upload_v13.1.52.elf
-- **Upstream Release Asset:** https://github.com/phantomptr/ps5upload/releases/download/v13.1.52/ps5upload-13.1.52.elf
+- **Direct Download (Mirror):** https://github.com/PSPackForge/ps5-payload-repo/releases/download/payloads-mirror/ps5upload_v13.1.53.elf
+- **Upstream Release Asset:** https://github.com/phantomptr/ps5upload/releases/download/v13.1.53/ps5upload-13.1.53.elf
 
 #### PSPackForge-Helper (`v0.3.0`)
 
