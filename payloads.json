@@ -3,6 +3,21 @@
   "icons_url": "icons.json",
   "payloads": [
     {
+      "id": "pspackforge-helper",
+      "name": "PSPackForge-Helper",
+      "filename": "PSPackForge-Helper_v0.4.0.elf",
+      "url": "https://github.com/PSPackForge/ps5-payload-repo/releases/download/payloads-mirror/PSPackForge-Helper_v0.4.0.elf",
+      "version": "v0.4.0",
+      "last_update": "2026-12-23",
+      "checksum": "e72d0dfa15d47dd71eee4687494c4f208c3df7d98ddf32b121ecb8f8cee27951",
+      "category": "Networking & Servers",
+      "description": "PSPackForge companion daemon (port 7773) for HTTP Range Stream & Install, on-console title uninstall, power control, account probing, cross-mount Delete/Copy with cancel, and SHA-256 verification",
+      "author": "Enyutech LLC",
+      "source": "https://pspackforge.com",
+      "source_direct": "https://pspackforge.com/downloads/v0.4.0/PSPackForge-Helper.elf",
+      "icon_key": "4d20980fc581658ef861a19f6769a5cc8503cce930995e09382dcb743f940936"
+    },
+    {
       "id": "ps5upload",
       "name": "ps5upload",
       "filename": "ps5upload_v13.1.55.elf",
@@ -62,21 +77,6 @@
       "source": "https://github.com/drakmor/nanoDNS/releases",
       "source_direct": "https://github.com/drakmor/nanoDNS/releases/download/0.4/nanodns.elf",
       "icon_key": "f91480330373f6c7000f747adff3403d77660640911508519852561c3314205a"
-    },
-    {
-      "id": "pspackforge-helper",
-      "name": "PSPackForge-Helper",
-      "filename": "PSPackForge-Helper_v0.3.0.elf",
-      "url": "https://github.com/PSPackForge/ps5-payload-repo/releases/download/payloads-mirror/PSPackForge-Helper_v0.3.0.elf",
-      "version": "v0.3.0",
-      "last_update": "2026-12-20",
-      "checksum": "0ec4f8498e2b7f43acefbffbd8d54aa31cf24850ccaed12192175e6ad16f4427",
-      "category": "Networking & Servers",
-      "description": "PSPackForge companion daemon (port 7773) for HTTP Range Stream & Install, on-console title uninstall, power control, account probing, cross-mount Delete/Copy with cancel, and SHA-256 verification",
-      "author": "Enyutech LLC",
-      "source": "https://pspackforge.com",
-      "source_direct": "https://pspackforge.com/downloads/v0.3.0/PSPackForge-Helper.elf",
-      "icon_key": "4d20980fc581658ef861a19f6769a5cc8503cce930995e09382dcb743f940936"
     },
     {
       "id": "ps5-medic",
