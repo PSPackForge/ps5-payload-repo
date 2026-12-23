@@ -206,6 +206,15 @@
       "icon_key": "f91480330373f6c7000f747adff3403d77660640911508519852561c3314205a"
     },
     {
+      "id": "ps4-rpi-payload",
+      "name": "PS4 RPI Payload",
+      "source": "https://github.com/cfgcodelab/PS4-RPI-Payload",
+      "category": "Networking & Servers",
+      "asset_pattern": "^rpi_payload\\.bin$",
+      "preferred_ext": ".bin",
+      "description": "Remote Package Installer (RPI) payload for PS4 (port 12800) enabling network .pkg installation without launching the RPI app"
+    },
+    {
       "id": "ps5-discord-rpc",
       "name": "PS5 Discord RPC",
       "source": "https://github.com/itsthepoopooman/ps5-discord-rpc",
