@@ -469,6 +469,20 @@
       "icon_key": "6da1119eb8276f500b9ae2579bf6c941b3b020cac3b7b8d19be90d3e84a9f934"
     },
     {
+      "id": "ps4-rpi-payload",
+      "name": "PS4 RPI Payload",
+      "filename": "ps4-rpi-payload_1.0.1.bin",
+      "url": "https://github.com/PSPackForge/ps5-payload-repo/releases/download/payloads-mirror/ps4-rpi-payload_1.0.1.bin",
+      "version": "1.0.1",
+      "last_update": "2026-10-10",
+      "checksum": "3b31d111e092d0e8329941b9021ec56b71bc59dc79d0a8478b811926eb168710",
+      "category": "Networking & Servers",
+      "description": "Remote Package Installer (RPI) payload for PS4 (port 12800) enabling network .pkg installation without launching the RPI app",
+      "author": "cfgcodelab",
+      "source": "https://github.com/cfgcodelab/PS4-RPI-Payload/releases",
+      "source_direct": "https://github.com/cfgcodelab/PS4-RPI-Payload/releases/download/1.0.1/rpi_payload.bin"
+    },
+    {
       "id": "ps5-app-dumper",
       "name": "PS5 App Dumper",
       "filename": "ps5-app-dumper_v2.10.elf",

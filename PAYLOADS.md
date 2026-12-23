@@ -3,7 +3,7 @@
 > **Auto-generated file:** Maintained automatically by `scripts/sync_payloads.py` and `.github/workflows/sync.yml`.
 > Stays strictly in sync with [`sources.json`](./sources.json) and [`payloads.json`](./payloads.json) whenever upstream releases update or watched sources change.
 
-**Total Watched Payloads:** 37
+**Total Watched Payloads:** 38
 
 ## Summary Table
 
@@ -40,6 +40,7 @@
 | **PS5 Discord RPC** | `v2` | Console-native Discord Rich Presence & Voice Chat daemon with web dashboard (port 6767) | `2026-10-24` | [Source](https://github.com/itsthepoopooman/ps5-discord-rpc/releases) | [Download `.elf`](https://github.com/PSPackForge/ps5-payload-repo/releases/download/payloads-mirror/ps5-discord-rpc_v2.elf) |
 | **librespot-ps5** | `v2.0.0` | Background Spotify Connect receiver for jailbroken PS5 (load Kabuki first; requires Spotify Premium) | `2026-10-17` | [Source](https://github.com/stupiditytries/librespot-ps5/releases) | [Download `.elf`](https://github.com/PSPackForge/ps5-payload-repo/releases/download/payloads-mirror/librespot-ps5_v2.0.0.elf) |
 | **Kabuki (librespot-ps5)** | `v2.0.0` | In-game music control overlay (L3 + R3) required by librespot-ps5 v2; load before librespot-ps5.elf | `2026-10-17` | [Source](https://github.com/stupiditytries/librespot-ps5/releases) | [Download `.elf`](https://github.com/PSPackForge/ps5-payload-repo/releases/download/payloads-mirror/kabuki-ps5_v2.0.0.elf) |
+| **PS4 RPI Payload** | `1.0.1` | Remote Package Installer (RPI) payload for PS4 (port 12800) enabling network .pkg installation without launching the RPI app | `2026-10-10` | [Source](https://github.com/cfgcodelab/PS4-RPI-Payload/releases) | [Download `.elf`](https://github.com/PSPackForge/ps5-payload-repo/releases/download/payloads-mirror/ps4-rpi-payload_1.0.1.bin) |
 | **PS5 App Dumper** | `v2.10` | Dumps PS5 games and apps from pfsmnt to USB storage with a web UI (port 8081), batch queue, and live progress | `2026-10-03` | [Source](https://github.com/EchoStretch/ps5-app-dumper/releases) | [Download `.elf`](https://github.com/PSPackForge/ps5-payload-repo/releases/download/payloads-mirror/ps5-app-dumper_v2.10.elf) |
 | **NP Fake Signin** | `v1.4` | Fakes PSN sign-in for the foreground offline-activated PS5 user by writing NP files and patching registry/ShellCore state | `2026-10-02` | [Source](https://git.etawen.dev/earthonion/np-fake-signin/releases) | [Download `.elf`](https://github.com/PSPackForge/ps5-payload-repo/releases/download/payloads-mirror/np-fake-signin_v1.4.elf) |
 | **ps5-linux-loader** | `v2.5` | Linux payload implementing HV exploits to run a custom bootloader | `2026-09-05` | [Source](https://github.com/ps5-linux/ps5-linux-loader/releases) | [Download `.elf`](https://github.com/PSPackForge/ps5-payload-repo/releases/download/payloads-mirror/ps5-linux-loader_v2.5.elf) |
@@ -366,6 +367,20 @@ Console-native Discord Rich Presence & Voice Chat daemon with web dashboard (por
 - **Source Repository:** https://github.com/itsthepoopooman/ps5-discord-rpc/releases
 - **Direct Download (Mirror):** https://github.com/PSPackForge/ps5-payload-repo/releases/download/payloads-mirror/ps5-discord-rpc_v2.elf
 - **Upstream Release Asset:** https://github.com/itsthepoopooman/ps5-discord-rpc/releases/download/v2/discord_rpc.elf
+
+#### PS4 RPI Payload (`1.0.1`)
+
+Remote Package Installer (RPI) payload for PS4 (port 12800) enabling network .pkg installation without launching the RPI app
+
+- **Payload ID:** `ps4-rpi-payload`
+- **Author:** `cfgcodelab`
+- **Version:** `1.0.1`
+- **Last Updated:** `2026-10-10`
+- **Mirrored Filename:** `ps4-rpi-payload_1.0.1.bin`
+- **SHA-256 Checksum:** `3b31d111e092d0e8329941b9021ec56b71bc59dc79d0a8478b811926eb168710`
+- **Source Repository:** https://github.com/cfgcodelab/PS4-RPI-Payload/releases
+- **Direct Download (Mirror):** https://github.com/PSPackForge/ps5-payload-repo/releases/download/payloads-mirror/ps4-rpi-payload_1.0.1.bin
+- **Upstream Release Asset:** https://github.com/cfgcodelab/PS4-RPI-Payload/releases/download/1.0.1/rpi_payload.bin
 
 #### websrv (`v0.34`)
 
