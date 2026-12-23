@@ -9,13 +9,14 @@
 
 | Payload | Version | Description | Last Updated | Source | Direct Download |
 | :--- | :--- | :--- | :--- | :--- | :--- |
+| **ShadowMountPlus** | `1.17beta13b` | Automated background auto-mounter for PS5 game backups from internal or external storage | `2026-12-23` | [Source](https://github.com/drakmor/ShadowMountPlus/releases) | [Download `.elf`](https://github.com/PSPackForge/ps5-payload-repo/releases/download/payloads-mirror/shadowmountplus_1.17beta13b.elf) |
 | **RecompStore** | `v4.0.0` | Homebrew app store for jailbroken PS5: installs and updates recompiled game ports, emulators, apps, and tools | `2026-12-23` | [Source](https://github.com/elripalda/RecompStore/releases) | [Download `.elf`](https://github.com/PSPackForge/ps5-payload-repo/releases/download/payloads-mirror/recompstore_v4.0.0.elf) |
 | **PSPackForge-Helper** | `v0.4.2` | PSPackForge companion daemon (port 7773) for HTTP Range Stream & Install, on-console title uninstall, power control, account probing, cross-mount Delete/Copy with cancel, and SHA-256 verification | `2026-12-23` | [Source](https://pspackforge.com) | [Download `.elf`](https://github.com/PSPackForge/ps5-payload-repo/releases/download/payloads-mirror/PSPackForge-Helper_v0.4.2.elf) |
-| **ps5upload** | `v13.1.56` | Fast, reliable transfers from your computer or phone to your PS5 (requires companion app) | `2026-12-23` | [Source](https://github.com/phantomptr/ps5upload/releases) | [Download `.elf`](https://github.com/PSPackForge/ps5-payload-repo/releases/download/payloads-mirror/ps5upload_v13.1.56.elf) |
+| **ps5upload** | `v13.1.57` | Fast, reliable transfers from your computer or phone to your PS5 (requires companion app) | `2026-12-23` | [Source](https://github.com/phantomptr/ps5upload/releases) | [Download `.elf`](https://github.com/PSPackForge/ps5-payload-repo/releases/download/payloads-mirror/ps5upload_v13.1.57.elf) |
+| **PS5 Medic** | `v0.7.0` | System check-up, plain-language diagnosis, and safe repair app with backup and undo for jailbroken PS5 | `2026-12-23` | [Source](https://github.com/strongt1me/ps5-medic-ui-tool/releases) | [Download `.elf`](https://github.com/PSPackForge/ps5-payload-repo/releases/download/payloads-mirror/ps5-medic_v0.7.0.elf) |
 | **PS5 Dump Forge** | `v0.7.2` | Converts and edits PS5 game dumps (folders, exFAT, FPKG, archives) with a web UI on port 8095 | `2026-12-23` | [Source](https://github.com/quer3q/ps5-dump-forge/releases) | [Download `.elf`](https://github.com/PSPackForge/ps5-payload-repo/releases/download/payloads-mirror/ps5-dump-forge_v0.7.2.elf) |
 | **PS5 Web File Manager** | `v1.18` | PS5 file manager with HTTP web UI (port 8888) for copying dumps, uploading/downloading files, and launching payloads | `2026-12-22` | [Source](https://github.com/owendswang/ps5-web-file-manager/releases) | [Download `.elf`](https://github.com/PSPackForge/ps5-payload-repo/releases/download/payloads-mirror/ps5-web-file-manager_v1.18.elf) |
 | **nanoDNS** | `0.4` | Local DNS proxy server for PS5 | `2026-12-22` | [Source](https://github.com/drakmor/nanoDNS/releases) | [Download `.elf`](https://github.com/PSPackForge/ps5-payload-repo/releases/download/payloads-mirror/nanodns_0.4.elf) |
-| **PS5 Medic** | `v0.6.5` | System check-up, plain-language diagnosis, and safe repair app with backup and undo for jailbroken PS5 | `2026-12-18` | [Source](https://github.com/strongt1me/ps5-medic-ui-tool/releases) | [Download `.elf`](https://github.com/PSPackForge/ps5-payload-repo/releases/download/payloads-mirror/ps5-medic_v0.6.5.elf) |
 | **ps5-discord-ng** | `1.0.4` | Native Discord Game Base voice chat and Go Live streaming (up to 4K60) on jailbroken PS5 with no PSN required (FW 11.00-13.60) | `2026-12-18` | [Source](https://github.com/geodox/ps5-discord-ng/releases) | [Download `.elf`](https://github.com/PSPackForge/ps5-payload-repo/releases/download/payloads-mirror/ps5-discord-ng_1.0.4.elf) |
 | **PS5 Themes (Stop)** | `v2.05` | Cleanly stops the PS5 Themes overlay daemon and restores the stock PS5 home screen | `2026-12-17` | [Source](https://github.com/Blaze414/ps5-theme/releases) | [Download `.elf`](https://github.com/PSPackForge/ps5-payload-repo/releases/download/payloads-mirror/ps5-theme-stop_v2.05.elf) |
 | **PS5 Themes** | `v2.05` | Custom read-only home-screen themes (backgrounds, icons, sounds, fonts, and home music) with web UI | `2026-12-17` | [Source](https://github.com/Blaze414/ps5-theme/releases) | [Download `.elf`](https://github.com/PSPackForge/ps5-payload-repo/releases/download/payloads-mirror/ps5-theme_v2.05.elf) |
@@ -35,7 +36,6 @@
 | **GT7Patcher** | `0.41` | Runtime patcher for Gran Turismo 7 (PPSA01317 01.710.000) on PS5 with offline mode, DLC unlock, credit editor, and web UI on port 7210 | `2026-11-22` | [Source](https://github.com/jimnastic89/gt7patcher/releases) | [Download `.elf`](https://github.com/PSPackForge/ps5-payload-repo/releases/download/payloads-mirror/gt7patcher_0.41.elf) |
 | **elfldr** | `v0.28` | An ELF loader for jailbroken PS5s that accepts payloads on port 9021 | `2026-11-19` | [Source](https://github.com/ps5-payload-dev/elfldr/releases) | [Download `.elf`](https://github.com/PSPackForge/ps5-payload-repo/releases/download/payloads-mirror/elfldr_v0.28.elf) |
 | **Transmission PS5** | `0.4` | The Transmission BitTorrent client as a homebrew payload for jailbroken PS5 | `2026-11-11` | [Source](https://github.com/freefelt/Transmission-PS5/releases) | [Download `.elf`](https://github.com/PSPackForge/ps5-payload-repo/releases/download/payloads-mirror/transmission-ps5_0.4.elf) |
-| **ShadowMountPlus** | `1.7beta12` | Automated background auto-mounter for PS5 game backups from internal or external storage | `2026-11-08` | [Source](https://github.com/drakmor/ShadowMountPlus/releases) | [Download `.elf`](https://github.com/PSPackForge/ps5-payload-repo/releases/download/payloads-mirror/shadowmountplus_1.7beta12.elf) |
 | **PS5 Thermal Doctor** | `v0.2.3` | Background cooling health monitor comparing fan speed, temperature, and power against console baseline | `2026-11-07` | [Source](https://github.com/Jlozde/PS5-Thermal-Doctor/releases) | [Download `.elf`](https://github.com/PSPackForge/ps5-payload-repo/releases/download/payloads-mirror/ps5-thermal-doctor_v0.2.3.elf) |
 | **PS5 Discord RPC** | `v2` | Console-native Discord Rich Presence & Voice Chat daemon with web dashboard (port 6767) | `2026-10-24` | [Source](https://github.com/itsthepoopooman/ps5-discord-rpc/releases) | [Download `.elf`](https://github.com/PSPackForge/ps5-payload-repo/releases/download/payloads-mirror/ps5-discord-rpc_v2.elf) |
 | **librespot-ps5** | `v2.0.0` | Background Spotify Connect receiver for jailbroken PS5 (load Kabuki first; requires Spotify Premium) | `2026-10-17` | [Source](https://github.com/stupiditytries/librespot-ps5/releases) | [Download `.elf`](https://github.com/PSPackForge/ps5-payload-repo/releases/download/payloads-mirror/librespot-ps5_v2.0.0.elf) |
@@ -113,6 +113,20 @@ Linux payload implementing HV exploits to run a custom bootloader
 - **Upstream Release Asset:** https://github.com/ps5-linux/ps5-linux-loader/releases/download/v2.5/ps5-linux-loader.elf
 
 ### Games
+
+#### ShadowMountPlus (`1.17beta13b`)
+
+Automated background auto-mounter for PS5 game backups from internal or external storage
+
+- **Payload ID:** `shadowmountplus`
+- **Author:** `drakmor`
+- **Version:** `1.17beta13b`
+- **Last Updated:** `2026-12-23`
+- **Mirrored Filename:** `shadowmountplus_1.17beta13b.elf`
+- **SHA-256 Checksum:** `ae28a25402ffa3d11edf0de835aab052d2514ac7b1a4b0a50c38ddb853b5986e`
+- **Source Repository:** https://github.com/drakmor/ShadowMountPlus/releases
+- **Direct Download (Mirror):** https://github.com/PSPackForge/ps5-payload-repo/releases/download/payloads-mirror/shadowmountplus_1.17beta13b.elf
+- **Upstream Release Asset:** https://github.com/drakmor/ShadowMountPlus/releases/download/1.17beta13b/shadowmountplus.elf
 
 #### RecompStore (`v4.0.0`)
 
@@ -212,20 +226,6 @@ Runtime patcher for Gran Turismo 7 (PPSA01317 01.710.000) on PS5 with offline mo
 - **Direct Download (Mirror):** https://github.com/PSPackForge/ps5-payload-repo/releases/download/payloads-mirror/gt7patcher_0.41.elf
 - **Upstream Release Asset:** https://github.com/jimnastic89/gt7patcher/releases/download/0.41/gt7patcher.elf
 
-#### ShadowMountPlus (`1.7beta12`)
-
-Automated background auto-mounter for PS5 game backups from internal or external storage
-
-- **Payload ID:** `shadowmountplus`
-- **Author:** `drakmor`
-- **Version:** `1.7beta12`
-- **Last Updated:** `2026-11-08`
-- **Mirrored Filename:** `shadowmountplus_1.7beta12.elf`
-- **SHA-256 Checksum:** `8755172ec9bef1bff5453ea75606e0caf7c41b5963f94f5a1087e7e8c6d9b1bd`
-- **Source Repository:** https://github.com/drakmor/ShadowMountPlus/releases
-- **Direct Download (Mirror):** https://github.com/PSPackForge/ps5-payload-repo/releases/download/payloads-mirror/shadowmountplus_1.7beta12.elf
-- **Upstream Release Asset:** https://github.com/drakmor/ShadowMountPlus/releases/download/1.7beta12/shadowmountplus.elf
-
 #### BackPork (`0.1`)
 
 Lets you sideload system libraries into PS5 games
@@ -256,19 +256,19 @@ PSPackForge companion daemon (port 7773) for HTTP Range Stream & Install, on-con
 - **Direct Download (Mirror):** https://github.com/PSPackForge/ps5-payload-repo/releases/download/payloads-mirror/PSPackForge-Helper_v0.4.2.elf
 - **Upstream Release Asset:** https://pspackforge.com/downloads/v0.4.2/PSPackForge-Helper.elf
 
-#### ps5upload (`v13.1.56`)
+#### ps5upload (`v13.1.57`)
 
 Fast, reliable transfers from your computer or phone to your PS5 (requires companion app)
 
 - **Payload ID:** `ps5upload`
 - **Author:** `phantomptr`
-- **Version:** `v13.1.56`
+- **Version:** `v13.1.57`
 - **Last Updated:** `2026-12-23`
-- **Mirrored Filename:** `ps5upload_v13.1.56.elf`
-- **SHA-256 Checksum:** `5ae0d798f855227233213d6eade4592f2c466d2173e7b0fcc07e877fd88255e7`
+- **Mirrored Filename:** `ps5upload_v13.1.57.elf`
+- **SHA-256 Checksum:** `3ff70cc14447542f430a250957e1c77ab31db2363c101b401a54271ad8801784`
 - **Source Repository:** https://github.com/phantomptr/ps5upload/releases
-- **Direct Download (Mirror):** https://github.com/PSPackForge/ps5-payload-repo/releases/download/payloads-mirror/ps5upload_v13.1.56.elf
-- **Upstream Release Asset:** https://github.com/phantomptr/ps5upload/releases/download/v13.1.56/ps5upload-13.1.56.elf
+- **Direct Download (Mirror):** https://github.com/PSPackForge/ps5-payload-repo/releases/download/payloads-mirror/ps5upload_v13.1.57.elf
+- **Upstream Release Asset:** https://github.com/phantomptr/ps5upload/releases/download/v13.1.57/ps5upload-13.1.57.elf
 
 #### nanoDNS (`0.4`)
 
@@ -442,19 +442,19 @@ Dumps PS5 games and apps from pfsmnt to USB storage with a web UI (port 8081), b
 
 ### Monitoring & Debugging
 
-#### PS5 Medic (`v0.6.5`)
+#### PS5 Medic (`v0.7.0`)
 
 System check-up, plain-language diagnosis, and safe repair app with backup and undo for jailbroken PS5
 
 - **Payload ID:** `ps5-medic`
 - **Author:** `strongt1me`
-- **Version:** `v0.6.5`
-- **Last Updated:** `2026-12-18`
-- **Mirrored Filename:** `ps5-medic_v0.6.5.elf`
-- **SHA-256 Checksum:** `26e7c7d88e7578f36917f5efe584b9cb61522412d3c2bece32112084aef8bc7c`
+- **Version:** `v0.7.0`
+- **Last Updated:** `2026-12-23`
+- **Mirrored Filename:** `ps5-medic_v0.7.0.elf`
+- **SHA-256 Checksum:** `90ec4fa4d91fe1ac7b29949620a58f3def0d80af558c8fda13cdaceed5a240cf`
 - **Source Repository:** https://github.com/strongt1me/ps5-medic-ui-tool/releases
-- **Direct Download (Mirror):** https://github.com/PSPackForge/ps5-payload-repo/releases/download/payloads-mirror/ps5-medic_v0.6.5.elf
-- **Upstream Release Asset:** https://github.com/strongt1me/ps5-medic-ui-tool/releases/download/v0.6.5/ps5medic-launcher.elf
+- **Direct Download (Mirror):** https://github.com/PSPackForge/ps5-payload-repo/releases/download/payloads-mirror/ps5-medic_v0.7.0.elf
+- **Upstream Release Asset:** https://github.com/strongt1me/ps5-medic-ui-tool/releases/download/v0.7.0/ps5medic-launcher.elf
 
 #### PrefBar (`v0.4.0`)
 

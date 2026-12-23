@@ -3,6 +3,21 @@
   "icons_url": "icons.json",
   "payloads": [
     {
+      "id": "shadowmountplus",
+      "name": "ShadowMountPlus",
+      "filename": "shadowmountplus_1.17beta13b.elf",
+      "url": "https://github.com/PSPackForge/ps5-payload-repo/releases/download/payloads-mirror/shadowmountplus_1.17beta13b.elf",
+      "version": "1.17beta13b",
+      "last_update": "2026-12-23",
+      "checksum": "ae28a25402ffa3d11edf0de835aab052d2514ac7b1a4b0a50c38ddb853b5986e",
+      "category": "Games",
+      "description": "Automated background auto-mounter for PS5 game backups from internal or external storage",
+      "author": "drakmor",
+      "source": "https://github.com/drakmor/ShadowMountPlus/releases",
+      "source_direct": "https://github.com/drakmor/ShadowMountPlus/releases/download/1.17beta13b/shadowmountplus.elf",
+      "icon_key": "2d83b692b57d424d0165cad9be37d9e0abe47a17dca0d7c6b9c05c30c4a0ab90"
+    },
+    {
       "id": "recompstore",
       "name": "RecompStore",
       "filename": "recompstore_v4.0.0.elf",
@@ -35,17 +50,32 @@
     {
       "id": "ps5upload",
       "name": "ps5upload",
-      "filename": "ps5upload_v13.1.56.elf",
-      "url": "https://github.com/PSPackForge/ps5-payload-repo/releases/download/payloads-mirror/ps5upload_v13.1.56.elf",
-      "version": "v13.1.56",
+      "filename": "ps5upload_v13.1.57.elf",
+      "url": "https://github.com/PSPackForge/ps5-payload-repo/releases/download/payloads-mirror/ps5upload_v13.1.57.elf",
+      "version": "v13.1.57",
       "last_update": "2026-12-23",
-      "checksum": "5ae0d798f855227233213d6eade4592f2c466d2173e7b0fcc07e877fd88255e7",
+      "checksum": "3ff70cc14447542f430a250957e1c77ab31db2363c101b401a54271ad8801784",
       "category": "Networking & Servers",
       "description": "Fast, reliable transfers from your computer or phone to your PS5 (requires companion app)",
       "author": "phantomptr",
       "source": "https://github.com/phantomptr/ps5upload/releases",
-      "source_direct": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.56/ps5upload-13.1.56.elf",
+      "source_direct": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.57/ps5upload-13.1.57.elf",
       "icon_key": "8659496467090d2a8b6c7b1a6887702cc15d5b1be3ca05aee99f2b7c382244b0"
+    },
+    {
+      "id": "ps5-medic",
+      "name": "PS5 Medic",
+      "filename": "ps5-medic_v0.7.0.elf",
+      "url": "https://github.com/PSPackForge/ps5-payload-repo/releases/download/payloads-mirror/ps5-medic_v0.7.0.elf",
+      "version": "v0.7.0",
+      "last_update": "2026-12-23",
+      "checksum": "90ec4fa4d91fe1ac7b29949620a58f3def0d80af558c8fda13cdaceed5a240cf",
+      "category": "Monitoring & Debugging",
+      "description": "System check-up, plain-language diagnosis, and safe repair app with backup and undo for jailbroken PS5",
+      "author": "strongt1me",
+      "source": "https://github.com/strongt1me/ps5-medic-ui-tool/releases",
+      "source_direct": "https://github.com/strongt1me/ps5-medic-ui-tool/releases/download/v0.7.0/ps5medic-launcher.elf",
+      "icon_key": "d23da6e4ec5b770186868a30f2c53c1ada96419699b7641ca30d22273f7792ca"
     },
     {
       "id": "ps5-dump-forge",
@@ -92,21 +122,6 @@
       "source": "https://github.com/drakmor/nanoDNS/releases",
       "source_direct": "https://github.com/drakmor/nanoDNS/releases/download/0.4/nanodns.elf",
       "icon_key": "f91480330373f6c7000f747adff3403d77660640911508519852561c3314205a"
-    },
-    {
-      "id": "ps5-medic",
-      "name": "PS5 Medic",
-      "filename": "ps5-medic_v0.6.5.elf",
-      "url": "https://github.com/PSPackForge/ps5-payload-repo/releases/download/payloads-mirror/ps5-medic_v0.6.5.elf",
-      "version": "v0.6.5",
-      "last_update": "2026-12-18",
-      "checksum": "26e7c7d88e7578f36917f5efe584b9cb61522412d3c2bece32112084aef8bc7c",
-      "category": "Monitoring & Debugging",
-      "description": "System check-up, plain-language diagnosis, and safe repair app with backup and undo for jailbroken PS5",
-      "author": "strongt1me",
-      "source": "https://github.com/strongt1me/ps5-medic-ui-tool/releases",
-      "source_direct": "https://github.com/strongt1me/ps5-medic-ui-tool/releases/download/v0.6.5/ps5medic-launcher.elf",
-      "icon_key": "d23da6e4ec5b770186868a30f2c53c1ada96419699b7641ca30d22273f7792ca"
     },
     {
       "id": "ps5-discord-ng",
@@ -392,21 +407,6 @@
       "source": "https://github.com/freefelt/Transmission-PS5/releases",
       "source_direct": "https://github.com/freefelt/Transmission-PS5/releases/download/0.4/Transmission-0.4.elf",
       "icon_key": "281b4b2d1011fff6cf8aa4738f3edcc837020e203aab18308fcfa746c2e1ceb4"
-    },
-    {
-      "id": "shadowmountplus",
-      "name": "ShadowMountPlus",
-      "filename": "shadowmountplus_1.7beta12.elf",
-      "url": "https://github.com/PSPackForge/ps5-payload-repo/releases/download/payloads-mirror/shadowmountplus_1.7beta12.elf",
-      "version": "1.7beta12",
-      "last_update": "2026-11-08",
-      "checksum": "8755172ec9bef1bff5453ea75606e0caf7c41b5963f94f5a1087e7e8c6d9b1bd",
-      "category": "Games",
-      "description": "Automated background auto-mounter for PS5 game backups from internal or external storage",
-      "author": "drakmor",
-      "source": "https://github.com/drakmor/ShadowMountPlus/releases",
-      "source_direct": "https://github.com/drakmor/ShadowMountPlus/releases/download/1.7beta12/shadowmountplus.elf",
-      "icon_key": "2d83b692b57d424d0165cad9be37d9e0abe47a17dca0d7c6b9c05c30c4a0ab90"
     },
     {
       "id": "ps5-thermal-doctor",
