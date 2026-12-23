@@ -197,6 +197,15 @@
       "icon_key": "f91480330373f6c7000f747adff3403d77660640911508519852561c3314205a"
     },
     {
+      "id": "nanodns-ps4",
+      "name": "nanoDNS (PS4)",
+      "source": "https://github.com/drakmor/nanoDNS",
+      "category": "Networking & Servers",
+      "asset_pattern": "^nanodns-ps4\\.elf$",
+      "description": "Local DNS proxy server for PS4",
+      "icon_key": "f91480330373f6c7000f747adff3403d77660640911508519852561c3314205a"
+    },
+    {
       "id": "ps5-discord-rpc",
       "name": "PS5 Discord RPC",
       "source": "https://github.com/itsthepoopooman/ps5-discord-rpc",
