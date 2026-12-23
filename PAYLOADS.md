@@ -9,6 +9,7 @@
 
 | Payload | Version | Description | Last Updated | Source | Direct Download |
 | :--- | :--- | :--- | :--- | :--- | :--- |
+| **RecompStore** | `v4.0.0` | Homebrew app store for jailbroken PS5: installs and updates recompiled game ports, emulators, apps, and tools | `2026-12-23` | [Source](https://github.com/elripalda/RecompStore/releases) | [Download `.elf`](https://github.com/PSPackForge/ps5-payload-repo/releases/download/payloads-mirror/recompstore_v4.0.0.elf) |
 | **PSPackForge-Helper** | `v0.4.0` | PSPackForge companion daemon (port 7773) for HTTP Range Stream & Install, on-console title uninstall, power control, account probing, cross-mount Delete/Copy with cancel, and SHA-256 verification | `2026-12-23` | [Source](https://pspackforge.com) | [Download `.elf`](https://github.com/PSPackForge/ps5-payload-repo/releases/download/payloads-mirror/PSPackForge-Helper_v0.4.0.elf) |
 | **ps5upload** | `v13.1.56` | Fast, reliable transfers from your computer or phone to your PS5 (requires companion app) | `2026-12-23` | [Source](https://github.com/phantomptr/ps5upload/releases) | [Download `.elf`](https://github.com/PSPackForge/ps5-payload-repo/releases/download/payloads-mirror/ps5upload_v13.1.56.elf) |
 | **PS5 Web File Manager** | `v1.18` | PS5 file manager with HTTP web UI (port 8888) for copying dumps, uploading/downloading files, and launching payloads | `2026-12-22` | [Source](https://github.com/owendswang/ps5-web-file-manager/releases) | [Download `.elf`](https://github.com/PSPackForge/ps5-payload-repo/releases/download/payloads-mirror/ps5-web-file-manager_v1.18.elf) |
@@ -27,7 +28,6 @@
 | **PS5SX3 Installer** | `TB24.1` | Standard build installer and auto-updater for PS5SX3 (RPCS3 PS3 emulator for PS5); run to install or switch back from the Fast build | `2026-12-06` | [Source](https://ps5sx3-updates.ps5sx2.workers.dev/latest.json) | [Download `.elf`](https://github.com/PSPackForge/ps5-payload-repo/releases/download/payloads-mirror/ps5sx3-installer_TB24.1.elf) |
 | **PS5 Backup Center** | `v3.3.0` | Back up, compare, sync, and install PS5 games, saves, apps, and DLC across PS5s, USB, NAS, and browser | `2026-12-05` | [Source](https://github.com/consolecenterstudio/ps5-backup-center/releases) | [Download `.elf`](https://github.com/PSPackForge/ps5-payload-repo/releases/download/payloads-mirror/ps5-backup-center_v3.3.0.elf) |
 | **Tailscale** | `v0.7.6` | Tailscale for jailbroken PS5: reach your console over your tailnet for Remote Play or Moonlight/Sunshine | `2026-12-02` | [Source](https://github.com/holdmysocks/ps5-tailscale/releases) | [Download `.elf`](https://github.com/PSPackForge/ps5-payload-repo/releases/download/payloads-mirror/ps5-tailscale_v0.7.6.elf) |
-| **RecompStore** | `v3.0.0` | Homebrew app store for jailbroken PS5: installs and updates recompiled game ports, emulators, apps, and tools | `2026-11-30` | [Source](https://github.com/elripalda/RecompStore/releases) | [Download `.elf`](https://github.com/PSPackForge/ps5-payload-repo/releases/download/payloads-mirror/recompstore_v3.0.0.elf) |
 | **PS5SX2 Installer** | `vk-285-355` | Installer and auto-updater payload for PS5SX2 (native Vulkan PCSX2 port for PS5) | `2026-11-29` | [Source](https://github.com/Swordpdf/PS5SX2/releases) | [Download `.elf`](https://github.com/PSPackForge/ps5-payload-repo/releases/download/payloads-mirror/ps5sx2-installer_vk-285-355.elf) |
 | **PS5SX2 Helper** | `vk-285-355` | Runtime helper payload for PS5SX2 (native Vulkan PCSX2 port); pair with PS5SX2 Installer in Autoload | `2026-11-29` | [Source](https://github.com/Swordpdf/PS5SX2/releases) | [Download `.elf`](https://github.com/PSPackForge/ps5-payload-repo/releases/download/payloads-mirror/ps5sx2-helper_vk-285-355.elf) |
 | **NoUpdate** | `v1.0.0` | Removes 'Update Required' launch restrictions across installed PS5 games automatically | `2026-11-22` | [Source](https://github.com/zerodayofficial/NoUpdate/releases) | [Download `.elf`](https://github.com/enyutech/ps5-payload-repo/releases/download/payloads-mirror/noupdate_v1.0.0.elf) |
@@ -112,6 +112,20 @@ Linux payload implementing HV exploits to run a custom bootloader
 
 ### Games
 
+#### RecompStore (`v4.0.0`)
+
+Homebrew app store for jailbroken PS5: installs and updates recompiled game ports, emulators, apps, and tools
+
+- **Payload ID:** `recompstore`
+- **Author:** `elripalda`
+- **Version:** `v4.0.0`
+- **Last Updated:** `2026-12-23`
+- **Mirrored Filename:** `recompstore_v4.0.0.elf`
+- **SHA-256 Checksum:** `303147da8ba5483538c870b206cfe0bf4cb0c82974a5afc88e630f614cd42745`
+- **Source Repository:** https://github.com/elripalda/RecompStore/releases
+- **Direct Download (Mirror):** https://github.com/PSPackForge/ps5-payload-repo/releases/download/payloads-mirror/recompstore_v4.0.0.elf
+- **Upstream Release Asset:** https://github.com/elripalda/RecompStore/releases/download/v4.0.0/RecompStore-Installer.elf
+
 #### PS5SX3 Installer (Fast) (`TB24.1`)
 
 Speed-optimized build installer and auto-updater for PS5SX3 (RPCS3 PS3 emulator for PS5), compiled for higher performance; tracks the fast update channel
@@ -139,20 +153,6 @@ Standard build installer and auto-updater for PS5SX3 (RPCS3 PS3 emulator for PS5
 - **Source Repository:** https://ps5sx3-updates.ps5sx2.workers.dev/latest.json
 - **Direct Download (Mirror):** https://github.com/PSPackForge/ps5-payload-repo/releases/download/payloads-mirror/ps5sx3-installer_TB24.1.elf
 - **Upstream Release Asset:** https://ps5sx3-updates.ps5sx2.workers.dev/builds/PS5SX3-TB24.1.zip
-
-#### RecompStore (`v3.0.0`)
-
-Homebrew app store for jailbroken PS5: installs and updates recompiled game ports, emulators, apps, and tools
-
-- **Payload ID:** `recompstore`
-- **Author:** `elripalda`
-- **Version:** `v3.0.0`
-- **Last Updated:** `2026-11-30`
-- **Mirrored Filename:** `recompstore_v3.0.0.elf`
-- **SHA-256 Checksum:** `daa791f5cec0db4f259f30f5d8f951619deaf029acf5a656c1786d8427b35345`
-- **Source Repository:** https://github.com/elripalda/RecompStore/releases
-- **Direct Download (Mirror):** https://github.com/PSPackForge/ps5-payload-repo/releases/download/payloads-mirror/recompstore_v3.0.0.elf
-- **Upstream Release Asset:** https://github.com/elripalda/RecompStore/releases/download/v3.0.0/RecompStore-Installer.elf
 
 #### PS5SX2 Installer (`vk-285-355`)
 
