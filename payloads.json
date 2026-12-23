@@ -20,16 +20,16 @@
     {
       "id": "pspackforge-helper",
       "name": "PSPackForge-Helper",
-      "filename": "PSPackForge-Helper_v0.4.0.elf",
-      "url": "https://github.com/PSPackForge/ps5-payload-repo/releases/download/payloads-mirror/PSPackForge-Helper_v0.4.0.elf",
-      "version": "v0.4.0",
+      "filename": "PSPackForge-Helper_v0.4.2.elf",
+      "url": "https://github.com/PSPackForge/ps5-payload-repo/releases/download/payloads-mirror/PSPackForge-Helper_v0.4.2.elf",
+      "version": "v0.4.2",
       "last_update": "2026-12-23",
       "checksum": "e72d0dfa15d47dd71eee4687494c4f208c3df7d98ddf32b121ecb8f8cee27951",
       "category": "Networking & Servers",
       "description": "PSPackForge companion daemon (port 7773) for HTTP Range Stream & Install, on-console title uninstall, power control, account probing, cross-mount Delete/Copy with cancel, and SHA-256 verification",
       "author": "Enyutech LLC",
       "source": "https://pspackforge.com",
-      "source_direct": "https://pspackforge.com/downloads/v0.4.0/PSPackForge-Helper.elf",
+      "source_direct": "https://pspackforge.com/downloads/v0.4.2/PSPackForge-Helper.elf",
       "icon_key": "4d20980fc581658ef861a19f6769a5cc8503cce930995e09382dcb743f940936"
     },
     {
@@ -48,6 +48,22 @@
       "icon_key": "8659496467090d2a8b6c7b1a6887702cc15d5b1be3ca05aee99f2b7c382244b0"
     },
     {
+      "id": "ps5-dump-forge",
+      "name": "PS5 Dump Forge",
+      "filename": "ps5-dump-forge_v0.7.2.elf",
+      "url": "https://github.com/PSPackForge/ps5-payload-repo/releases/download/payloads-mirror/ps5-dump-forge_v0.7.2.elf",
+      "version": "v0.7.2",
+      "last_update": "2026-12-23",
+      "checksum": "43a309b0bd4494b31333f827d0f9442b49ad756e2beb5dede4d25400394bff14",
+      "category": "Utilities & Tools",
+      "description": "Converts and edits PS5 game dumps (folders, exFAT, FPKG, archives) with a web UI on port 8095",
+      "author": "quer3q",
+      "source": "https://github.com/quer3q/ps5-dump-forge/releases",
+      "source_direct": "https://github.com/quer3q/ps5-dump-forge/releases/download/v0.7.2/ps5-dump-forge-0.7.2-ps5.elf",
+      "details_url": "https://github.com/quer3q/ps5-dump-forge#readme",
+      "icon_key": "0ea6c1a0418e62e455df3e1210508dcb9e817d4ffeb1036adb3fb018ba02e8a0"
+    },
+    {
       "id": "ps5-web-file-manager",
       "name": "PS5 Web File Manager",
       "filename": "ps5-web-file-manager_v1.18.elf",
@@ -61,22 +77,6 @@
       "source": "https://github.com/owendswang/ps5-web-file-manager/releases",
       "source_direct": "https://github.com/owendswang/ps5-web-file-manager/releases/download/v1.18/web-file-mgr-v1.18.elf",
       "icon_key": "8c8475732c5d4a3dc8b3d45769f438be2c20c0930e7f47341694ad0ca118123a"
-    },
-    {
-      "id": "ps5-dump-forge",
-      "name": "PS5 Dump Forge",
-      "filename": "ps5-dump-forge_v0.7.1.elf",
-      "url": "https://github.com/PSPackForge/ps5-payload-repo/releases/download/payloads-mirror/ps5-dump-forge_v0.7.1.elf",
-      "version": "v0.7.1",
-      "last_update": "2026-12-22",
-      "checksum": "c9147264f53b60c573c457e646c23573969280680a481a0cb7dfce1ef904a632",
-      "category": "Utilities & Tools",
-      "description": "Converts and edits PS5 game dumps (folders, exFAT, FPKG, archives) with a web UI on port 8095",
-      "author": "quer3q",
-      "source": "https://github.com/quer3q/ps5-dump-forge/releases",
-      "source_direct": "https://github.com/quer3q/ps5-dump-forge/releases/download/v0.7.1/ps5-dump-forge-0.7.1-ps5.elf",
-      "details_url": "https://github.com/quer3q/ps5-dump-forge#readme",
-      "icon_key": "0ea6c1a0418e62e455df3e1210508dcb9e817d4ffeb1036adb3fb018ba02e8a0"
     },
     {
       "id": "nanodns",
@@ -287,6 +287,21 @@
       "source": "https://github.com/holdmysocks/ps5-tailscale/releases",
       "source_direct": "https://github.com/holdmysocks/ps5-tailscale/releases/download/v0.7.6/tailscale-0.7.6.elf",
       "icon_key": "de55a2e1af78346018f6e7870b93abfec65d40047779c2c75705b7f5bf2254c4"
+    },
+    {
+      "id": "nanodns-ps4",
+      "name": "nanoDNS (PS4)",
+      "filename": "nanodns-ps4_0.4.elf",
+      "url": "https://github.com/PSPackForge/ps5-payload-repo/releases/download/payloads-mirror/nanodns-ps4_0.4.elf",
+      "version": "0.4",
+      "last_update": "2026-12-01",
+      "checksum": "3843adb55e6a29fc20eb36f3d89d47341d8f0daf0f5f3a28202307036ede7180",
+      "category": "Networking & Servers",
+      "description": "Local DNS proxy server for PS4",
+      "author": "drakmor",
+      "source": "https://github.com/drakmor/nanoDNS/releases",
+      "source_direct": "https://github.com/drakmor/nanoDNS/releases/download/0.4/nanodns-ps4.elf",
+      "icon_key": "f91480330373f6c7000f747adff3403d77660640911508519852561c3314205a"
     },
     {
       "id": "ps5sx2-installer",

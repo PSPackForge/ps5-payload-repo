@@ -3,17 +3,17 @@
 > **Auto-generated file:** Maintained automatically by `scripts/sync_payloads.py` and `.github/workflows/sync.yml`.
 > Stays strictly in sync with [`sources.json`](./sources.json) and [`payloads.json`](./payloads.json) whenever upstream releases update or watched sources change.
 
-**Total Watched Payloads:** 36
+**Total Watched Payloads:** 37
 
 ## Summary Table
 
 | Payload | Version | Description | Last Updated | Source | Direct Download |
 | :--- | :--- | :--- | :--- | :--- | :--- |
 | **RecompStore** | `v4.0.0` | Homebrew app store for jailbroken PS5: installs and updates recompiled game ports, emulators, apps, and tools | `2026-12-23` | [Source](https://github.com/elripalda/RecompStore/releases) | [Download `.elf`](https://github.com/PSPackForge/ps5-payload-repo/releases/download/payloads-mirror/recompstore_v4.0.0.elf) |
-| **PSPackForge-Helper** | `v0.4.0` | PSPackForge companion daemon (port 7773) for HTTP Range Stream & Install, on-console title uninstall, power control, account probing, cross-mount Delete/Copy with cancel, and SHA-256 verification | `2026-12-23` | [Source](https://pspackforge.com) | [Download `.elf`](https://github.com/PSPackForge/ps5-payload-repo/releases/download/payloads-mirror/PSPackForge-Helper_v0.4.0.elf) |
+| **PSPackForge-Helper** | `v0.4.2` | PSPackForge companion daemon (port 7773) for HTTP Range Stream & Install, on-console title uninstall, power control, account probing, cross-mount Delete/Copy with cancel, and SHA-256 verification | `2026-12-23` | [Source](https://pspackforge.com) | [Download `.elf`](https://github.com/PSPackForge/ps5-payload-repo/releases/download/payloads-mirror/PSPackForge-Helper_v0.4.2.elf) |
 | **ps5upload** | `v13.1.56` | Fast, reliable transfers from your computer or phone to your PS5 (requires companion app) | `2026-12-23` | [Source](https://github.com/phantomptr/ps5upload/releases) | [Download `.elf`](https://github.com/PSPackForge/ps5-payload-repo/releases/download/payloads-mirror/ps5upload_v13.1.56.elf) |
+| **PS5 Dump Forge** | `v0.7.2` | Converts and edits PS5 game dumps (folders, exFAT, FPKG, archives) with a web UI on port 8095 | `2026-12-23` | [Source](https://github.com/quer3q/ps5-dump-forge/releases) | [Download `.elf`](https://github.com/PSPackForge/ps5-payload-repo/releases/download/payloads-mirror/ps5-dump-forge_v0.7.2.elf) |
 | **PS5 Web File Manager** | `v1.18` | PS5 file manager with HTTP web UI (port 8888) for copying dumps, uploading/downloading files, and launching payloads | `2026-12-22` | [Source](https://github.com/owendswang/ps5-web-file-manager/releases) | [Download `.elf`](https://github.com/PSPackForge/ps5-payload-repo/releases/download/payloads-mirror/ps5-web-file-manager_v1.18.elf) |
-| **PS5 Dump Forge** | `v0.7.1` | Converts and edits PS5 game dumps (folders, exFAT, FPKG, archives) with a web UI on port 8095 | `2026-12-22` | [Source](https://github.com/quer3q/ps5-dump-forge/releases) | [Download `.elf`](https://github.com/PSPackForge/ps5-payload-repo/releases/download/payloads-mirror/ps5-dump-forge_v0.7.1.elf) |
 | **nanoDNS** | `0.4` | Local DNS proxy server for PS5 | `2026-12-22` | [Source](https://github.com/drakmor/nanoDNS/releases) | [Download `.elf`](https://github.com/PSPackForge/ps5-payload-repo/releases/download/payloads-mirror/nanodns_0.4.elf) |
 | **PS5 Medic** | `v0.6.5` | System check-up, plain-language diagnosis, and safe repair app with backup and undo for jailbroken PS5 | `2026-12-18` | [Source](https://github.com/strongt1me/ps5-medic-ui-tool/releases) | [Download `.elf`](https://github.com/PSPackForge/ps5-payload-repo/releases/download/payloads-mirror/ps5-medic_v0.6.5.elf) |
 | **ps5-discord-ng** | `1.0.4` | Native Discord Game Base voice chat and Go Live streaming (up to 4K60) on jailbroken PS5 with no PSN required (FW 11.00-13.60) | `2026-12-18` | [Source](https://github.com/geodox/ps5-discord-ng/releases) | [Download `.elf`](https://github.com/PSPackForge/ps5-payload-repo/releases/download/payloads-mirror/ps5-discord-ng_1.0.4.elf) |
@@ -28,6 +28,7 @@
 | **PS5SX3 Installer** | `TB24.1` | Standard build installer and auto-updater for PS5SX3 (RPCS3 PS3 emulator for PS5); run to install or switch back from the Fast build | `2026-12-06` | [Source](https://ps5sx3-updates.ps5sx2.workers.dev/latest.json) | [Download `.elf`](https://github.com/PSPackForge/ps5-payload-repo/releases/download/payloads-mirror/ps5sx3-installer_TB24.1.elf) |
 | **PS5 Backup Center** | `v3.3.0` | Back up, compare, sync, and install PS5 games, saves, apps, and DLC across PS5s, USB, NAS, and browser | `2026-12-05` | [Source](https://github.com/consolecenterstudio/ps5-backup-center/releases) | [Download `.elf`](https://github.com/PSPackForge/ps5-payload-repo/releases/download/payloads-mirror/ps5-backup-center_v3.3.0.elf) |
 | **Tailscale** | `v0.7.6` | Tailscale for jailbroken PS5: reach your console over your tailnet for Remote Play or Moonlight/Sunshine | `2026-12-02` | [Source](https://github.com/holdmysocks/ps5-tailscale/releases) | [Download `.elf`](https://github.com/PSPackForge/ps5-payload-repo/releases/download/payloads-mirror/ps5-tailscale_v0.7.6.elf) |
+| **nanoDNS (PS4)** | `0.4` | Local DNS proxy server for PS4 | `2026-12-01` | [Source](https://github.com/drakmor/nanoDNS/releases) | [Download `.elf`](https://github.com/PSPackForge/ps5-payload-repo/releases/download/payloads-mirror/nanodns-ps4_0.4.elf) |
 | **PS5SX2 Installer** | `vk-285-355` | Installer and auto-updater payload for PS5SX2 (native Vulkan PCSX2 port for PS5) | `2026-11-29` | [Source](https://github.com/Swordpdf/PS5SX2/releases) | [Download `.elf`](https://github.com/PSPackForge/ps5-payload-repo/releases/download/payloads-mirror/ps5sx2-installer_vk-285-355.elf) |
 | **PS5SX2 Helper** | `vk-285-355` | Runtime helper payload for PS5SX2 (native Vulkan PCSX2 port); pair with PS5SX2 Installer in Autoload | `2026-11-29` | [Source](https://github.com/Swordpdf/PS5SX2/releases) | [Download `.elf`](https://github.com/PSPackForge/ps5-payload-repo/releases/download/payloads-mirror/ps5sx2-helper_vk-285-355.elf) |
 | **NoUpdate** | `v1.0.0` | Removes 'Update Required' launch restrictions across installed PS5 games automatically | `2026-11-22` | [Source](https://github.com/zerodayofficial/NoUpdate/releases) | [Download `.elf`](https://github.com/enyutech/ps5-payload-repo/releases/download/payloads-mirror/noupdate_v1.0.0.elf) |
@@ -240,19 +241,19 @@ Lets you sideload system libraries into PS5 games
 
 ### Networking & Servers
 
-#### PSPackForge-Helper (`v0.4.0`)
+#### PSPackForge-Helper (`v0.4.2`)
 
 PSPackForge companion daemon (port 7773) for HTTP Range Stream & Install, on-console title uninstall, power control, account probing, cross-mount Delete/Copy with cancel, and SHA-256 verification
 
 - **Payload ID:** `pspackforge-helper`
 - **Author:** `Enyutech LLC`
-- **Version:** `v0.4.0`
+- **Version:** `v0.4.2`
 - **Last Updated:** `2026-12-23`
-- **Mirrored Filename:** `PSPackForge-Helper_v0.4.0.elf`
+- **Mirrored Filename:** `PSPackForge-Helper_v0.4.2.elf`
 - **SHA-256 Checksum:** `e72d0dfa15d47dd71eee4687494c4f208c3df7d98ddf32b121ecb8f8cee27951`
 - **Source Repository:** https://pspackforge.com
-- **Direct Download (Mirror):** https://github.com/PSPackForge/ps5-payload-repo/releases/download/payloads-mirror/PSPackForge-Helper_v0.4.0.elf
-- **Upstream Release Asset:** https://pspackforge.com/downloads/v0.4.0/PSPackForge-Helper.elf
+- **Direct Download (Mirror):** https://github.com/PSPackForge/ps5-payload-repo/releases/download/payloads-mirror/PSPackForge-Helper_v0.4.2.elf
+- **Upstream Release Asset:** https://pspackforge.com/downloads/v0.4.2/PSPackForge-Helper.elf
 
 #### ps5upload (`v13.1.56`)
 
@@ -323,6 +324,20 @@ Tailscale for jailbroken PS5: reach your console over your tailnet for Remote Pl
 - **Source Repository:** https://github.com/holdmysocks/ps5-tailscale/releases
 - **Direct Download (Mirror):** https://github.com/PSPackForge/ps5-payload-repo/releases/download/payloads-mirror/ps5-tailscale_v0.7.6.elf
 - **Upstream Release Asset:** https://github.com/holdmysocks/ps5-tailscale/releases/download/v0.7.6/tailscale-0.7.6.elf
+
+#### nanoDNS (PS4) (`0.4`)
+
+Local DNS proxy server for PS4
+
+- **Payload ID:** `nanodns-ps4`
+- **Author:** `drakmor`
+- **Version:** `0.4`
+- **Last Updated:** `2026-12-01`
+- **Mirrored Filename:** `nanodns-ps4_0.4.elf`
+- **SHA-256 Checksum:** `3843adb55e6a29fc20eb36f3d89d47341d8f0daf0f5f3a28202307036ede7180`
+- **Source Repository:** https://github.com/drakmor/nanoDNS/releases
+- **Direct Download (Mirror):** https://github.com/PSPackForge/ps5-payload-repo/releases/download/payloads-mirror/nanodns-ps4_0.4.elf
+- **Upstream Release Asset:** https://github.com/drakmor/nanoDNS/releases/download/0.4/nanodns-ps4.elf
 
 #### Transmission PS5 (`0.4`)
 
@@ -456,19 +471,19 @@ Background cooling health monitor comparing fan speed, temperature, and power ag
 
 ### Utilities & Tools
 
-#### PS5 Dump Forge (`v0.7.1`)
+#### PS5 Dump Forge (`v0.7.2`)
 
 Converts and edits PS5 game dumps (folders, exFAT, FPKG, archives) with a web UI on port 8095
 
 - **Payload ID:** `ps5-dump-forge`
 - **Author:** `quer3q`
-- **Version:** `v0.7.1`
-- **Last Updated:** `2026-12-22`
-- **Mirrored Filename:** `ps5-dump-forge_v0.7.1.elf`
-- **SHA-256 Checksum:** `c9147264f53b60c573c457e646c23573969280680a481a0cb7dfce1ef904a632`
+- **Version:** `v0.7.2`
+- **Last Updated:** `2026-12-23`
+- **Mirrored Filename:** `ps5-dump-forge_v0.7.2.elf`
+- **SHA-256 Checksum:** `43a309b0bd4494b31333f827d0f9442b49ad756e2beb5dede4d25400394bff14`
 - **Source Repository:** https://github.com/quer3q/ps5-dump-forge/releases
-- **Direct Download (Mirror):** https://github.com/PSPackForge/ps5-payload-repo/releases/download/payloads-mirror/ps5-dump-forge_v0.7.1.elf
-- **Upstream Release Asset:** https://github.com/quer3q/ps5-dump-forge/releases/download/v0.7.1/ps5-dump-forge-0.7.1-ps5.elf
+- **Direct Download (Mirror):** https://github.com/PSPackForge/ps5-payload-repo/releases/download/payloads-mirror/ps5-dump-forge_v0.7.2.elf
+- **Upstream Release Asset:** https://github.com/quer3q/ps5-dump-forge/releases/download/v0.7.2/ps5-dump-forge-0.7.2-ps5.elf
 
 #### PS5 Themes (Stop) (`v2.05`)
 
