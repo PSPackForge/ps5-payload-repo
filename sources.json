@@ -11,7 +11,7 @@
       "manifest_url": "https://pspackforge.com/downloads/latest/pspackforge-helper.json",
       "author": "Enyutech LLC",
       "category": "Networking & Servers",
-      "description": "PSPackForge companion daemon (port 7773) for HTTP Range Stream & Install, instant on-console Delete/Copy, and SHA-256 verification",
+      "description": "PSPackForge companion daemon (port 7773) for HTTP Range Stream & Install, on-console title uninstall, power control, account probing, cross-mount Delete/Copy with cancel, and SHA-256 verification",
       "icon_key": "4d20980fc581658ef861a19f6769a5cc8503cce930995e09382dcb743f940936"
     },
     {
