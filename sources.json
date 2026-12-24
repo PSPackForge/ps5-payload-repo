@@ -15,6 +15,17 @@
       "icon_key": "4d20980fc581658ef861a19f6769a5cc8503cce930995e09382dcb743f940936"
     },
     {
+      "id": "pspackforge-helper-ps4",
+      "name": "PSPackForge-Helper (PS4)",
+      "filename_stem": "PSPackForge-Helper-PS4",
+      "source": "https://pspackforge.com",
+      "manifest_url": "https://pspackforge.com/downloads/latest/pspackforge-helper-ps4.json",
+      "author": "Enyutech LLC",
+      "category": "Networking & Servers",
+      "description": "PSPackForge PS4 companion daemon (port 7773) with built-in yield-safe RPI (:12800) compatibility, HTTP Range Stream & Install, on-console title uninstall, power control, account lookup, cross-mount Delete/Copy with cancel, and SHA-256 verification",
+      "icon_key": "4d20980fc581658ef861a19f6769a5cc8503cce930995e09382dcb743f940936"
+    },
+    {
       "id": "kstuff-ng",
       "name": "kstuff-ng",
       "source": "https://github.com/EchoStretch/kstuff-ng",
@@ -204,15 +215,6 @@
       "asset_pattern": "^nanodns-ps4\\.elf$",
       "description": "Local DNS proxy server for PS4",
       "icon_key": "f91480330373f6c7000f747adff3403d77660640911508519852561c3314205a"
-    },
-    {
-      "id": "ps4-rpi-payload",
-      "name": "PS4 RPI Payload",
-      "source": "https://github.com/cfgcodelab/PS4-RPI-Payload",
-      "category": "Networking & Servers",
-      "asset_pattern": "^rpi_payload\\.bin$",
-      "preferred_ext": ".bin",
-      "description": "Remote Package Installer (RPI) payload for PS4 (port 12800) enabling network .pkg installation without launching the RPI app"
     },
     {
       "id": "ps5-discord-rpc",
