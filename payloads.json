@@ -3,6 +3,36 @@
   "icons_url": "icons.json",
   "payloads": [
     {
+      "id": "pspackforge-helper-ps4",
+      "name": "PSPackForge-Helper (PS4)",
+      "filename": "PSPackForge-Helper-PS4_v0.5.0.elf",
+      "url": "https://github.com/PSPackForge/ps5-payload-repo/releases/download/payloads-mirror/PSPackForge-Helper-PS4_v0.5.0.elf",
+      "version": "v0.5.0",
+      "last_update": "2026-12-24",
+      "checksum": "c019f8b364344e44abbc7e3c3373014b615a230ec2f3be302f0a72fc7a6810ab",
+      "category": "Networking & Servers",
+      "description": "PSPackForge PS4 companion daemon (port 7773) with built-in yield-safe RPI (:12800) compatibility, HTTP Range Stream & Install, on-console title uninstall, power control, account lookup, cross-mount Delete/Copy with cancel, and SHA-256 verification",
+      "author": "Enyutech LLC",
+      "source": "https://pspackforge.com",
+      "source_direct": "https://pspackforge.com/downloads/v0.5.0/PSPackForge-Helper-PS4.elf",
+      "icon_key": "4d20980fc581658ef861a19f6769a5cc8503cce930995e09382dcb743f940936"
+    },
+    {
+      "id": "pspackforge-helper",
+      "name": "PSPackForge-Helper",
+      "filename": "PSPackForge-Helper_v0.5.0.elf",
+      "url": "https://github.com/PSPackForge/ps5-payload-repo/releases/download/payloads-mirror/PSPackForge-Helper_v0.5.0.elf",
+      "version": "v0.5.0",
+      "last_update": "2026-12-24",
+      "checksum": "43304d2cd05a89bd39f6d73e97a49e43f5ba24a7d924c768c818dd1af9179e24",
+      "category": "Networking & Servers",
+      "description": "PSPackForge companion daemon (port 7773) for HTTP Range Stream & Install, on-console title uninstall, power control, account probing, cross-mount Delete/Copy with cancel, and SHA-256 verification",
+      "author": "Enyutech LLC",
+      "source": "https://pspackforge.com",
+      "source_direct": "https://pspackforge.com/downloads/v0.5.0/PSPackForge-Helper.elf",
+      "icon_key": "4d20980fc581658ef861a19f6769a5cc8503cce930995e09382dcb743f940936"
+    },
+    {
       "id": "ps5upload",
       "name": "ps5upload",
       "filename": "ps5upload_v14.0.1.elf",
@@ -61,21 +91,6 @@
       "source": "https://github.com/elripalda/RecompStore/releases",
       "source_direct": "https://github.com/elripalda/RecompStore/releases/download/v4.0.0/RecompStore-Installer.elf",
       "icon_key": "30321d224109f921a98d0acc4be7ed68e5dbfc7eb10c253764f65a1d8a41c240"
-    },
-    {
-      "id": "pspackforge-helper",
-      "name": "PSPackForge-Helper",
-      "filename": "PSPackForge-Helper_v0.4.2.elf",
-      "url": "https://github.com/PSPackForge/ps5-payload-repo/releases/download/payloads-mirror/PSPackForge-Helper_v0.4.2.elf",
-      "version": "v0.4.2",
-      "last_update": "2026-12-23",
-      "checksum": "e72d0dfa15d47dd71eee4687494c4f208c3df7d98ddf32b121ecb8f8cee27951",
-      "category": "Networking & Servers",
-      "description": "PSPackForge companion daemon (port 7773) for HTTP Range Stream & Install, on-console title uninstall, power control, account probing, cross-mount Delete/Copy with cancel, and SHA-256 verification",
-      "author": "Enyutech LLC",
-      "source": "https://pspackforge.com",
-      "source_direct": "https://pspackforge.com/downloads/v0.4.2/PSPackForge-Helper.elf",
-      "icon_key": "4d20980fc581658ef861a19f6769a5cc8503cce930995e09382dcb743f940936"
     },
     {
       "id": "ps5-medic",
@@ -467,20 +482,6 @@
       "source": "https://github.com/stupiditytries/librespot-ps5/releases",
       "source_direct": "https://github.com/stupiditytries/librespot-ps5/releases/download/v2.0.0/librespot-ps5-v2.0.0.zip",
       "icon_key": "6da1119eb8276f500b9ae2579bf6c941b3b020cac3b7b8d19be90d3e84a9f934"
-    },
-    {
-      "id": "ps4-rpi-payload",
-      "name": "PS4 RPI Payload",
-      "filename": "ps4-rpi-payload_1.0.1.bin",
-      "url": "https://github.com/PSPackForge/ps5-payload-repo/releases/download/payloads-mirror/ps4-rpi-payload_1.0.1.bin",
-      "version": "1.0.1",
-      "last_update": "2026-10-10",
-      "checksum": "3b31d111e092d0e8329941b9021ec56b71bc59dc79d0a8478b811926eb168710",
-      "category": "Networking & Servers",
-      "description": "Remote Package Installer (RPI) payload for PS4 (port 12800) enabling network .pkg installation without launching the RPI app",
-      "author": "cfgcodelab",
-      "source": "https://github.com/cfgcodelab/PS4-RPI-Payload/releases",
-      "source_direct": "https://github.com/cfgcodelab/PS4-RPI-Payload/releases/download/1.0.1/rpi_payload.bin"
     },
     {
       "id": "ps5-app-dumper",
