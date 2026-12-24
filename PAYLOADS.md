@@ -9,7 +9,8 @@
 
 | Payload | Version | Description | Last Updated | Source | Direct Download |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| **ps5upload** | `v14.0.0` | Fast, reliable transfers from your computer or phone to your PS5 (requires companion app) | `2026-12-24` | [Source](https://github.com/phantomptr/ps5upload/releases) | [Download `.elf`](https://github.com/PSPackForge/ps5-payload-repo/releases/download/payloads-mirror/ps5upload_v14.0.0.elf) |
+| **ps5upload** | `v14.0.1` | Fast, reliable transfers from your computer or phone to your PS5 (requires companion app) | `2026-12-24` | [Source](https://github.com/phantomptr/ps5upload/releases) | [Download `.elf`](https://github.com/PSPackForge/ps5-payload-repo/releases/download/payloads-mirror/ps5upload_v14.0.1.elf) |
+| **ps5-discord-ng** | `1.0.5` | Native Discord Game Base voice chat and Go Live streaming (up to 4K60) on jailbroken PS5 with no PSN required (FW 11.00-13.60) | `2026-12-24` | [Source](https://github.com/geodox/ps5-discord-ng/releases) | [Download `.elf`](https://github.com/PSPackForge/ps5-payload-repo/releases/download/payloads-mirror/ps5-discord-ng_1.0.5.elf) |
 | **ShadowMountPlus** | `1.17beta13b` | Automated background auto-mounter for PS5 game backups from internal or external storage | `2026-12-23` | [Source](https://github.com/drakmor/ShadowMountPlus/releases) | [Download `.elf`](https://github.com/PSPackForge/ps5-payload-repo/releases/download/payloads-mirror/shadowmountplus_1.17beta13b.elf) |
 | **RecompStore** | `v4.0.0` | Homebrew app store for jailbroken PS5: installs and updates recompiled game ports, emulators, apps, and tools | `2026-12-23` | [Source](https://github.com/elripalda/RecompStore/releases) | [Download `.elf`](https://github.com/PSPackForge/ps5-payload-repo/releases/download/payloads-mirror/recompstore_v4.0.0.elf) |
 | **PSPackForge-Helper** | `v0.4.2` | PSPackForge companion daemon (port 7773) for HTTP Range Stream & Install, on-console title uninstall, power control, account probing, cross-mount Delete/Copy with cancel, and SHA-256 verification | `2026-12-23` | [Source](https://pspackforge.com) | [Download `.elf`](https://github.com/PSPackForge/ps5-payload-repo/releases/download/payloads-mirror/PSPackForge-Helper_v0.4.2.elf) |
@@ -17,7 +18,6 @@
 | **PS5 Dump Forge** | `v0.7.2` | Converts and edits PS5 game dumps (folders, exFAT, FPKG, archives) with a web UI on port 8095 | `2026-12-23` | [Source](https://github.com/quer3q/ps5-dump-forge/releases) | [Download `.elf`](https://github.com/PSPackForge/ps5-payload-repo/releases/download/payloads-mirror/ps5-dump-forge_v0.7.2.elf) |
 | **PS5 Web File Manager** | `v1.18` | PS5 file manager with HTTP web UI (port 8888) for copying dumps, uploading/downloading files, and launching payloads | `2026-12-22` | [Source](https://github.com/owendswang/ps5-web-file-manager/releases) | [Download `.elf`](https://github.com/PSPackForge/ps5-payload-repo/releases/download/payloads-mirror/ps5-web-file-manager_v1.18.elf) |
 | **nanoDNS** | `0.4` | Local DNS proxy server for PS5 | `2026-12-22` | [Source](https://github.com/drakmor/nanoDNS/releases) | [Download `.elf`](https://github.com/PSPackForge/ps5-payload-repo/releases/download/payloads-mirror/nanodns_0.4.elf) |
-| **ps5-discord-ng** | `1.0.4` | Native Discord Game Base voice chat and Go Live streaming (up to 4K60) on jailbroken PS5 with no PSN required (FW 11.00-13.60) | `2026-12-18` | [Source](https://github.com/geodox/ps5-discord-ng/releases) | [Download `.elf`](https://github.com/PSPackForge/ps5-payload-repo/releases/download/payloads-mirror/ps5-discord-ng_1.0.4.elf) |
 | **PS5 Themes (Stop)** | `v2.05` | Cleanly stops the PS5 Themes overlay daemon and restores the stock PS5 home screen | `2026-12-17` | [Source](https://github.com/Blaze414/ps5-theme/releases) | [Download `.elf`](https://github.com/PSPackForge/ps5-payload-repo/releases/download/payloads-mirror/ps5-theme-stop_v2.05.elf) |
 | **PS5 Themes** | `v2.05` | Custom read-only home-screen themes (backgrounds, icons, sounds, fonts, and home music) with web UI | `2026-12-17` | [Source](https://github.com/Blaze414/ps5-theme/releases) | [Download `.elf`](https://github.com/PSPackForge/ps5-payload-repo/releases/download/payloads-mirror/ps5-theme_v2.05.elf) |
 | **PrefBar** | `v0.4.0` | On-screen performance overlay: FPS, CPU/GPU usage, temperatures, fan speed, and memory | `2026-12-16` | [Source](https://github.com/X1NONs/PrefBar/releases) | [Download `.elf`](https://github.com/PSPackForge/ps5-payload-repo/releases/download/payloads-mirror/prefbar_v0.4.0.elf) |
@@ -242,19 +242,33 @@ Lets you sideload system libraries into PS5 games
 
 ### Networking & Servers
 
-#### ps5upload (`v14.0.0`)
+#### ps5upload (`v14.0.1`)
 
 Fast, reliable transfers from your computer or phone to your PS5 (requires companion app)
 
 - **Payload ID:** `ps5upload`
 - **Author:** `phantomptr`
-- **Version:** `v14.0.0`
+- **Version:** `v14.0.1`
 - **Last Updated:** `2026-12-24`
-- **Mirrored Filename:** `ps5upload_v14.0.0.elf`
-- **SHA-256 Checksum:** `7e4d2c5f35ce043d664580af557448ed857df629391e475b083be454f498d0e0`
+- **Mirrored Filename:** `ps5upload_v14.0.1.elf`
+- **SHA-256 Checksum:** `25f2c252198eebcd713c2d23c0a9b4ae771e9567c79091ff0fa9872d0fdb5a28`
 - **Source Repository:** https://github.com/phantomptr/ps5upload/releases
-- **Direct Download (Mirror):** https://github.com/PSPackForge/ps5-payload-repo/releases/download/payloads-mirror/ps5upload_v14.0.0.elf
-- **Upstream Release Asset:** https://github.com/phantomptr/ps5upload/releases/download/v14.0.0/ps5upload-14.0.0.elf
+- **Direct Download (Mirror):** https://github.com/PSPackForge/ps5-payload-repo/releases/download/payloads-mirror/ps5upload_v14.0.1.elf
+- **Upstream Release Asset:** https://github.com/phantomptr/ps5upload/releases/download/v14.0.1/ps5upload-14.0.1.elf
+
+#### ps5-discord-ng (`1.0.5`)
+
+Native Discord Game Base voice chat and Go Live streaming (up to 4K60) on jailbroken PS5 with no PSN required (FW 11.00-13.60)
+
+- **Payload ID:** `ps5-discord-ng`
+- **Author:** `geodox`
+- **Version:** `1.0.5`
+- **Last Updated:** `2026-12-24`
+- **Mirrored Filename:** `ps5-discord-ng_1.0.5.elf`
+- **SHA-256 Checksum:** `6bda4c5567401f5644f7eb4ce1df2571d62f1351d9a512d2dac08434fc463ed3`
+- **Source Repository:** https://github.com/geodox/ps5-discord-ng/releases
+- **Direct Download (Mirror):** https://github.com/PSPackForge/ps5-payload-repo/releases/download/payloads-mirror/ps5-discord-ng_1.0.5.elf
+- **Upstream Release Asset:** https://github.com/geodox/ps5-discord-ng/releases/download/1.0.5/ps5-discord-ng.elf
 
 #### PSPackForge-Helper (`v0.4.2`)
 
@@ -283,20 +297,6 @@ Local DNS proxy server for PS5
 - **Source Repository:** https://github.com/drakmor/nanoDNS/releases
 - **Direct Download (Mirror):** https://github.com/PSPackForge/ps5-payload-repo/releases/download/payloads-mirror/nanodns_0.4.elf
 - **Upstream Release Asset:** https://github.com/drakmor/nanoDNS/releases/download/0.4/nanodns.elf
-
-#### ps5-discord-ng (`1.0.4`)
-
-Native Discord Game Base voice chat and Go Live streaming (up to 4K60) on jailbroken PS5 with no PSN required (FW 11.00-13.60)
-
-- **Payload ID:** `ps5-discord-ng`
-- **Author:** `geodox`
-- **Version:** `1.0.4`
-- **Last Updated:** `2026-12-18`
-- **Mirrored Filename:** `ps5-discord-ng_1.0.4.elf`
-- **SHA-256 Checksum:** `b4b6d5862331e8ef89419d35c1b4e651c6d0c20e66040b82a9b892275617047f`
-- **Source Repository:** https://github.com/geodox/ps5-discord-ng/releases
-- **Direct Download (Mirror):** https://github.com/PSPackForge/ps5-payload-repo/releases/download/payloads-mirror/ps5-discord-ng_1.0.4.elf
-- **Upstream Release Asset:** https://github.com/geodox/ps5-discord-ng/releases/download/1.0.4/ps5-discord-ng.elf
 
 #### ftpsrv (`v0.23`)
 
