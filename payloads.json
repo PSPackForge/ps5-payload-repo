@@ -35,16 +35,16 @@
     {
       "id": "ps5upload",
       "name": "ps5upload",
-      "filename": "ps5upload_v14.0.1.elf",
-      "url": "https://github.com/PSPackForge/ps5-payload-repo/releases/download/payloads-mirror/ps5upload_v14.0.1.elf",
-      "version": "v14.0.1",
+      "filename": "ps5upload_v14.0.2.elf",
+      "url": "https://github.com/PSPackForge/ps5-payload-repo/releases/download/payloads-mirror/ps5upload_v14.0.2.elf",
+      "version": "v14.0.2",
       "last_update": "2026-12-24",
-      "checksum": "25f2c252198eebcd713c2d23c0a9b4ae771e9567c79091ff0fa9872d0fdb5a28",
+      "checksum": "4af4aea29b8d954b2c0244ba437ecb967dddf89c42184b4bae6b94ebe74a6ef2",
       "category": "Networking & Servers",
       "description": "Fast, reliable transfers from your computer or phone to your PS5 (requires companion app)",
       "author": "phantomptr",
       "source": "https://github.com/phantomptr/ps5upload/releases",
-      "source_direct": "https://github.com/phantomptr/ps5upload/releases/download/v14.0.1/ps5upload-14.0.1.elf",
+      "source_direct": "https://github.com/phantomptr/ps5upload/releases/download/v14.0.2/ps5upload-14.0.2.elf",
       "icon_key": "8659496467090d2a8b6c7b1a6887702cc15d5b1be3ca05aee99f2b7c382244b0"
     },
     {
@@ -61,6 +61,51 @@
       "source": "https://github.com/geodox/ps5-discord-ng/releases",
       "source_direct": "https://github.com/geodox/ps5-discord-ng/releases/download/1.0.5/ps5-discord-ng.elf",
       "icon_key": "0fa1d61fee19d5e98c4fa19a102dbb91d660dd3f103056e18709b061d07a11b8"
+    },
+    {
+      "id": "prefbar",
+      "name": "PrefBar",
+      "filename": "prefbar_v0.4.1.elf",
+      "url": "https://github.com/PSPackForge/ps5-payload-repo/releases/download/payloads-mirror/prefbar_v0.4.1.elf",
+      "version": "v0.4.1",
+      "last_update": "2026-12-24",
+      "checksum": "a6e53f7d6143bb22941ef72d3e808058bf42e5e9f10b48f4f6d78526f9fa4fcf",
+      "category": "Monitoring & Debugging",
+      "description": "On-screen performance overlay: FPS, CPU/GPU usage, temperatures, fan speed, and memory",
+      "author": "X1NONs",
+      "source": "https://github.com/X1NONs/PrefBar/releases",
+      "source_direct": "https://github.com/X1NONs/PrefBar/releases/download/v0.4.1/Prefbar_V0.4.1.elf",
+      "icon_key": "ce6f33eff9c54e5dbf7cd2955d2dc48b2f772666f04e07a73ed010244bb7c36a"
+    },
+    {
+      "id": "nanodns-ps4",
+      "name": "nanoDNS (PS4)",
+      "filename": "nanodns-ps4_0.4a.elf",
+      "url": "https://github.com/PSPackForge/ps5-payload-repo/releases/download/payloads-mirror/nanodns-ps4_0.4a.elf",
+      "version": "0.4a",
+      "last_update": "2026-12-24",
+      "checksum": "fc53eeb9365470c3f54e76401b9d09d4c70e47453753f96ea820213246d7534f",
+      "category": "Networking & Servers",
+      "description": "Local DNS proxy server for PS4",
+      "author": "drakmor",
+      "source": "https://github.com/drakmor/nanoDNS/releases",
+      "source_direct": "https://github.com/drakmor/nanoDNS/releases/download/0.4a/nanodns-ps4.elf",
+      "icon_key": "f91480330373f6c7000f747adff3403d77660640911508519852561c3314205a"
+    },
+    {
+      "id": "nanodns",
+      "name": "nanoDNS",
+      "filename": "nanodns_0.4a.elf",
+      "url": "https://github.com/PSPackForge/ps5-payload-repo/releases/download/payloads-mirror/nanodns_0.4a.elf",
+      "version": "0.4a",
+      "last_update": "2026-12-24",
+      "checksum": "9accb9763d126fd012eb75d870791d6ed104036424d63cefd7bbc37713b1f464",
+      "category": "Networking & Servers",
+      "description": "Local DNS proxy server for PS5",
+      "author": "drakmor",
+      "source": "https://github.com/drakmor/nanoDNS/releases",
+      "source_direct": "https://github.com/drakmor/nanoDNS/releases/download/0.4a/nanodns.elf",
+      "icon_key": "f91480330373f6c7000f747adff3403d77660640911508519852561c3314205a"
     },
     {
       "id": "shadowmountplus",
@@ -139,21 +184,6 @@
       "icon_key": "8c8475732c5d4a3dc8b3d45769f438be2c20c0930e7f47341694ad0ca118123a"
     },
     {
-      "id": "nanodns",
-      "name": "nanoDNS",
-      "filename": "nanodns_0.4.elf",
-      "url": "https://github.com/PSPackForge/ps5-payload-repo/releases/download/payloads-mirror/nanodns_0.4.elf",
-      "version": "0.4",
-      "last_update": "2026-12-22",
-      "checksum": "fea649cea7546eab716b571226fb3f7038f60087cf1fca24c33aa843c4761ab1",
-      "category": "Networking & Servers",
-      "description": "Local DNS proxy server for PS5",
-      "author": "drakmor",
-      "source": "https://github.com/drakmor/nanoDNS/releases",
-      "source_direct": "https://github.com/drakmor/nanoDNS/releases/download/0.4/nanodns.elf",
-      "icon_key": "f91480330373f6c7000f747adff3403d77660640911508519852561c3314205a"
-    },
-    {
       "id": "ps5-theme-stop",
       "name": "PS5 Themes (Stop)",
       "filename": "ps5-theme-stop_v2.05.elf",
@@ -182,21 +212,6 @@
       "source": "https://github.com/Blaze414/ps5-theme/releases",
       "source_direct": "https://github.com/Blaze414/ps5-theme/releases/download/v2.05/ps5-theme.elf",
       "icon_key": "18bc4f1b60165bd7146be5d633386c2428ba11a4660174a587c1da5144ce7623"
-    },
-    {
-      "id": "prefbar",
-      "name": "PrefBar",
-      "filename": "prefbar_v0.4.0.elf",
-      "url": "https://github.com/PSPackForge/ps5-payload-repo/releases/download/payloads-mirror/prefbar_v0.4.0.elf",
-      "version": "v0.4.0",
-      "last_update": "2026-12-16",
-      "checksum": "908113b94f2411b258e691b66094ab8e5678021f998f459a5f24498285a4efd4",
-      "category": "Monitoring & Debugging",
-      "description": "On-screen performance overlay: FPS, CPU/GPU usage, temperatures, fan speed, and memory",
-      "author": "X1NONs",
-      "source": "https://github.com/X1NONs/PrefBar/releases",
-      "source_direct": "https://github.com/X1NONs/PrefBar/releases/download/v0.4.0/Prefbar_V0.4.0.elf",
-      "icon_key": "ce6f33eff9c54e5dbf7cd2955d2dc48b2f772666f04e07a73ed010244bb7c36a"
     },
     {
       "id": "kstuff-ng",
@@ -317,21 +332,6 @@
       "source": "https://github.com/holdmysocks/ps5-tailscale/releases",
       "source_direct": "https://github.com/holdmysocks/ps5-tailscale/releases/download/v0.7.6/tailscale-0.7.6.elf",
       "icon_key": "de55a2e1af78346018f6e7870b93abfec65d40047779c2c75705b7f5bf2254c4"
-    },
-    {
-      "id": "nanodns-ps4",
-      "name": "nanoDNS (PS4)",
-      "filename": "nanodns-ps4_0.4.elf",
-      "url": "https://github.com/PSPackForge/ps5-payload-repo/releases/download/payloads-mirror/nanodns-ps4_0.4.elf",
-      "version": "0.4",
-      "last_update": "2026-12-01",
-      "checksum": "3843adb55e6a29fc20eb36f3d89d47341d8f0daf0f5f3a28202307036ede7180",
-      "category": "Networking & Servers",
-      "description": "Local DNS proxy server for PS4",
-      "author": "drakmor",
-      "source": "https://github.com/drakmor/nanoDNS/releases",
-      "source_direct": "https://github.com/drakmor/nanoDNS/releases/download/0.4/nanodns-ps4.elf",
-      "icon_key": "f91480330373f6c7000f747adff3403d77660640911508519852561c3314205a"
     },
     {
       "id": "ps5sx2-installer",
