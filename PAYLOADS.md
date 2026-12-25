@@ -11,8 +11,8 @@
 | :--- | :--- | :--- | :--- | :--- | :--- |
 | **PSPackForge-Helper (PS4)** | `v0.5.1` | PSPackForge PS4 companion daemon (port 7773) with built-in yield-safe RPI (:12800) compatibility, HTTP Range Stream & Install, on-console title uninstall, power control, account lookup, cross-mount Delete/Copy with cancel, and SHA-256 verification | `2026-12-25` | [Source](https://pspackforge.com) | [Download `.elf`](https://github.com/PSPackForge/ps5-payload-repo/releases/download/payloads-mirror/PSPackForge-Helper-PS4_v0.5.1.elf) |
 | **PSPackForge-Helper** | `v0.5.1` | PSPackForge companion daemon (port 7773) for HTTP Range Stream & Install, on-console title uninstall, power control, account probing, cross-mount Delete/Copy with cancel, and SHA-256 verification | `2026-12-25` | [Source](https://pspackforge.com) | [Download `.elf`](https://github.com/PSPackForge/ps5-payload-repo/releases/download/payloads-mirror/PSPackForge-Helper_v0.5.1.elf) |
+| **ps5upload** | `v14.0.3` | Fast, reliable transfers from your computer or phone to your PS5 (requires companion app) | `2026-12-25` | [Source](https://github.com/phantomptr/ps5upload/releases) | [Download `.elf`](https://github.com/PSPackForge/ps5-payload-repo/releases/download/payloads-mirror/ps5upload_v14.0.3.elf) |
 | **PS5 Medic** | `v0.7.1` | System check-up, plain-language diagnosis, and safe repair app with backup and undo for jailbroken PS5 | `2026-12-25` | [Source](https://github.com/strongt1me/ps5-medic-ui-tool/releases) | [Download `.elf`](https://github.com/PSPackForge/ps5-payload-repo/releases/download/payloads-mirror/ps5-medic_v0.7.1.elf) |
-| **ps5upload** | `v14.0.2` | Fast, reliable transfers from your computer or phone to your PS5 (requires companion app) | `2026-12-24` | [Source](https://github.com/phantomptr/ps5upload/releases) | [Download `.elf`](https://github.com/PSPackForge/ps5-payload-repo/releases/download/payloads-mirror/ps5upload_v14.0.2.elf) |
 | **ps5-discord-ng** | `1.0.5` | Native Discord Game Base voice chat and Go Live streaming (up to 4K60) on jailbroken PS5 with no PSN required (FW 11.00-13.60) | `2026-12-24` | [Source](https://github.com/geodox/ps5-discord-ng/releases) | [Download `.elf`](https://github.com/PSPackForge/ps5-payload-repo/releases/download/payloads-mirror/ps5-discord-ng_1.0.5.elf) |
 | **ps5-ddd-bypass** | `v1.0.0` | Bypass the detachable disc drive pairing requirement on PS5 firmware 7.00-13.60 | `2026-12-24` | [Source](https://github.com/Gl0ttis/ps5-ddd-bypass/releases) | [Download `.elf`](https://github.com/PSPackForge/ps5-payload-repo/releases/download/payloads-mirror/ps5-ddd-bypass_v1.0.0.elf) |
 | **PrefBar** | `v0.4.1` | On-screen performance overlay: FPS, CPU/GPU usage, temperatures, fan speed, and memory | `2026-12-24` | [Source](https://github.com/X1NONs/PrefBar/releases) | [Download `.elf`](https://github.com/PSPackForge/ps5-payload-repo/releases/download/payloads-mirror/prefbar_v0.4.1.elf) |
@@ -285,19 +285,19 @@ PSPackForge companion daemon (port 7773) for HTTP Range Stream & Install, on-con
 - **Direct Download (Mirror):** https://github.com/PSPackForge/ps5-payload-repo/releases/download/payloads-mirror/PSPackForge-Helper_v0.5.1.elf
 - **Upstream Release Asset:** https://pspackforge.com/downloads/v0.5.1/PSPackForge-Helper.elf
 
-#### ps5upload (`v14.0.2`)
+#### ps5upload (`v14.0.3`)
 
 Fast, reliable transfers from your computer or phone to your PS5 (requires companion app)
 
 - **Payload ID:** `ps5upload`
 - **Author:** `phantomptr`
-- **Version:** `v14.0.2`
-- **Last Updated:** `2026-12-24`
-- **Mirrored Filename:** `ps5upload_v14.0.2.elf`
-- **SHA-256 Checksum:** `4af4aea29b8d954b2c0244ba437ecb967dddf89c42184b4bae6b94ebe74a6ef2`
+- **Version:** `v14.0.3`
+- **Last Updated:** `2026-12-25`
+- **Mirrored Filename:** `ps5upload_v14.0.3.elf`
+- **SHA-256 Checksum:** `1f6d1dfd397e630b9cd92cd0bccad23bac290b509482651b93f513bf435871ee`
 - **Source Repository:** https://github.com/phantomptr/ps5upload/releases
-- **Direct Download (Mirror):** https://github.com/PSPackForge/ps5-payload-repo/releases/download/payloads-mirror/ps5upload_v14.0.2.elf
-- **Upstream Release Asset:** https://github.com/phantomptr/ps5upload/releases/download/v14.0.2/ps5upload-14.0.2.elf
+- **Direct Download (Mirror):** https://github.com/PSPackForge/ps5-payload-repo/releases/download/payloads-mirror/ps5upload_v14.0.3.elf
+- **Upstream Release Asset:** https://github.com/phantomptr/ps5upload/releases/download/v14.0.3/ps5upload-14.0.3.elf
 
 #### ps5-discord-ng (`1.0.5`)
 

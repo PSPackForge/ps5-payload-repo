@@ -33,6 +33,21 @@
       "icon_key": "4d20980fc581658ef861a19f6769a5cc8503cce930995e09382dcb743f940936"
     },
     {
+      "id": "ps5upload",
+      "name": "ps5upload",
+      "filename": "ps5upload_v14.0.3.elf",
+      "url": "https://github.com/PSPackForge/ps5-payload-repo/releases/download/payloads-mirror/ps5upload_v14.0.3.elf",
+      "version": "v14.0.3",
+      "last_update": "2026-12-25",
+      "checksum": "1f6d1dfd397e630b9cd92cd0bccad23bac290b509482651b93f513bf435871ee",
+      "category": "Networking & Servers",
+      "description": "Fast, reliable transfers from your computer or phone to your PS5 (requires companion app)",
+      "author": "phantomptr",
+      "source": "https://github.com/phantomptr/ps5upload/releases",
+      "source_direct": "https://github.com/phantomptr/ps5upload/releases/download/v14.0.3/ps5upload-14.0.3.elf",
+      "icon_key": "8659496467090d2a8b6c7b1a6887702cc15d5b1be3ca05aee99f2b7c382244b0"
+    },
+    {
       "id": "ps5-medic",
       "name": "PS5 Medic",
       "filename": "ps5-medic_v0.7.1.elf",
@@ -46,21 +61,6 @@
       "source": "https://github.com/strongt1me/ps5-medic-ui-tool/releases",
       "source_direct": "https://github.com/strongt1me/ps5-medic-ui-tool/releases/download/v0.7.1/ps5medic-launcher.elf",
       "icon_key": "d23da6e4ec5b770186868a30f2c53c1ada96419699b7641ca30d22273f7792ca"
-    },
-    {
-      "id": "ps5upload",
-      "name": "ps5upload",
-      "filename": "ps5upload_v14.0.2.elf",
-      "url": "https://github.com/PSPackForge/ps5-payload-repo/releases/download/payloads-mirror/ps5upload_v14.0.2.elf",
-      "version": "v14.0.2",
-      "last_update": "2026-12-24",
-      "checksum": "4af4aea29b8d954b2c0244ba437ecb967dddf89c42184b4bae6b94ebe74a6ef2",
-      "category": "Networking & Servers",
-      "description": "Fast, reliable transfers from your computer or phone to your PS5 (requires companion app)",
-      "author": "phantomptr",
-      "source": "https://github.com/phantomptr/ps5upload/releases",
-      "source_direct": "https://github.com/phantomptr/ps5upload/releases/download/v14.0.2/ps5upload-14.0.2.elf",
-      "icon_key": "8659496467090d2a8b6c7b1a6887702cc15d5b1be3ca05aee99f2b7c382244b0"
     },
     {
       "id": "ps5-discord-ng",
