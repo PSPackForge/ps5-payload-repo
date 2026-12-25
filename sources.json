@@ -44,6 +44,14 @@
       "icon_key": "2ca5531185a959c7962a034e4f9fda4eb0a9be002e9c335819bff4f102be91ca"
     },
     {
+      "id": "ps5-ddd-bypass",
+      "name": "ps5-ddd-bypass",
+      "source": "https://github.com/Gl0ttis/ps5-ddd-bypass",
+      "category": "System & Jailbreak",
+      "asset_pattern": "^ps5-ddd-bypass\\.elf$",
+      "description": "Bypass the detachable disc drive pairing requirement on PS5 firmware 7.00-13.60"
+    },
+    {
       "id": "elfldr",
       "name": "elfldr",
       "source": "https://github.com/ps5-payload-dev/elfldr",
