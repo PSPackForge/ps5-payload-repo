@@ -6,6 +6,11 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning 2.0.0](https://semver.org/spec/v2.0.0.html) starting at `0.0.1`.
 Automated catalog sync commits (`chore(catalog): auto-sync ...`) update mirrored payload data on the rolling `payloads-mirror` release and do not create new repository releases.
 
+## [0.12.0] - 2026-12-24
+
+### Added
+- Added `ps5-ddd-bypass` (`Gl0ttis/ps5-ddd-bypass`) under `System & Jailbreak` in `sources.json` to bypass the detachable disc drive pairing requirement on PS5 firmware 7.00–13.60.
+
 ## [0.11.0] - 2026-12-23
 
 ### Added
