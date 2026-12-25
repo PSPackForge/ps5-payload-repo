@@ -6,6 +6,16 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning 2.0.0](https://semver.org/spec/v2.0.0.html) starting at `0.0.1`.
 Automated catalog sync commits (`chore(catalog): auto-sync ...`) update mirrored payload data on the rolling `payloads-mirror` release and do not create new repository releases.
 
+## [0.11.0] - 2026-12-23
+
+### Added
+- Added `PSPackForge-Helper` (`pspackforge-helper`) and `PSPackForge-Helper (PS4)` (`pspackforge-helper-ps4`) under `Networking & Servers` in `sources.json` with the official PSPackForge icon.
+- Added `nanoDNS (PS4)` (`nanodns-ps4`) from `drakmor/nanoDNS` under `Networking & Servers` in `sources.json`.
+- Added PSPackForge branding, search/filter/pagination UI, System-first icon theme switcher, GA4 analytics, and VPS deployment for `payloads.pspackforge.com`.
+
+### Fixed
+- Fixed mobile horizontal overflow in hero and cards, and enforced `D755,F644` permissions on VPS rsync deploy.
+
 ## [0.10.0] - 2026-12-18
 
 ### Added
