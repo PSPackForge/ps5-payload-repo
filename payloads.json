@@ -3,6 +3,21 @@
   "icons_url": "icons.json",
   "payloads": [
     {
+      "id": "ps5upload",
+      "name": "ps5upload",
+      "filename": "ps5upload_v14.0.7.elf",
+      "url": "https://github.com/PSPackForge/ps5-payload-repo/releases/download/payloads-mirror/ps5upload_v14.0.7.elf",
+      "version": "v14.0.7",
+      "last_update": "2026-12-26",
+      "checksum": "183ecf3fb89481e7515df7091484167c2154007043b1bac59e4f1faae41f2038",
+      "category": "Networking & Servers",
+      "description": "Fast, reliable transfers from your computer or phone to your PS5 (requires companion app)",
+      "author": "phantomptr",
+      "source": "https://github.com/phantomptr/ps5upload/releases",
+      "source_direct": "https://github.com/phantomptr/ps5upload/releases/download/v14.0.7/ps5upload-14.0.7.elf",
+      "icon_key": "8659496467090d2a8b6c7b1a6887702cc15d5b1be3ca05aee99f2b7c382244b0"
+    },
+    {
       "id": "pspackforge-helper-ps4",
       "name": "PSPackForge-Helper (PS4)",
       "filename": "PSPackForge-Helper-PS4_v0.5.1.elf",
@@ -31,21 +46,6 @@
       "source": "https://pspackforge.com",
       "source_direct": "https://pspackforge.com/downloads/v0.5.1/PSPackForge-Helper.elf",
       "icon_key": "4d20980fc581658ef861a19f6769a5cc8503cce930995e09382dcb743f940936"
-    },
-    {
-      "id": "ps5upload",
-      "name": "ps5upload",
-      "filename": "ps5upload_v14.0.5.elf",
-      "url": "https://github.com/PSPackForge/ps5-payload-repo/releases/download/payloads-mirror/ps5upload_v14.0.5.elf",
-      "version": "v14.0.5",
-      "last_update": "2026-12-25",
-      "checksum": "6cd1948e22776f1eae39939cefc58c217b996e236a5920b43f3dd1a6c2576af2",
-      "category": "Networking & Servers",
-      "description": "Fast, reliable transfers from your computer or phone to your PS5 (requires companion app)",
-      "author": "phantomptr",
-      "source": "https://github.com/phantomptr/ps5upload/releases",
-      "source_direct": "https://github.com/phantomptr/ps5upload/releases/download/v14.0.5/ps5upload-14.0.5.elf",
-      "icon_key": "8659496467090d2a8b6c7b1a6887702cc15d5b1be3ca05aee99f2b7c382244b0"
     },
     {
       "id": "ps5-medic",
