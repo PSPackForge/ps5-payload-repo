@@ -12,6 +12,7 @@
 | **RecompStore** | `v4.0.2` | Homebrew app store for jailbroken PS5: installs and updates recompiled game ports, emulators, apps, and tools | `2026-12-26` | [Source](https://github.com/elripalda/RecompStore/releases) | [Download `.elf`](https://github.com/PSPackForge/ps5-payload-repo/releases/download/payloads-mirror/recompstore_v4.0.2.elf) |
 | **ps5upload** | `v14.0.10` | Fast, reliable transfers from your computer or phone to your PS5 (requires companion app) | `2026-12-26` | [Source](https://github.com/phantomptr/ps5upload/releases) | [Download `.elf`](https://github.com/PSPackForge/ps5-payload-repo/releases/download/payloads-mirror/ps5upload_v14.0.10.elf) |
 | **PrefBar** | `v0.4.2` | On-screen performance overlay: FPS, CPU/GPU usage, temperatures, fan speed, and memory | `2026-12-26` | [Source](https://github.com/X1NONs/PrefBar/releases) | [Download `.elf`](https://github.com/PSPackForge/ps5-payload-repo/releases/download/payloads-mirror/prefbar_v0.4.2.elf) |
+| **kstuff-ng** | `v1.06` | Next-generation kstuff payload for jailbroken PS5 consoles (FW 1.00-13.60) | `2026-12-26` | [Source](https://github.com/EchoStretch/kstuff-ng/releases) | [Download `.elf`](https://github.com/PSPackForge/ps5-payload-repo/releases/download/payloads-mirror/kstuff-ng_v1.06.elf) |
 | **PSPackForge-Helper (PS4)** | `v0.5.1` | PSPackForge PS4 companion daemon (port 7773) with built-in yield-safe RPI (:12800) compatibility, HTTP Range Stream & Install, on-console title uninstall, power control, account lookup, cross-mount Delete/Copy with cancel, and SHA-256 verification | `2026-12-25` | [Source](https://pspackforge.com) | [Download `.elf`](https://github.com/PSPackForge/ps5-payload-repo/releases/download/payloads-mirror/PSPackForge-Helper-PS4_v0.5.1.elf) |
 | **PSPackForge-Helper** | `v0.5.1` | PSPackForge companion daemon (port 7773) for HTTP Range Stream & Install, on-console title uninstall, power control, account probing, cross-mount Delete/Copy with cancel, and SHA-256 verification | `2026-12-25` | [Source](https://pspackforge.com) | [Download `.elf`](https://github.com/PSPackForge/ps5-payload-repo/releases/download/payloads-mirror/PSPackForge-Helper_v0.5.1.elf) |
 | **PS5 Medic** | `v0.7.1` | System check-up, plain-language diagnosis, and safe repair app with backup and undo for jailbroken PS5 | `2026-12-25` | [Source](https://github.com/strongt1me/ps5-medic-ui-tool/releases) | [Download `.elf`](https://github.com/PSPackForge/ps5-payload-repo/releases/download/payloads-mirror/ps5-medic_v0.7.1.elf) |
@@ -24,7 +25,6 @@
 | **PS5 Web File Manager** | `v1.18` | PS5 file manager with HTTP web UI (port 8888) for copying dumps, uploading/downloading files, and launching payloads | `2026-12-22` | [Source](https://github.com/owendswang/ps5-web-file-manager/releases) | [Download `.elf`](https://github.com/PSPackForge/ps5-payload-repo/releases/download/payloads-mirror/ps5-web-file-manager_v1.18.elf) |
 | **PS5 Themes (Stop)** | `v2.05` | Cleanly stops the PS5 Themes overlay daemon and restores the stock PS5 home screen | `2026-12-17` | [Source](https://github.com/Blaze414/ps5-theme/releases) | [Download `.elf`](https://github.com/PSPackForge/ps5-payload-repo/releases/download/payloads-mirror/ps5-theme-stop_v2.05.elf) |
 | **PS5 Themes** | `v2.05` | Custom read-only home-screen themes (backgrounds, icons, sounds, fonts, and home music) with web UI | `2026-12-17` | [Source](https://github.com/Blaze414/ps5-theme/releases) | [Download `.elf`](https://github.com/PSPackForge/ps5-payload-repo/releases/download/payloads-mirror/ps5-theme_v2.05.elf) |
-| **kstuff-ng** | `v1.05` | Next-generation kstuff payload for jailbroken PS5 consoles (FW 1.00-13.60) | `2026-12-16` | [Source](https://github.com/EchoStretch/kstuff-ng/releases) | [Download `.elf`](https://github.com/PSPackForge/ps5-payload-repo/releases/download/payloads-mirror/kstuff-ng_v1.05.elf) |
 | **ftpsrv** | `v0.23` | An FTP server payload for jailbroken PS5s | `2026-12-16` | [Source](https://github.com/ps5-payload-dev/ftpsrv/releases) | [Download `.elf`](https://github.com/PSPackForge/ps5-payload-repo/releases/download/payloads-mirror/ftpsrv_v0.23.elf) |
 | **PS5 Sync Clock (Auto)** | `v1.0.2` | Background daemon that automatically syncs the PS5 system clock via NTP at startup and after rest mode | `2026-12-08` | [Source](https://github.com/Zubastic/PS5-Sync-Clock/releases) | [Download `.elf`](https://github.com/PSPackForge/ps5-payload-repo/releases/download/payloads-mirror/ps5-sync-clock-auto_v1.0.2.elf) |
 | **PS5 Sync Clock** | `v1.0.2` | Web UI (port 5915) for manual NTP system clock sync and SRTC diagnostics on PS5 consoles with dead CMOS batteries | `2026-12-08` | [Source](https://github.com/Zubastic/PS5-Sync-Clock/releases) | [Download `.elf`](https://github.com/PSPackForge/ps5-payload-repo/releases/download/payloads-mirror/ps5-sync-clock_v1.0.2.elf) |
@@ -55,6 +55,20 @@
 
 ### System & Jailbreak
 
+#### kstuff-ng (`v1.06`)
+
+Next-generation kstuff payload for jailbroken PS5 consoles (FW 1.00-13.60)
+
+- **Payload ID:** `kstuff-ng`
+- **Author:** `EchoStretch`
+- **Version:** `v1.06`
+- **Last Updated:** `2026-12-26`
+- **Mirrored Filename:** `kstuff-ng_v1.06.elf`
+- **SHA-256 Checksum:** `6dc551d67cbdf35fcaa5bf7f6f23c69e41b0304ebad8f32c5c5a19f1563663e3`
+- **Source Repository:** https://github.com/EchoStretch/kstuff-ng/releases
+- **Direct Download (Mirror):** https://github.com/PSPackForge/ps5-payload-repo/releases/download/payloads-mirror/kstuff-ng_v1.06.elf
+- **Upstream Release Asset:** https://github.com/EchoStretch/kstuff-ng/releases/download/v1.06/kstuff.elf
+
 #### ps5-ddd-bypass (`v1.0.0`)
 
 Bypass the detachable disc drive pairing requirement on PS5 firmware 7.00-13.60
@@ -68,20 +82,6 @@ Bypass the detachable disc drive pairing requirement on PS5 firmware 7.00-13.60
 - **Source Repository:** https://github.com/Gl0ttis/ps5-ddd-bypass/releases
 - **Direct Download (Mirror):** https://github.com/PSPackForge/ps5-payload-repo/releases/download/payloads-mirror/ps5-ddd-bypass_v1.0.0.elf
 - **Upstream Release Asset:** https://github.com/Gl0ttis/ps5-ddd-bypass/releases/download/v1.0.0/ps5-ddd-bypass.elf
-
-#### kstuff-ng (`v1.05`)
-
-Next-generation kstuff payload for jailbroken PS5 consoles (FW 1.00-13.60)
-
-- **Payload ID:** `kstuff-ng`
-- **Author:** `EchoStretch`
-- **Version:** `v1.05`
-- **Last Updated:** `2026-12-16`
-- **Mirrored Filename:** `kstuff-ng_v1.05.elf`
-- **SHA-256 Checksum:** `9eaf97eb17fe570ae8d30d553ff4b980252304ee06826070a5c565245e20bdcf`
-- **Source Repository:** https://github.com/EchoStretch/kstuff-ng/releases
-- **Direct Download (Mirror):** https://github.com/PSPackForge/ps5-payload-repo/releases/download/payloads-mirror/kstuff-ng_v1.05.elf
-- **Upstream Release Asset:** https://github.com/EchoStretch/kstuff-ng/releases/download/v1.05/kstuff.elf
 
 #### NP Fake Signin (`v1.4`)
 
