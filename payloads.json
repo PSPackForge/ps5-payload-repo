@@ -3,19 +3,49 @@
   "icons_url": "icons.json",
   "payloads": [
     {
+      "id": "recompstore",
+      "name": "RecompStore",
+      "filename": "recompstore_v4.0.1.elf",
+      "url": "https://github.com/PSPackForge/ps5-payload-repo/releases/download/payloads-mirror/recompstore_v4.0.1.elf",
+      "version": "v4.0.1",
+      "last_update": "2026-12-26",
+      "checksum": "d08a3375eff2996525dc0ab89a21bee605d479c640d9a3780998a91d995c9a09",
+      "category": "Games",
+      "description": "Homebrew app store for jailbroken PS5: installs and updates recompiled game ports, emulators, apps, and tools",
+      "author": "elripalda",
+      "source": "https://github.com/elripalda/RecompStore/releases",
+      "source_direct": "https://github.com/elripalda/RecompStore/releases/download/v4.0.1/RecompStore-Installer.elf",
+      "icon_key": "30321d224109f921a98d0acc4be7ed68e5dbfc7eb10c253764f65a1d8a41c240"
+    },
+    {
       "id": "ps5upload",
       "name": "ps5upload",
-      "filename": "ps5upload_v14.0.7.elf",
-      "url": "https://github.com/PSPackForge/ps5-payload-repo/releases/download/payloads-mirror/ps5upload_v14.0.7.elf",
-      "version": "v14.0.7",
+      "filename": "ps5upload_v14.0.8.elf",
+      "url": "https://github.com/PSPackForge/ps5-payload-repo/releases/download/payloads-mirror/ps5upload_v14.0.8.elf",
+      "version": "v14.0.8",
       "last_update": "2026-12-26",
-      "checksum": "183ecf3fb89481e7515df7091484167c2154007043b1bac59e4f1faae41f2038",
+      "checksum": "352eb6e6d003a365ccead2773c7a8f71da9d47f72b91ff3a8ccbe300a7ca6a4d",
       "category": "Networking & Servers",
       "description": "Fast, reliable transfers from your computer or phone to your PS5 (requires companion app)",
       "author": "phantomptr",
       "source": "https://github.com/phantomptr/ps5upload/releases",
-      "source_direct": "https://github.com/phantomptr/ps5upload/releases/download/v14.0.7/ps5upload-14.0.7.elf",
+      "source_direct": "https://github.com/phantomptr/ps5upload/releases/download/v14.0.8/ps5upload-14.0.8.elf",
       "icon_key": "8659496467090d2a8b6c7b1a6887702cc15d5b1be3ca05aee99f2b7c382244b0"
+    },
+    {
+      "id": "prefbar",
+      "name": "PrefBar",
+      "filename": "prefbar_v0.4.2.elf",
+      "url": "https://github.com/PSPackForge/ps5-payload-repo/releases/download/payloads-mirror/prefbar_v0.4.2.elf",
+      "version": "v0.4.2",
+      "last_update": "2026-12-26",
+      "checksum": "14e47720dd657506027e1fc629c6e49107d18dfb5f28d94ee1238106ae6e8b53",
+      "category": "Monitoring & Debugging",
+      "description": "On-screen performance overlay: FPS, CPU/GPU usage, temperatures, fan speed, and memory",
+      "author": "X1NONs",
+      "source": "https://github.com/X1NONs/PrefBar/releases",
+      "source_direct": "https://github.com/X1NONs/PrefBar/releases/download/v0.4.2/Prefbar_V0.4.2.elf",
+      "icon_key": "ce6f33eff9c54e5dbf7cd2955d2dc48b2f772666f04e07a73ed010244bb7c36a"
     },
     {
       "id": "pspackforge-helper-ps4",
@@ -92,21 +122,6 @@
       "source_direct": "https://github.com/Gl0ttis/ps5-ddd-bypass/releases/download/v1.0.0/ps5-ddd-bypass.elf"
     },
     {
-      "id": "prefbar",
-      "name": "PrefBar",
-      "filename": "prefbar_v0.4.1.elf",
-      "url": "https://github.com/PSPackForge/ps5-payload-repo/releases/download/payloads-mirror/prefbar_v0.4.1.elf",
-      "version": "v0.4.1",
-      "last_update": "2026-12-24",
-      "checksum": "a6e53f7d6143bb22941ef72d3e808058bf42e5e9f10b48f4f6d78526f9fa4fcf",
-      "category": "Monitoring & Debugging",
-      "description": "On-screen performance overlay: FPS, CPU/GPU usage, temperatures, fan speed, and memory",
-      "author": "X1NONs",
-      "source": "https://github.com/X1NONs/PrefBar/releases",
-      "source_direct": "https://github.com/X1NONs/PrefBar/releases/download/v0.4.1/Prefbar_V0.4.1.elf",
-      "icon_key": "ce6f33eff9c54e5dbf7cd2955d2dc48b2f772666f04e07a73ed010244bb7c36a"
-    },
-    {
       "id": "nanodns-ps4",
       "name": "nanoDNS (PS4)",
       "filename": "nanodns-ps4_0.4a.elf",
@@ -150,21 +165,6 @@
       "source": "https://github.com/drakmor/ShadowMountPlus/releases",
       "source_direct": "https://github.com/drakmor/ShadowMountPlus/releases/download/1.17beta13b/shadowmountplus.elf",
       "icon_key": "2d83b692b57d424d0165cad9be37d9e0abe47a17dca0d7c6b9c05c30c4a0ab90"
-    },
-    {
-      "id": "recompstore",
-      "name": "RecompStore",
-      "filename": "recompstore_v4.0.0.elf",
-      "url": "https://github.com/PSPackForge/ps5-payload-repo/releases/download/payloads-mirror/recompstore_v4.0.0.elf",
-      "version": "v4.0.0",
-      "last_update": "2026-12-23",
-      "checksum": "303147da8ba5483538c870b206cfe0bf4cb0c82974a5afc88e630f614cd42745",
-      "category": "Games",
-      "description": "Homebrew app store for jailbroken PS5: installs and updates recompiled game ports, emulators, apps, and tools",
-      "author": "elripalda",
-      "source": "https://github.com/elripalda/RecompStore/releases",
-      "source_direct": "https://github.com/elripalda/RecompStore/releases/download/v4.0.0/RecompStore-Installer.elf",
-      "icon_key": "30321d224109f921a98d0acc4be7ed68e5dbfc7eb10c253764f65a1d8a41c240"
     },
     {
       "id": "ps5-dump-forge",

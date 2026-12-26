@@ -9,17 +9,17 @@
 
 | Payload | Version | Description | Last Updated | Source | Direct Download |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| **ps5upload** | `v14.0.7` | Fast, reliable transfers from your computer or phone to your PS5 (requires companion app) | `2026-12-26` | [Source](https://github.com/phantomptr/ps5upload/releases) | [Download `.elf`](https://github.com/PSPackForge/ps5-payload-repo/releases/download/payloads-mirror/ps5upload_v14.0.7.elf) |
+| **RecompStore** | `v4.0.1` | Homebrew app store for jailbroken PS5: installs and updates recompiled game ports, emulators, apps, and tools | `2026-12-26` | [Source](https://github.com/elripalda/RecompStore/releases) | [Download `.elf`](https://github.com/PSPackForge/ps5-payload-repo/releases/download/payloads-mirror/recompstore_v4.0.1.elf) |
+| **ps5upload** | `v14.0.8` | Fast, reliable transfers from your computer or phone to your PS5 (requires companion app) | `2026-12-26` | [Source](https://github.com/phantomptr/ps5upload/releases) | [Download `.elf`](https://github.com/PSPackForge/ps5-payload-repo/releases/download/payloads-mirror/ps5upload_v14.0.8.elf) |
+| **PrefBar** | `v0.4.2` | On-screen performance overlay: FPS, CPU/GPU usage, temperatures, fan speed, and memory | `2026-12-26` | [Source](https://github.com/X1NONs/PrefBar/releases) | [Download `.elf`](https://github.com/PSPackForge/ps5-payload-repo/releases/download/payloads-mirror/prefbar_v0.4.2.elf) |
 | **PSPackForge-Helper (PS4)** | `v0.5.1` | PSPackForge PS4 companion daemon (port 7773) with built-in yield-safe RPI (:12800) compatibility, HTTP Range Stream & Install, on-console title uninstall, power control, account lookup, cross-mount Delete/Copy with cancel, and SHA-256 verification | `2026-12-25` | [Source](https://pspackforge.com) | [Download `.elf`](https://github.com/PSPackForge/ps5-payload-repo/releases/download/payloads-mirror/PSPackForge-Helper-PS4_v0.5.1.elf) |
 | **PSPackForge-Helper** | `v0.5.1` | PSPackForge companion daemon (port 7773) for HTTP Range Stream & Install, on-console title uninstall, power control, account probing, cross-mount Delete/Copy with cancel, and SHA-256 verification | `2026-12-25` | [Source](https://pspackforge.com) | [Download `.elf`](https://github.com/PSPackForge/ps5-payload-repo/releases/download/payloads-mirror/PSPackForge-Helper_v0.5.1.elf) |
 | **PS5 Medic** | `v0.7.1` | System check-up, plain-language diagnosis, and safe repair app with backup and undo for jailbroken PS5 | `2026-12-25` | [Source](https://github.com/strongt1me/ps5-medic-ui-tool/releases) | [Download `.elf`](https://github.com/PSPackForge/ps5-payload-repo/releases/download/payloads-mirror/ps5-medic_v0.7.1.elf) |
 | **ps5-discord-ng** | `1.0.7` | Native Discord Game Base voice chat and Go Live streaming (up to 4K60) on jailbroken PS5 with no PSN required (FW 11.00-13.60) | `2026-12-25` | [Source](https://github.com/geodox/ps5-discord-ng/releases) | [Download `.elf`](https://github.com/PSPackForge/ps5-payload-repo/releases/download/payloads-mirror/ps5-discord-ng_1.0.7.elf) |
 | **ps5-ddd-bypass** | `v1.0.0` | Bypass the detachable disc drive pairing requirement on PS5 firmware 7.00-13.60 | `2026-12-24` | [Source](https://github.com/Gl0ttis/ps5-ddd-bypass/releases) | [Download `.elf`](https://github.com/PSPackForge/ps5-payload-repo/releases/download/payloads-mirror/ps5-ddd-bypass_v1.0.0.elf) |
-| **PrefBar** | `v0.4.1` | On-screen performance overlay: FPS, CPU/GPU usage, temperatures, fan speed, and memory | `2026-12-24` | [Source](https://github.com/X1NONs/PrefBar/releases) | [Download `.elf`](https://github.com/PSPackForge/ps5-payload-repo/releases/download/payloads-mirror/prefbar_v0.4.1.elf) |
 | **nanoDNS (PS4)** | `0.4a` | Local DNS proxy server for PS4 | `2026-12-24` | [Source](https://github.com/drakmor/nanoDNS/releases) | [Download `.elf`](https://github.com/PSPackForge/ps5-payload-repo/releases/download/payloads-mirror/nanodns-ps4_0.4a.elf) |
 | **nanoDNS** | `0.4a` | Local DNS proxy server for PS5 | `2026-12-24` | [Source](https://github.com/drakmor/nanoDNS/releases) | [Download `.elf`](https://github.com/PSPackForge/ps5-payload-repo/releases/download/payloads-mirror/nanodns_0.4a.elf) |
 | **ShadowMountPlus** | `1.17beta13b` | Automated background auto-mounter for PS5 game backups from internal or external storage | `2026-12-23` | [Source](https://github.com/drakmor/ShadowMountPlus/releases) | [Download `.elf`](https://github.com/PSPackForge/ps5-payload-repo/releases/download/payloads-mirror/shadowmountplus_1.17beta13b.elf) |
-| **RecompStore** | `v4.0.0` | Homebrew app store for jailbroken PS5: installs and updates recompiled game ports, emulators, apps, and tools | `2026-12-23` | [Source](https://github.com/elripalda/RecompStore/releases) | [Download `.elf`](https://github.com/PSPackForge/ps5-payload-repo/releases/download/payloads-mirror/recompstore_v4.0.0.elf) |
 | **PS5 Dump Forge** | `v0.7.2` | Converts and edits PS5 game dumps (folders, exFAT, FPKG, archives) with a web UI on port 8095 | `2026-12-23` | [Source](https://github.com/quer3q/ps5-dump-forge/releases) | [Download `.elf`](https://github.com/PSPackForge/ps5-payload-repo/releases/download/payloads-mirror/ps5-dump-forge_v0.7.2.elf) |
 | **PS5 Web File Manager** | `v1.18` | PS5 file manager with HTTP web UI (port 8888) for copying dumps, uploading/downloading files, and launching payloads | `2026-12-22` | [Source](https://github.com/owendswang/ps5-web-file-manager/releases) | [Download `.elf`](https://github.com/PSPackForge/ps5-payload-repo/releases/download/payloads-mirror/ps5-web-file-manager_v1.18.elf) |
 | **PS5 Themes (Stop)** | `v2.05` | Cleanly stops the PS5 Themes overlay daemon and restores the stock PS5 home screen | `2026-12-17` | [Source](https://github.com/Blaze414/ps5-theme/releases) | [Download `.elf`](https://github.com/PSPackForge/ps5-payload-repo/releases/download/payloads-mirror/ps5-theme-stop_v2.05.elf) |
@@ -129,6 +129,20 @@ Linux payload implementing HV exploits to run a custom bootloader
 
 ### Games
 
+#### RecompStore (`v4.0.1`)
+
+Homebrew app store for jailbroken PS5: installs and updates recompiled game ports, emulators, apps, and tools
+
+- **Payload ID:** `recompstore`
+- **Author:** `elripalda`
+- **Version:** `v4.0.1`
+- **Last Updated:** `2026-12-26`
+- **Mirrored Filename:** `recompstore_v4.0.1.elf`
+- **SHA-256 Checksum:** `d08a3375eff2996525dc0ab89a21bee605d479c640d9a3780998a91d995c9a09`
+- **Source Repository:** https://github.com/elripalda/RecompStore/releases
+- **Direct Download (Mirror):** https://github.com/PSPackForge/ps5-payload-repo/releases/download/payloads-mirror/recompstore_v4.0.1.elf
+- **Upstream Release Asset:** https://github.com/elripalda/RecompStore/releases/download/v4.0.1/RecompStore-Installer.elf
+
 #### ShadowMountPlus (`1.17beta13b`)
 
 Automated background auto-mounter for PS5 game backups from internal or external storage
@@ -142,20 +156,6 @@ Automated background auto-mounter for PS5 game backups from internal or external
 - **Source Repository:** https://github.com/drakmor/ShadowMountPlus/releases
 - **Direct Download (Mirror):** https://github.com/PSPackForge/ps5-payload-repo/releases/download/payloads-mirror/shadowmountplus_1.17beta13b.elf
 - **Upstream Release Asset:** https://github.com/drakmor/ShadowMountPlus/releases/download/1.17beta13b/shadowmountplus.elf
-
-#### RecompStore (`v4.0.0`)
-
-Homebrew app store for jailbroken PS5: installs and updates recompiled game ports, emulators, apps, and tools
-
-- **Payload ID:** `recompstore`
-- **Author:** `elripalda`
-- **Version:** `v4.0.0`
-- **Last Updated:** `2026-12-23`
-- **Mirrored Filename:** `recompstore_v4.0.0.elf`
-- **SHA-256 Checksum:** `303147da8ba5483538c870b206cfe0bf4cb0c82974a5afc88e630f614cd42745`
-- **Source Repository:** https://github.com/elripalda/RecompStore/releases
-- **Direct Download (Mirror):** https://github.com/PSPackForge/ps5-payload-repo/releases/download/payloads-mirror/recompstore_v4.0.0.elf
-- **Upstream Release Asset:** https://github.com/elripalda/RecompStore/releases/download/v4.0.0/RecompStore-Installer.elf
 
 #### PS5SX3 Installer (Fast) (`TB24.1`)
 
@@ -257,19 +257,19 @@ Lets you sideload system libraries into PS5 games
 
 ### Networking & Servers
 
-#### ps5upload (`v14.0.7`)
+#### ps5upload (`v14.0.8`)
 
 Fast, reliable transfers from your computer or phone to your PS5 (requires companion app)
 
 - **Payload ID:** `ps5upload`
 - **Author:** `phantomptr`
-- **Version:** `v14.0.7`
+- **Version:** `v14.0.8`
 - **Last Updated:** `2026-12-26`
-- **Mirrored Filename:** `ps5upload_v14.0.7.elf`
-- **SHA-256 Checksum:** `183ecf3fb89481e7515df7091484167c2154007043b1bac59e4f1faae41f2038`
+- **Mirrored Filename:** `ps5upload_v14.0.8.elf`
+- **SHA-256 Checksum:** `352eb6e6d003a365ccead2773c7a8f71da9d47f72b91ff3a8ccbe300a7ca6a4d`
 - **Source Repository:** https://github.com/phantomptr/ps5upload/releases
-- **Direct Download (Mirror):** https://github.com/PSPackForge/ps5-payload-repo/releases/download/payloads-mirror/ps5upload_v14.0.7.elf
-- **Upstream Release Asset:** https://github.com/phantomptr/ps5upload/releases/download/v14.0.7/ps5upload-14.0.7.elf
+- **Direct Download (Mirror):** https://github.com/PSPackForge/ps5-payload-repo/releases/download/payloads-mirror/ps5upload_v14.0.8.elf
+- **Upstream Release Asset:** https://github.com/phantomptr/ps5upload/releases/download/v14.0.8/ps5upload-14.0.8.elf
 
 #### PSPackForge-Helper (PS4) (`v0.5.1`)
 
@@ -457,6 +457,20 @@ Dumps PS5 games and apps from pfsmnt to USB storage with a web UI (port 8081), b
 
 ### Monitoring & Debugging
 
+#### PrefBar (`v0.4.2`)
+
+On-screen performance overlay: FPS, CPU/GPU usage, temperatures, fan speed, and memory
+
+- **Payload ID:** `prefbar`
+- **Author:** `X1NONs`
+- **Version:** `v0.4.2`
+- **Last Updated:** `2026-12-26`
+- **Mirrored Filename:** `prefbar_v0.4.2.elf`
+- **SHA-256 Checksum:** `14e47720dd657506027e1fc629c6e49107d18dfb5f28d94ee1238106ae6e8b53`
+- **Source Repository:** https://github.com/X1NONs/PrefBar/releases
+- **Direct Download (Mirror):** https://github.com/PSPackForge/ps5-payload-repo/releases/download/payloads-mirror/prefbar_v0.4.2.elf
+- **Upstream Release Asset:** https://github.com/X1NONs/PrefBar/releases/download/v0.4.2/Prefbar_V0.4.2.elf
+
 #### PS5 Medic (`v0.7.1`)
 
 System check-up, plain-language diagnosis, and safe repair app with backup and undo for jailbroken PS5
@@ -470,20 +484,6 @@ System check-up, plain-language diagnosis, and safe repair app with backup and u
 - **Source Repository:** https://github.com/strongt1me/ps5-medic-ui-tool/releases
 - **Direct Download (Mirror):** https://github.com/PSPackForge/ps5-payload-repo/releases/download/payloads-mirror/ps5-medic_v0.7.1.elf
 - **Upstream Release Asset:** https://github.com/strongt1me/ps5-medic-ui-tool/releases/download/v0.7.1/ps5medic-launcher.elf
-
-#### PrefBar (`v0.4.1`)
-
-On-screen performance overlay: FPS, CPU/GPU usage, temperatures, fan speed, and memory
-
-- **Payload ID:** `prefbar`
-- **Author:** `X1NONs`
-- **Version:** `v0.4.1`
-- **Last Updated:** `2026-12-24`
-- **Mirrored Filename:** `prefbar_v0.4.1.elf`
-- **SHA-256 Checksum:** `a6e53f7d6143bb22941ef72d3e808058bf42e5e9f10b48f4f6d78526f9fa4fcf`
-- **Source Repository:** https://github.com/X1NONs/PrefBar/releases
-- **Direct Download (Mirror):** https://github.com/PSPackForge/ps5-payload-repo/releases/download/payloads-mirror/prefbar_v0.4.1.elf
-- **Upstream Release Asset:** https://github.com/X1NONs/PrefBar/releases/download/v0.4.1/Prefbar_V0.4.1.elf
 
 #### PS5 Thermal Doctor (`v0.2.3`)
 
