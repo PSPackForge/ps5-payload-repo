@@ -9,8 +9,8 @@
 
 | Payload | Version | Description | Last Updated | Source | Direct Download |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| **RecompStore** | `v4.0.1` | Homebrew app store for jailbroken PS5: installs and updates recompiled game ports, emulators, apps, and tools | `2026-12-26` | [Source](https://github.com/elripalda/RecompStore/releases) | [Download `.elf`](https://github.com/PSPackForge/ps5-payload-repo/releases/download/payloads-mirror/recompstore_v4.0.1.elf) |
-| **ps5upload** | `v14.0.8` | Fast, reliable transfers from your computer or phone to your PS5 (requires companion app) | `2026-12-26` | [Source](https://github.com/phantomptr/ps5upload/releases) | [Download `.elf`](https://github.com/PSPackForge/ps5-payload-repo/releases/download/payloads-mirror/ps5upload_v14.0.8.elf) |
+| **RecompStore** | `v4.0.2` | Homebrew app store for jailbroken PS5: installs and updates recompiled game ports, emulators, apps, and tools | `2026-12-26` | [Source](https://github.com/elripalda/RecompStore/releases) | [Download `.elf`](https://github.com/PSPackForge/ps5-payload-repo/releases/download/payloads-mirror/recompstore_v4.0.2.elf) |
+| **ps5upload** | `v14.0.10` | Fast, reliable transfers from your computer or phone to your PS5 (requires companion app) | `2026-12-26` | [Source](https://github.com/phantomptr/ps5upload/releases) | [Download `.elf`](https://github.com/PSPackForge/ps5-payload-repo/releases/download/payloads-mirror/ps5upload_v14.0.10.elf) |
 | **PrefBar** | `v0.4.2` | On-screen performance overlay: FPS, CPU/GPU usage, temperatures, fan speed, and memory | `2026-12-26` | [Source](https://github.com/X1NONs/PrefBar/releases) | [Download `.elf`](https://github.com/PSPackForge/ps5-payload-repo/releases/download/payloads-mirror/prefbar_v0.4.2.elf) |
 | **PSPackForge-Helper (PS4)** | `v0.5.1` | PSPackForge PS4 companion daemon (port 7773) with built-in yield-safe RPI (:12800) compatibility, HTTP Range Stream & Install, on-console title uninstall, power control, account lookup, cross-mount Delete/Copy with cancel, and SHA-256 verification | `2026-12-25` | [Source](https://pspackforge.com) | [Download `.elf`](https://github.com/PSPackForge/ps5-payload-repo/releases/download/payloads-mirror/PSPackForge-Helper-PS4_v0.5.1.elf) |
 | **PSPackForge-Helper** | `v0.5.1` | PSPackForge companion daemon (port 7773) for HTTP Range Stream & Install, on-console title uninstall, power control, account probing, cross-mount Delete/Copy with cancel, and SHA-256 verification | `2026-12-25` | [Source](https://pspackforge.com) | [Download `.elf`](https://github.com/PSPackForge/ps5-payload-repo/releases/download/payloads-mirror/PSPackForge-Helper_v0.5.1.elf) |
@@ -129,19 +129,19 @@ Linux payload implementing HV exploits to run a custom bootloader
 
 ### Games
 
-#### RecompStore (`v4.0.1`)
+#### RecompStore (`v4.0.2`)
 
 Homebrew app store for jailbroken PS5: installs and updates recompiled game ports, emulators, apps, and tools
 
 - **Payload ID:** `recompstore`
 - **Author:** `elripalda`
-- **Version:** `v4.0.1`
+- **Version:** `v4.0.2`
 - **Last Updated:** `2026-12-26`
-- **Mirrored Filename:** `recompstore_v4.0.1.elf`
-- **SHA-256 Checksum:** `d08a3375eff2996525dc0ab89a21bee605d479c640d9a3780998a91d995c9a09`
+- **Mirrored Filename:** `recompstore_v4.0.2.elf`
+- **SHA-256 Checksum:** `51e4b18cd0f1de0cb9466484c1254b73b4070dca1866a7e36338632ddf006756`
 - **Source Repository:** https://github.com/elripalda/RecompStore/releases
-- **Direct Download (Mirror):** https://github.com/PSPackForge/ps5-payload-repo/releases/download/payloads-mirror/recompstore_v4.0.1.elf
-- **Upstream Release Asset:** https://github.com/elripalda/RecompStore/releases/download/v4.0.1/RecompStore-Installer.elf
+- **Direct Download (Mirror):** https://github.com/PSPackForge/ps5-payload-repo/releases/download/payloads-mirror/recompstore_v4.0.2.elf
+- **Upstream Release Asset:** https://github.com/elripalda/RecompStore/releases/download/v4.0.2/RecompStore-Installer.elf
 
 #### ShadowMountPlus (`1.17beta13b`)
 
@@ -257,19 +257,19 @@ Lets you sideload system libraries into PS5 games
 
 ### Networking & Servers
 
-#### ps5upload (`v14.0.8`)
+#### ps5upload (`v14.0.10`)
 
 Fast, reliable transfers from your computer or phone to your PS5 (requires companion app)
 
 - **Payload ID:** `ps5upload`
 - **Author:** `phantomptr`
-- **Version:** `v14.0.8`
+- **Version:** `v14.0.10`
 - **Last Updated:** `2026-12-26`
-- **Mirrored Filename:** `ps5upload_v14.0.8.elf`
-- **SHA-256 Checksum:** `352eb6e6d003a365ccead2773c7a8f71da9d47f72b91ff3a8ccbe300a7ca6a4d`
+- **Mirrored Filename:** `ps5upload_v14.0.10.elf`
+- **SHA-256 Checksum:** `9d3048c8c164bdda3e18fc3e1d776f8ed5da17512f422fa9e91d1ab6f71ec08b`
 - **Source Repository:** https://github.com/phantomptr/ps5upload/releases
-- **Direct Download (Mirror):** https://github.com/PSPackForge/ps5-payload-repo/releases/download/payloads-mirror/ps5upload_v14.0.8.elf
-- **Upstream Release Asset:** https://github.com/phantomptr/ps5upload/releases/download/v14.0.8/ps5upload-14.0.8.elf
+- **Direct Download (Mirror):** https://github.com/PSPackForge/ps5-payload-repo/releases/download/payloads-mirror/ps5upload_v14.0.10.elf
+- **Upstream Release Asset:** https://github.com/phantomptr/ps5upload/releases/download/v14.0.10/ps5upload-14.0.10.elf
 
 #### PSPackForge-Helper (PS4) (`v0.5.1`)
 
