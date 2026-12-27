@@ -182,6 +182,34 @@
       "icon_key": "0fa1d61fee19d5e98c4fa19a102dbb91d660dd3f103056e18709b061d07a11b8"
     },
     {
+      "id": "nexhen-ps4",
+      "name": "nexHEN (PS4)",
+      "filename": "nexhen-ps4_v1.50.elf",
+      "url": "https://github.com/PSPackForge/ps5-payload-repo/releases/download/payloads-mirror/nexhen-ps4_v1.50.elf",
+      "version": "v1.50",
+      "last_update": "2026-12-25",
+      "checksum": "a8630dcc7d72191fd598a46402e600adb823461d4195cd947c1ebce933508a90",
+      "category": "System & Jailbreak",
+      "description": "Homebrew enabler for jailbroken PS4 consoles with built-in plugins and utilities",
+      "author": "ItsJokerZz",
+      "source": "https://github.com/ItsJokerZz/nexHEN/releases",
+      "source_direct": "https://github.com/ItsJokerZz/nexHEN/releases/download/v1.50/nexHEN-PS4.elf"
+    },
+    {
+      "id": "nexhen",
+      "name": "nexHEN",
+      "filename": "nexhen_v1.50.elf",
+      "url": "https://github.com/PSPackForge/ps5-payload-repo/releases/download/payloads-mirror/nexhen_v1.50.elf",
+      "version": "v1.50",
+      "last_update": "2026-12-25",
+      "checksum": "90696a2dbda2ba57f0bdc970d88da053cec2b0da5e3f30972ebf9c6ad87caf04",
+      "category": "System & Jailbreak",
+      "description": "Homebrew enabler for jailbroken PS5 consoles with built-in plugins and utilities",
+      "author": "ItsJokerZz",
+      "source": "https://github.com/ItsJokerZz/nexHEN/releases",
+      "source_direct": "https://github.com/ItsJokerZz/nexHEN/releases/download/v1.50/nexHEN-PS5.elf"
+    },
+    {
       "id": "ps5-ddd-bypass",
       "name": "ps5-ddd-bypass",
       "filename": "ps5-ddd-bypass_v1.0.0.elf",
