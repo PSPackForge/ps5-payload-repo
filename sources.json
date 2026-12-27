@@ -70,6 +70,14 @@
       "icon_key": "b3d73d513d62b4d6c880873e46cbea07b977c9bc03295c7e3a31e091fda7a8f7"
     },
     {
+      "id": "ps5-webkit-autoloader",
+      "name": "PS5 WebKit Autoloader",
+      "source": "https://github.com/itsPLK/ps5-webkit-autoloader",
+      "category": "Loaders",
+      "asset_pattern": "^webkit-autoloader-installer.*\\.elf$",
+      "description": "Automated payload loader installer for exploited PS5 consoles (FW 3.00-13.60)"
+    },
+    {
       "id": "shadowmountplus",
       "name": "ShadowMountPlus",
       "source": "https://github.com/drakmor/ShadowMountPlus",

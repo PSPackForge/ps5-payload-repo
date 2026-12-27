@@ -6,6 +6,12 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning 2.0.0](https://semver.org/spec/v2.0.0.html) starting at `0.0.1`.
 Automated catalog sync commits (`chore(catalog): auto-sync ...`) update mirrored payload data on the rolling `payloads-mirror` release and do not create new repository releases.
 
+## [0.14.0] - 2026-12-27
+
+### Added
+- Added `zftpd` and `zftpd (PS4)` (`seregonwar/zftpd`) under `Networking & Servers` in `sources.json`.
+- Added `PS5 WebKit Autoloader` (`itsPLK/ps5-webkit-autoloader`) under `Loaders` in `sources.json`.
+
 ## [0.13.0] - 2026-12-24
 
 ### Added
