@@ -35,6 +35,15 @@
       "icon_key": "bfb17e40ad9e638c1eaae93bc8d9a336dab35fd51eaeb7251f122e0b1fd53f8b"
     },
     {
+      "id": "kstuff-ng-14xx",
+      "name": "kstuff-ng (14.xx)",
+      "source": "https://github.com/Fenix46/kstuff-ng-14.xx",
+      "category": "System & Jailbreak",
+      "asset_pattern": "^kstuff\\.elf$",
+      "description": "Next-generation kstuff payload for jailbroken PS5 consoles (FW 14.xx)",
+      "icon_key": "bfb17e40ad9e638c1eaae93bc8d9a336dab35fd51eaeb7251f122e0b1fd53f8b"
+    },
+    {
       "id": "np-fake-signin",
       "name": "NP Fake Signin",
       "source": "https://git.etawen.dev/earthonion/np-fake-signin",
