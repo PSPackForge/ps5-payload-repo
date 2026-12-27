@@ -261,6 +261,22 @@
       "icon_key": "7065761edeac9695ac2e858fc7f9f0f63470488f2686f3f859eb4bf29a6f674d"
     },
     {
+      "id": "zftpd",
+      "name": "zftpd",
+      "source": "https://github.com/seregonwar/zftpd",
+      "category": "Networking & Servers",
+      "asset_pattern": "^zftpd-ps5-v[0-9].*\\.elf$",
+      "description": "Zero-copy FTP daemon for jailbroken PS5 consoles (port 2120)"
+    },
+    {
+      "id": "zftpd-ps4",
+      "name": "zftpd (PS4)",
+      "source": "https://github.com/seregonwar/zftpd",
+      "category": "Networking & Servers",
+      "asset_pattern": "^zftpd-ps4-v[0-9].*\\.elf$",
+      "description": "Zero-copy FTP daemon for jailbroken PS4 consoles (port 2120)"
+    },
+    {
       "id": "transmission-ps5",
       "name": "Transmission PS5",
       "source": "https://github.com/freefelt/Transmission-PS5",
