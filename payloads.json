@@ -5,16 +5,16 @@
     {
       "id": "ps5upload",
       "name": "ps5upload",
-      "filename": "ps5upload_v14.0.11.elf",
-      "url": "https://github.com/PSPackForge/ps5-payload-repo/releases/download/payloads-mirror/ps5upload_v14.0.11.elf",
-      "version": "v14.0.11",
+      "filename": "ps5upload_v14.0.12.elf",
+      "url": "https://github.com/PSPackForge/ps5-payload-repo/releases/download/payloads-mirror/ps5upload_v14.0.12.elf",
+      "version": "v14.0.12",
       "last_update": "2026-12-27",
-      "checksum": "f063c1cc27828f96709243bce369d3c1544353b52f1ad978627dd5fe48f42faa",
+      "checksum": "34c3b4b24d40cd1c860e084beec76d2823a8bd8798f58f95ce3eeb631661931b",
       "category": "Networking & Servers",
       "description": "Fast, reliable transfers from your computer or phone to your PS5 (requires companion app)",
       "author": "phantomptr",
       "source": "https://github.com/phantomptr/ps5upload/releases",
-      "source_direct": "https://github.com/phantomptr/ps5upload/releases/download/v14.0.11/ps5upload-14.0.11.elf",
+      "source_direct": "https://github.com/phantomptr/ps5upload/releases/download/v14.0.12/ps5upload-14.0.12.elf",
       "icon_key": "8659496467090d2a8b6c7b1a6887702cc15d5b1be3ca05aee99f2b7c382244b0"
     },
     {
@@ -314,6 +314,20 @@
       "source": "https://github.com/Zubastic/PS5-Sync-Clock/releases",
       "source_direct": "https://github.com/Zubastic/PS5-Sync-Clock/releases/download/v1.0.2/sync-clock.elf",
       "icon_key": "7941bb0193319f0b0a6600e62da4c0a36fa28e86ba96674deb7f3a4a568e5362"
+    },
+    {
+      "id": "ps5-webkit-autoloader",
+      "name": "PS5 WebKit Autoloader",
+      "filename": "ps5-webkit-autoloader_v0.9.0.elf",
+      "url": "https://github.com/PSPackForge/ps5-payload-repo/releases/download/payloads-mirror/ps5-webkit-autoloader_v0.9.0.elf",
+      "version": "v0.9.0",
+      "last_update": "2026-12-07",
+      "checksum": "64a06c787918d2eb8822545e98a8a187dee3e3a21d5e2485c30512719300fdbe",
+      "category": "Loaders",
+      "description": "Automated payload loader installer for exploited PS5 consoles (FW 3.00-13.60)",
+      "author": "itsPLK",
+      "source": "https://github.com/itsPLK/ps5-webkit-autoloader/releases",
+      "source_direct": "https://github.com/itsPLK/ps5-webkit-autoloader/releases/download/v0.9.0/webkit-autoloader-installer_v0.9.0.elf"
     },
     {
       "id": "ps5sx3-installer-fast",
