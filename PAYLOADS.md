@@ -3,7 +3,7 @@
 > **Auto-generated file:** Maintained automatically by `scripts/sync_payloads.py` and `.github/workflows/sync.yml`.
 > Stays strictly in sync with [`sources.json`](./sources.json) and [`payloads.json`](./payloads.json) whenever upstream releases update or watched sources change.
 
-**Total Watched Payloads:** 42
+**Total Watched Payloads:** 43
 
 ## Summary Table
 
@@ -11,6 +11,7 @@
 | :--- | :--- | :--- | :--- | :--- | :--- |
 | **ps5upload** | `v14.0.12` | Fast, reliable transfers from your computer or phone to your PS5 (requires companion app) | `2026-12-27` | [Source](https://github.com/phantomptr/ps5upload/releases) | [Download `.elf`](https://github.com/PSPackForge/ps5-payload-repo/releases/download/payloads-mirror/ps5upload_v14.0.12.elf) |
 | **PS5 Dump Forge** | `v0.7.3` | Converts and edits PS5 game dumps (folders, exFAT, FPKG, archives) with a web UI on port 8095 | `2026-12-27` | [Source](https://github.com/quer3q/ps5-dump-forge/releases) | [Download `.elf`](https://github.com/PSPackForge/ps5-payload-repo/releases/download/payloads-mirror/ps5-dump-forge_v0.7.3.elf) |
+| **kstuff-ng (14.xx)** | `v0.1.6` | Next-generation kstuff payload for jailbroken PS5 consoles (FW 14.xx) | `2026-12-27` | [Source](https://github.com/Fenix46/kstuff-ng-14.xx/releases) | [Download `.elf`](https://github.com/PSPackForge/ps5-payload-repo/releases/download/payloads-mirror/kstuff-ng-14xx_v0.1.6.elf) |
 | **zftpd (PS4)** | `v1.8.1` | Zero-copy FTP daemon for jailbroken PS4 consoles (port 2120) | `2026-12-26` | [Source](https://github.com/seregonwar/zftpd/releases) | [Download `.elf`](https://github.com/PSPackForge/ps5-payload-repo/releases/download/payloads-mirror/zftpd-ps4_v1.8.1.elf) |
 | **zftpd** | `v1.8.1` | Zero-copy FTP daemon for jailbroken PS5 consoles (port 2120) | `2026-12-26` | [Source](https://github.com/seregonwar/zftpd/releases) | [Download `.elf`](https://github.com/PSPackForge/ps5-payload-repo/releases/download/payloads-mirror/zftpd_v1.8.1.elf) |
 | **RecompStore** | `v4.0.2` | Homebrew app store for jailbroken PS5: installs and updates recompiled game ports, emulators, apps, and tools | `2026-12-26` | [Source](https://github.com/elripalda/RecompStore/releases) | [Download `.elf`](https://github.com/PSPackForge/ps5-payload-repo/releases/download/payloads-mirror/recompstore_v4.0.2.elf) |
@@ -57,6 +58,20 @@
 ## Detailed Payload Reference
 
 ### System & Jailbreak
+
+#### kstuff-ng (14.xx) (`v0.1.6`)
+
+Next-generation kstuff payload for jailbroken PS5 consoles (FW 14.xx)
+
+- **Payload ID:** `kstuff-ng-14xx`
+- **Author:** `Fenix46`
+- **Version:** `v0.1.6`
+- **Last Updated:** `2026-12-27`
+- **Mirrored Filename:** `kstuff-ng-14xx_v0.1.6.elf`
+- **SHA-256 Checksum:** `d9fed3a5a854c1b8a4dc24e5ad69e7fe4b33e60bda374d710b49d60f53dc74b9`
+- **Source Repository:** https://github.com/Fenix46/kstuff-ng-14.xx/releases
+- **Direct Download (Mirror):** https://github.com/PSPackForge/ps5-payload-repo/releases/download/payloads-mirror/kstuff-ng-14xx_v0.1.6.elf
+- **Upstream Release Asset:** https://github.com/Fenix46/kstuff-ng-14.xx/releases/download/v0.1.6/kstuff.elf
 
 #### kstuff-ng (`v1.06`)
 
