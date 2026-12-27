@@ -61,6 +61,22 @@
       "description": "Bypass the detachable disc drive pairing requirement on PS5 firmware 7.00-13.60"
     },
     {
+      "id": "nexhen",
+      "name": "nexHEN",
+      "source": "https://github.com/ItsJokerZz/nexHEN",
+      "category": "System & Jailbreak",
+      "asset_pattern": "^nexHEN-PS5\\.elf$",
+      "description": "Homebrew enabler for jailbroken PS5 consoles with built-in plugins and utilities"
+    },
+    {
+      "id": "nexhen-ps4",
+      "name": "nexHEN (PS4)",
+      "source": "https://github.com/ItsJokerZz/nexHEN",
+      "category": "System & Jailbreak",
+      "asset_pattern": "^nexHEN-PS4\\.elf$",
+      "description": "Homebrew enabler for jailbroken PS4 consoles with built-in plugins and utilities"
+    },
+    {
       "id": "elfldr",
       "name": "elfldr",
       "source": "https://github.com/ps5-payload-dev/elfldr",
