@@ -11,10 +11,10 @@
 | :--- | :--- | :--- | :--- | :--- | :--- |
 | **ps5upload** | `v14.0.15` | Fast, reliable transfers from your computer or phone to your PS5 (requires companion app) | `2026-12-29` | [Source](https://github.com/phantomptr/ps5upload/releases) | [Download `.elf`](https://github.com/PSPackForge/ps5-payload-repo/releases/download/payloads-mirror/ps5upload_v14.0.15.elf) |
 | **PS5 WebKit Autoloader** | `v0.9.1` | Automated payload loader installer for exploited PS5 consoles (FW 3.00-13.60) | `2026-12-29` | [Source](https://github.com/itsPLK/ps5-webkit-autoloader/releases) | [Download `.elf`](https://github.com/PSPackForge/ps5-payload-repo/releases/download/payloads-mirror/ps5-webkit-autoloader_v0.9.1.elf) |
+| **kstuff-ng (14.xx)** | `v0.1.8` | Next-generation kstuff payload for jailbroken PS5 consoles (FW 14.xx) | `2026-12-29` | [Source](https://github.com/Fenix46/kstuff-ng-14.xx/releases) | [Download `.elf`](https://github.com/PSPackForge/ps5-payload-repo/releases/download/payloads-mirror/kstuff-ng-14xx_v0.1.8.elf) |
 | **PSPackForge-Helper (PS4)** | `v0.5.1` | PSPackForge PS4 companion daemon (port 7773) with built-in yield-safe RPI (:12800) compatibility, HTTP Range Stream & Install, on-console title uninstall, power control, account lookup, cross-mount Delete/Copy with cancel, and SHA-256 verification | `2026-12-28` | [Source](https://pspackforge.com) | [Download `.elf`](https://github.com/PSPackForge/ps5-payload-repo/releases/download/payloads-mirror/PSPackForge-Helper-PS4_v0.5.1.elf) |
 | **PSPackForge-Helper** | `v0.5.1` | PSPackForge companion daemon (port 7773) for HTTP Range Stream & Install, on-console title uninstall, power control, account probing, cross-mount Delete/Copy with cancel, and SHA-256 verification | `2026-12-28` | [Source](https://pspackforge.com) | [Download `.elf`](https://github.com/PSPackForge/ps5-payload-repo/releases/download/payloads-mirror/PSPackForge-Helper_v0.5.1.elf) |
 | **ps5-linux-loader** | `v2.6` | Linux payload implementing HV exploits to run a custom bootloader | `2026-12-28` | [Source](https://github.com/ps5-linux/ps5-linux-loader/releases) | [Download `.elf`](https://github.com/PSPackForge/ps5-payload-repo/releases/download/payloads-mirror/ps5-linux-loader_v2.6.elf) |
-| **kstuff-ng (14.xx)** | `v0.1.7` | Next-generation kstuff payload for jailbroken PS5 consoles (FW 14.xx) | `2026-12-28` | [Source](https://github.com/Fenix46/kstuff-ng-14.xx/releases) | [Download `.elf`](https://github.com/PSPackForge/ps5-payload-repo/releases/download/payloads-mirror/kstuff-ng-14xx_v0.1.7.elf) |
 | **RecompStore** | `v4.0.3` | Homebrew app store for jailbroken PS5: installs and updates recompiled game ports, emulators, apps, and tools | `2026-12-27` | [Source](https://github.com/elripalda/RecompStore/releases) | [Download `.elf`](https://github.com/PSPackForge/ps5-payload-repo/releases/download/payloads-mirror/recompstore_v4.0.3.elf) |
 | **PS5 Dump Forge** | `v0.7.3` | Converts and edits PS5 game dumps (folders, exFAT, FPKG, archives) with a web UI on port 8095 | `2026-12-27` | [Source](https://github.com/quer3q/ps5-dump-forge/releases) | [Download `.elf`](https://github.com/PSPackForge/ps5-payload-repo/releases/download/payloads-mirror/ps5-dump-forge_v0.7.3.elf) |
 | **zftpd (PS4)** | `v1.8.1` | Zero-copy FTP daemon for jailbroken PS4 consoles (port 2120) | `2026-12-26` | [Source](https://github.com/seregonwar/zftpd/releases) | [Download `.elf`](https://github.com/PSPackForge/ps5-payload-repo/releases/download/payloads-mirror/zftpd-ps4_v1.8.1.elf) |
@@ -61,19 +61,19 @@
 
 ### System & Jailbreak
 
-#### kstuff-ng (14.xx) (`v0.1.7`)
+#### kstuff-ng (14.xx) (`v0.1.8`)
 
 Next-generation kstuff payload for jailbroken PS5 consoles (FW 14.xx)
 
 - **Payload ID:** `kstuff-ng-14xx`
 - **Author:** `Fenix46`
-- **Version:** `v0.1.7`
-- **Last Updated:** `2026-12-28`
-- **Mirrored Filename:** `kstuff-ng-14xx_v0.1.7.elf`
-- **SHA-256 Checksum:** `f5d7b79fa77aea4f26bdd1396c2c3013f3316b9737ade499bba3ec4a121429da`
+- **Version:** `v0.1.8`
+- **Last Updated:** `2026-12-29`
+- **Mirrored Filename:** `kstuff-ng-14xx_v0.1.8.elf`
+- **SHA-256 Checksum:** `01d2ae7ef4a1b4249bb17ac0ae6a6339cd2733dcc59860184d3a61b0f771a0ee`
 - **Source Repository:** https://github.com/Fenix46/kstuff-ng-14.xx/releases
-- **Direct Download (Mirror):** https://github.com/PSPackForge/ps5-payload-repo/releases/download/payloads-mirror/kstuff-ng-14xx_v0.1.7.elf
-- **Upstream Release Asset:** https://github.com/Fenix46/kstuff-ng-14.xx/releases/download/v0.1.7/kstuff.elf
+- **Direct Download (Mirror):** https://github.com/PSPackForge/ps5-payload-repo/releases/download/payloads-mirror/kstuff-ng-14xx_v0.1.8.elf
+- **Upstream Release Asset:** https://github.com/Fenix46/kstuff-ng-14.xx/releases/download/v0.1.8/kstuff.elf
 
 #### kstuff-ng (`v1.06`)
 

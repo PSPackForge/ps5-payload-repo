@@ -32,6 +32,21 @@
       "source_direct": "https://github.com/itsPLK/ps5-webkit-autoloader/releases/download/v0.9.1/webkit-autoloader-installer_v0.9.1.elf"
     },
     {
+      "id": "kstuff-ng-14xx",
+      "name": "kstuff-ng (14.xx)",
+      "filename": "kstuff-ng-14xx_v0.1.8.elf",
+      "url": "https://github.com/PSPackForge/ps5-payload-repo/releases/download/payloads-mirror/kstuff-ng-14xx_v0.1.8.elf",
+      "version": "v0.1.8",
+      "last_update": "2026-12-29",
+      "checksum": "01d2ae7ef4a1b4249bb17ac0ae6a6339cd2733dcc59860184d3a61b0f771a0ee",
+      "category": "System & Jailbreak",
+      "description": "Next-generation kstuff payload for jailbroken PS5 consoles (FW 14.xx)",
+      "author": "Fenix46",
+      "source": "https://github.com/Fenix46/kstuff-ng-14.xx/releases",
+      "source_direct": "https://github.com/Fenix46/kstuff-ng-14.xx/releases/download/v0.1.8/kstuff.elf",
+      "icon_key": "bfb17e40ad9e638c1eaae93bc8d9a336dab35fd51eaeb7251f122e0b1fd53f8b"
+    },
+    {
       "id": "pspackforge-helper-ps4",
       "name": "PSPackForge-Helper (PS4)",
       "filename": "PSPackForge-Helper-PS4_v0.5.1.elf",
@@ -75,21 +90,6 @@
       "source": "https://github.com/ps5-linux/ps5-linux-loader/releases",
       "source_direct": "https://github.com/ps5-linux/ps5-linux-loader/releases/download/v2.6/ps5-linux-loader.elf",
       "icon_key": "b3d73d513d62b4d6c880873e46cbea07b977c9bc03295c7e3a31e091fda7a8f7"
-    },
-    {
-      "id": "kstuff-ng-14xx",
-      "name": "kstuff-ng (14.xx)",
-      "filename": "kstuff-ng-14xx_v0.1.7.elf",
-      "url": "https://github.com/PSPackForge/ps5-payload-repo/releases/download/payloads-mirror/kstuff-ng-14xx_v0.1.7.elf",
-      "version": "v0.1.7",
-      "last_update": "2026-12-28",
-      "checksum": "f5d7b79fa77aea4f26bdd1396c2c3013f3316b9737ade499bba3ec4a121429da",
-      "category": "System & Jailbreak",
-      "description": "Next-generation kstuff payload for jailbroken PS5 consoles (FW 14.xx)",
-      "author": "Fenix46",
-      "source": "https://github.com/Fenix46/kstuff-ng-14.xx/releases",
-      "source_direct": "https://github.com/Fenix46/kstuff-ng-14.xx/releases/download/v0.1.7/kstuff.elf",
-      "icon_key": "bfb17e40ad9e638c1eaae93bc8d9a336dab35fd51eaeb7251f122e0b1fd53f8b"
     },
     {
       "id": "recompstore",
