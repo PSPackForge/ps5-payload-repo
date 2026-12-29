@@ -3,6 +3,35 @@
   "icons_url": "icons.json",
   "payloads": [
     {
+      "id": "ps5upload",
+      "name": "ps5upload",
+      "filename": "ps5upload_v14.0.15.elf",
+      "url": "https://github.com/PSPackForge/ps5-payload-repo/releases/download/payloads-mirror/ps5upload_v14.0.15.elf",
+      "version": "v14.0.15",
+      "last_update": "2026-12-29",
+      "checksum": "2a550b9f2e798525a274ae69b7d5d6712d7688ff3fa2bcf2d84b14b83502ad0f",
+      "category": "Networking & Servers",
+      "description": "Fast, reliable transfers from your computer or phone to your PS5 (requires companion app)",
+      "author": "phantomptr",
+      "source": "https://github.com/phantomptr/ps5upload/releases",
+      "source_direct": "https://github.com/phantomptr/ps5upload/releases/download/v14.0.15/ps5upload-14.0.15.elf",
+      "icon_key": "8659496467090d2a8b6c7b1a6887702cc15d5b1be3ca05aee99f2b7c382244b0"
+    },
+    {
+      "id": "ps5-webkit-autoloader",
+      "name": "PS5 WebKit Autoloader",
+      "filename": "ps5-webkit-autoloader_v0.9.1.elf",
+      "url": "https://github.com/PSPackForge/ps5-payload-repo/releases/download/payloads-mirror/ps5-webkit-autoloader_v0.9.1.elf",
+      "version": "v0.9.1",
+      "last_update": "2026-12-29",
+      "checksum": "ef36d77f5bc83fca3a580326c6cef74820b96321578d7d344ec246f858271904",
+      "category": "Loaders",
+      "description": "Automated payload loader installer for exploited PS5 consoles (FW 3.00-13.60)",
+      "author": "itsPLK",
+      "source": "https://github.com/itsPLK/ps5-webkit-autoloader/releases",
+      "source_direct": "https://github.com/itsPLK/ps5-webkit-autoloader/releases/download/v0.9.1/webkit-autoloader-installer_v0.9.1.elf"
+    },
+    {
       "id": "pspackforge-helper-ps4",
       "name": "PSPackForge-Helper (PS4)",
       "filename": "PSPackForge-Helper-PS4_v0.5.1.elf",
@@ -31,21 +60,6 @@
       "source": "https://pspackforge.com",
       "source_direct": "https://pspackforge.com/downloads/v0.5.2/PSPackForge-Helper.elf",
       "icon_key": "4d20980fc581658ef861a19f6769a5cc8503cce930995e09382dcb743f940936"
-    },
-    {
-      "id": "ps5upload",
-      "name": "ps5upload",
-      "filename": "ps5upload_v14.0.14.elf",
-      "url": "https://github.com/PSPackForge/ps5-payload-repo/releases/download/payloads-mirror/ps5upload_v14.0.14.elf",
-      "version": "v14.0.14",
-      "last_update": "2026-12-28",
-      "checksum": "2427be05dea27187101cb068672e4329243a5bdb6f74814577e0cd1ba2b13e7f",
-      "category": "Networking & Servers",
-      "description": "Fast, reliable transfers from your computer or phone to your PS5 (requires companion app)",
-      "author": "phantomptr",
-      "source": "https://github.com/phantomptr/ps5upload/releases",
-      "source_direct": "https://github.com/phantomptr/ps5upload/releases/download/v14.0.14/ps5upload-14.0.14.elf",
-      "icon_key": "8659496467090d2a8b6c7b1a6887702cc15d5b1be3ca05aee99f2b7c382244b0"
     },
     {
       "id": "ps5-linux-loader",
@@ -372,20 +386,6 @@
       "source": "https://github.com/Zubastic/PS5-Sync-Clock/releases",
       "source_direct": "https://github.com/Zubastic/PS5-Sync-Clock/releases/download/v1.0.2/sync-clock.elf",
       "icon_key": "7941bb0193319f0b0a6600e62da4c0a36fa28e86ba96674deb7f3a4a568e5362"
-    },
-    {
-      "id": "ps5-webkit-autoloader",
-      "name": "PS5 WebKit Autoloader",
-      "filename": "ps5-webkit-autoloader_v0.9.0.elf",
-      "url": "https://github.com/PSPackForge/ps5-payload-repo/releases/download/payloads-mirror/ps5-webkit-autoloader_v0.9.0.elf",
-      "version": "v0.9.0",
-      "last_update": "2026-12-07",
-      "checksum": "64a06c787918d2eb8822545e98a8a187dee3e3a21d5e2485c30512719300fdbe",
-      "category": "Loaders",
-      "description": "Automated payload loader installer for exploited PS5 consoles (FW 3.00-13.60)",
-      "author": "itsPLK",
-      "source": "https://github.com/itsPLK/ps5-webkit-autoloader/releases",
-      "source_direct": "https://github.com/itsPLK/ps5-webkit-autoloader/releases/download/v0.9.0/webkit-autoloader-installer_v0.9.0.elf"
     },
     {
       "id": "ps5sx3-installer-fast",

@@ -9,9 +9,10 @@
 
 | Payload | Version | Description | Last Updated | Source | Direct Download |
 | :--- | :--- | :--- | :--- | :--- | :--- |
+| **ps5upload** | `v14.0.15` | Fast, reliable transfers from your computer or phone to your PS5 (requires companion app) | `2026-12-29` | [Source](https://github.com/phantomptr/ps5upload/releases) | [Download `.elf`](https://github.com/PSPackForge/ps5-payload-repo/releases/download/payloads-mirror/ps5upload_v14.0.15.elf) |
+| **PS5 WebKit Autoloader** | `v0.9.1` | Automated payload loader installer for exploited PS5 consoles (FW 3.00-13.60) | `2026-12-29` | [Source](https://github.com/itsPLK/ps5-webkit-autoloader/releases) | [Download `.elf`](https://github.com/PSPackForge/ps5-payload-repo/releases/download/payloads-mirror/ps5-webkit-autoloader_v0.9.1.elf) |
 | **PSPackForge-Helper (PS4)** | `v0.5.1` | PSPackForge PS4 companion daemon (port 7773) with built-in yield-safe RPI (:12800) compatibility, HTTP Range Stream & Install, on-console title uninstall, power control, account lookup, cross-mount Delete/Copy with cancel, and SHA-256 verification | `2026-12-28` | [Source](https://pspackforge.com) | [Download `.elf`](https://github.com/PSPackForge/ps5-payload-repo/releases/download/payloads-mirror/PSPackForge-Helper-PS4_v0.5.1.elf) |
 | **PSPackForge-Helper** | `v0.5.1` | PSPackForge companion daemon (port 7773) for HTTP Range Stream & Install, on-console title uninstall, power control, account probing, cross-mount Delete/Copy with cancel, and SHA-256 verification | `2026-12-28` | [Source](https://pspackforge.com) | [Download `.elf`](https://github.com/PSPackForge/ps5-payload-repo/releases/download/payloads-mirror/PSPackForge-Helper_v0.5.1.elf) |
-| **ps5upload** | `v14.0.14` | Fast, reliable transfers from your computer or phone to your PS5 (requires companion app) | `2026-12-28` | [Source](https://github.com/phantomptr/ps5upload/releases) | [Download `.elf`](https://github.com/PSPackForge/ps5-payload-repo/releases/download/payloads-mirror/ps5upload_v14.0.14.elf) |
 | **ps5-linux-loader** | `v2.6` | Linux payload implementing HV exploits to run a custom bootloader | `2026-12-28` | [Source](https://github.com/ps5-linux/ps5-linux-loader/releases) | [Download `.elf`](https://github.com/PSPackForge/ps5-payload-repo/releases/download/payloads-mirror/ps5-linux-loader_v2.6.elf) |
 | **kstuff-ng (14.xx)** | `v0.1.7` | Next-generation kstuff payload for jailbroken PS5 consoles (FW 14.xx) | `2026-12-28` | [Source](https://github.com/Fenix46/kstuff-ng-14.xx/releases) | [Download `.elf`](https://github.com/PSPackForge/ps5-payload-repo/releases/download/payloads-mirror/kstuff-ng-14xx_v0.1.7.elf) |
 | **RecompStore** | `v4.0.3` | Homebrew app store for jailbroken PS5: installs and updates recompiled game ports, emulators, apps, and tools | `2026-12-27` | [Source](https://github.com/elripalda/RecompStore/releases) | [Download `.elf`](https://github.com/PSPackForge/ps5-payload-repo/releases/download/payloads-mirror/recompstore_v4.0.3.elf) |
@@ -34,7 +35,6 @@
 | **ftpsrv** | `v0.23` | An FTP server payload for jailbroken PS5s | `2026-12-16` | [Source](https://github.com/ps5-payload-dev/ftpsrv/releases) | [Download `.elf`](https://github.com/PSPackForge/ps5-payload-repo/releases/download/payloads-mirror/ftpsrv_v0.23.elf) |
 | **PS5 Sync Clock (Auto)** | `v1.0.2` | Background daemon that automatically syncs the PS5 system clock via NTP at startup and after rest mode | `2026-12-08` | [Source](https://github.com/Zubastic/PS5-Sync-Clock/releases) | [Download `.elf`](https://github.com/PSPackForge/ps5-payload-repo/releases/download/payloads-mirror/ps5-sync-clock-auto_v1.0.2.elf) |
 | **PS5 Sync Clock** | `v1.0.2` | Web UI (port 5915) for manual NTP system clock sync and SRTC diagnostics on PS5 consoles with dead CMOS batteries | `2026-12-08` | [Source](https://github.com/Zubastic/PS5-Sync-Clock/releases) | [Download `.elf`](https://github.com/PSPackForge/ps5-payload-repo/releases/download/payloads-mirror/ps5-sync-clock_v1.0.2.elf) |
-| **PS5 WebKit Autoloader** | `v0.9.0` | Automated payload loader installer for exploited PS5 consoles (FW 3.00-13.60) | `2026-12-07` | [Source](https://github.com/itsPLK/ps5-webkit-autoloader/releases) | [Download `.elf`](https://github.com/PSPackForge/ps5-payload-repo/releases/download/payloads-mirror/ps5-webkit-autoloader_v0.9.0.elf) |
 | **PS5SX3 Installer (Fast)** | `TB24.1` | Speed-optimized build installer and auto-updater for PS5SX3 (RPCS3 PS3 emulator for PS5), compiled for higher performance; tracks the fast update channel | `2026-12-06` | [Source](https://ps5sx3-updates.ps5sx2.workers.dev/latest-fast.json) | [Download `.elf`](https://github.com/PSPackForge/ps5-payload-repo/releases/download/payloads-mirror/ps5sx3-installer-fast_TB24.1.elf) |
 | **PS5SX3 Installer** | `TB24.1` | Standard build installer and auto-updater for PS5SX3 (RPCS3 PS3 emulator for PS5); run to install or switch back from the Fast build | `2026-12-06` | [Source](https://ps5sx3-updates.ps5sx2.workers.dev/latest.json) | [Download `.elf`](https://github.com/PSPackForge/ps5-payload-repo/releases/download/payloads-mirror/ps5sx3-installer_TB24.1.elf) |
 | **PS5 Backup Center** | `v3.3.0` | Back up, compare, sync, and install PS5 games, saves, apps, and DLC across PS5s, USB, NAS, and browser | `2026-12-05` | [Source](https://github.com/consolecenterstudio/ps5-backup-center/releases) | [Download `.elf`](https://github.com/PSPackForge/ps5-payload-repo/releases/download/payloads-mirror/ps5-backup-center_v3.3.0.elf) |
@@ -147,6 +147,20 @@ Fakes PSN sign-in for the foreground offline-activated PS5 user by writing NP fi
 
 ### Loaders
 
+#### PS5 WebKit Autoloader (`v0.9.1`)
+
+Automated payload loader installer for exploited PS5 consoles (FW 3.00-13.60)
+
+- **Payload ID:** `ps5-webkit-autoloader`
+- **Author:** `itsPLK`
+- **Version:** `v0.9.1`
+- **Last Updated:** `2026-12-29`
+- **Mirrored Filename:** `ps5-webkit-autoloader_v0.9.1.elf`
+- **SHA-256 Checksum:** `ef36d77f5bc83fca3a580326c6cef74820b96321578d7d344ec246f858271904`
+- **Source Repository:** https://github.com/itsPLK/ps5-webkit-autoloader/releases
+- **Direct Download (Mirror):** https://github.com/PSPackForge/ps5-payload-repo/releases/download/payloads-mirror/ps5-webkit-autoloader_v0.9.1.elf
+- **Upstream Release Asset:** https://github.com/itsPLK/ps5-webkit-autoloader/releases/download/v0.9.1/webkit-autoloader-installer_v0.9.1.elf
+
 #### ps5-linux-loader (`v2.6`)
 
 Linux payload implementing HV exploits to run a custom bootloader
@@ -160,20 +174,6 @@ Linux payload implementing HV exploits to run a custom bootloader
 - **Source Repository:** https://github.com/ps5-linux/ps5-linux-loader/releases
 - **Direct Download (Mirror):** https://github.com/PSPackForge/ps5-payload-repo/releases/download/payloads-mirror/ps5-linux-loader_v2.6.elf
 - **Upstream Release Asset:** https://github.com/ps5-linux/ps5-linux-loader/releases/download/v2.6/ps5-linux-loader.elf
-
-#### PS5 WebKit Autoloader (`v0.9.0`)
-
-Automated payload loader installer for exploited PS5 consoles (FW 3.00-13.60)
-
-- **Payload ID:** `ps5-webkit-autoloader`
-- **Author:** `itsPLK`
-- **Version:** `v0.9.0`
-- **Last Updated:** `2026-12-07`
-- **Mirrored Filename:** `ps5-webkit-autoloader_v0.9.0.elf`
-- **SHA-256 Checksum:** `64a06c787918d2eb8822545e98a8a187dee3e3a21d5e2485c30512719300fdbe`
-- **Source Repository:** https://github.com/itsPLK/ps5-webkit-autoloader/releases
-- **Direct Download (Mirror):** https://github.com/PSPackForge/ps5-payload-repo/releases/download/payloads-mirror/ps5-webkit-autoloader_v0.9.0.elf
-- **Upstream Release Asset:** https://github.com/itsPLK/ps5-webkit-autoloader/releases/download/v0.9.0/webkit-autoloader-installer_v0.9.0.elf
 
 #### elfldr (`v0.28`)
 
@@ -319,6 +319,20 @@ Lets you sideload system libraries into PS5 games
 
 ### Networking & Servers
 
+#### ps5upload (`v14.0.15`)
+
+Fast, reliable transfers from your computer or phone to your PS5 (requires companion app)
+
+- **Payload ID:** `ps5upload`
+- **Author:** `phantomptr`
+- **Version:** `v14.0.15`
+- **Last Updated:** `2026-12-29`
+- **Mirrored Filename:** `ps5upload_v14.0.15.elf`
+- **SHA-256 Checksum:** `2a550b9f2e798525a274ae69b7d5d6712d7688ff3fa2bcf2d84b14b83502ad0f`
+- **Source Repository:** https://github.com/phantomptr/ps5upload/releases
+- **Direct Download (Mirror):** https://github.com/PSPackForge/ps5-payload-repo/releases/download/payloads-mirror/ps5upload_v14.0.15.elf
+- **Upstream Release Asset:** https://github.com/phantomptr/ps5upload/releases/download/v14.0.15/ps5upload-14.0.15.elf
+
 #### PSPackForge-Helper (PS4) (`v0.5.1`)
 
 PSPackForge PS4 companion daemon (port 7773) with built-in yield-safe RPI (:12800) compatibility, HTTP Range Stream & Install, on-console title uninstall, power control, account lookup, cross-mount Delete/Copy with cancel, and SHA-256 verification
@@ -346,20 +360,6 @@ PSPackForge companion daemon (port 7773) for HTTP Range Stream & Install, on-con
 - **Source Repository:** https://pspackforge.com
 - **Direct Download (Mirror):** https://github.com/PSPackForge/ps5-payload-repo/releases/download/payloads-mirror/PSPackForge-Helper_v0.5.1.elf
 - **Upstream Release Asset:** https://pspackforge.com/downloads/v0.5.2/PSPackForge-Helper.elf
-
-#### ps5upload (`v14.0.14`)
-
-Fast, reliable transfers from your computer or phone to your PS5 (requires companion app)
-
-- **Payload ID:** `ps5upload`
-- **Author:** `phantomptr`
-- **Version:** `v14.0.14`
-- **Last Updated:** `2026-12-28`
-- **Mirrored Filename:** `ps5upload_v14.0.14.elf`
-- **SHA-256 Checksum:** `2427be05dea27187101cb068672e4329243a5bdb6f74814577e0cd1ba2b13e7f`
-- **Source Repository:** https://github.com/phantomptr/ps5upload/releases
-- **Direct Download (Mirror):** https://github.com/PSPackForge/ps5-payload-repo/releases/download/payloads-mirror/ps5upload_v14.0.14.elf
-- **Upstream Release Asset:** https://github.com/phantomptr/ps5upload/releases/download/v14.0.14/ps5upload-14.0.14.elf
 
 #### zftpd (PS4) (`v1.8.1`)
 
