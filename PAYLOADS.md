@@ -9,7 +9,7 @@
 
 | Payload | Version | Description | Last Updated | Source | Direct Download |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| **ps5upload** | `v14.0.17` | Fast, reliable transfers from your computer or phone to your PS5 (requires companion app) | `2026-12-29` | [Source](https://github.com/phantomptr/ps5upload/releases) | [Download `.elf`](https://github.com/PSPackForge/ps5-payload-repo/releases/download/payloads-mirror/ps5upload_v14.0.17.elf) |
+| **ps5upload** | `v14.0.18` | Fast, reliable transfers from your computer or phone to your PS5 (requires companion app) | `2026-12-30` | [Source](https://github.com/phantomptr/ps5upload/releases) | [Download `.elf`](https://github.com/PSPackForge/ps5-payload-repo/releases/download/payloads-mirror/ps5upload_v14.0.18.elf) |
 | **PS5 WebKit Autoloader** | `v0.9.1` | Automated payload loader installer for exploited PS5 consoles (FW 3.00-13.60) | `2026-12-29` | [Source](https://github.com/itsPLK/ps5-webkit-autoloader/releases) | [Download `.elf`](https://github.com/PSPackForge/ps5-payload-repo/releases/download/payloads-mirror/ps5-webkit-autoloader_v0.9.1.elf) |
 | **kstuff-ng (14.xx)** | `v0.1.8` | Next-generation kstuff payload for jailbroken PS5 consoles (FW 14.xx) | `2026-12-29` | [Source](https://github.com/Fenix46/kstuff-ng-14.xx/releases) | [Download `.elf`](https://github.com/PSPackForge/ps5-payload-repo/releases/download/payloads-mirror/kstuff-ng-14xx_v0.1.8.elf) |
 | **PSPackForge-Helper (PS4)** | `v0.5.1` | PSPackForge PS4 companion daemon (port 7773) with built-in yield-safe RPI (:12800) compatibility, HTTP Range Stream & Install, on-console title uninstall, power control, account lookup, cross-mount Delete/Copy with cancel, and SHA-256 verification | `2026-12-28` | [Source](https://pspackforge.com) | [Download `.elf`](https://github.com/PSPackForge/ps5-payload-repo/releases/download/payloads-mirror/PSPackForge-Helper-PS4_v0.5.1.elf) |
@@ -319,19 +319,19 @@ Lets you sideload system libraries into PS5 games
 
 ### Networking & Servers
 
-#### ps5upload (`v14.0.17`)
+#### ps5upload (`v14.0.18`)
 
 Fast, reliable transfers from your computer or phone to your PS5 (requires companion app)
 
 - **Payload ID:** `ps5upload`
 - **Author:** `phantomptr`
-- **Version:** `v14.0.17`
-- **Last Updated:** `2026-12-29`
-- **Mirrored Filename:** `ps5upload_v14.0.17.elf`
-- **SHA-256 Checksum:** `820fba26c23a44b8e7983f9f82b63ea180c23d7c75f8d80ed0b37a2203034efd`
+- **Version:** `v14.0.18`
+- **Last Updated:** `2026-12-30`
+- **Mirrored Filename:** `ps5upload_v14.0.18.elf`
+- **SHA-256 Checksum:** `c5fcccc870598eb1aefed542300e83bf6f462d6921d93de8dcd884d6d012d866`
 - **Source Repository:** https://github.com/phantomptr/ps5upload/releases
-- **Direct Download (Mirror):** https://github.com/PSPackForge/ps5-payload-repo/releases/download/payloads-mirror/ps5upload_v14.0.17.elf
-- **Upstream Release Asset:** https://github.com/phantomptr/ps5upload/releases/download/v14.0.17/ps5upload-14.0.17.elf
+- **Direct Download (Mirror):** https://github.com/PSPackForge/ps5-payload-repo/releases/download/payloads-mirror/ps5upload_v14.0.18.elf
+- **Upstream Release Asset:** https://github.com/phantomptr/ps5upload/releases/download/v14.0.18/ps5upload-14.0.18.elf
 
 #### PSPackForge-Helper (PS4) (`v0.5.1`)
 
