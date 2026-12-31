@@ -9,7 +9,7 @@
 
 | Payload | Version | Description | Last Updated | Source | Direct Download |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| **ps5upload** | `v14.0.21` | Fast, reliable transfers from your computer or phone to your PS5 (requires companion app) | `2026-12-31` | [Source](https://github.com/phantomptr/ps5upload/releases) | [Download `.elf`](https://github.com/PSPackForge/ps5-payload-repo/releases/download/payloads-mirror/ps5upload_v14.0.21.elf) |
+| **ps5upload** | `v14.0.22` | Fast, reliable transfers from your computer or phone to your PS5 (requires companion app) | `2026-12-31` | [Source](https://github.com/phantomptr/ps5upload/releases) | [Download `.elf`](https://github.com/PSPackForge/ps5-payload-repo/releases/download/payloads-mirror/ps5upload_v14.0.22.elf) |
 | **zftpd (PS4)** | `v1.9.0` | Zero-copy FTP daemon for jailbroken PS4 consoles (port 2120) | `2026-12-30` | [Source](https://github.com/seregonwar/zftpd/releases) | [Download `.elf`](https://github.com/PSPackForge/ps5-payload-repo/releases/download/payloads-mirror/zftpd-ps4_v1.9.0.elf) |
 | **zftpd** | `v1.9.0` | Zero-copy FTP daemon for jailbroken PS5 consoles (port 2120) | `2026-12-30` | [Source](https://github.com/seregonwar/zftpd/releases) | [Download `.elf`](https://github.com/PSPackForge/ps5-payload-repo/releases/download/payloads-mirror/zftpd_v1.9.0.elf) |
 | **PS5 Web File Manager** | `v1.19` | PS5 file manager with HTTP web UI (port 8888) for copying dumps, uploading/downloading files, and launching payloads | `2026-12-30` | [Source](https://github.com/owendswang/ps5-web-file-manager/releases) | [Download `.elf`](https://github.com/PSPackForge/ps5-payload-repo/releases/download/payloads-mirror/ps5-web-file-manager_v1.19.elf) |
@@ -319,19 +319,19 @@ Lets you sideload system libraries into PS5 games
 
 ### Networking & Servers
 
-#### ps5upload (`v14.0.21`)
+#### ps5upload (`v14.0.22`)
 
 Fast, reliable transfers from your computer or phone to your PS5 (requires companion app)
 
 - **Payload ID:** `ps5upload`
 - **Author:** `phantomptr`
-- **Version:** `v14.0.21`
+- **Version:** `v14.0.22`
 - **Last Updated:** `2026-12-31`
-- **Mirrored Filename:** `ps5upload_v14.0.21.elf`
-- **SHA-256 Checksum:** `390b682c869a2cb849260e53b3c6bfdb977c2f93f4eb5e91f9ef0eb4f804b9f4`
+- **Mirrored Filename:** `ps5upload_v14.0.22.elf`
+- **SHA-256 Checksum:** `f86e3c8f85964f105003bba343457b43890cb2ed99760a65c52ebf49049a49cb`
 - **Source Repository:** https://github.com/phantomptr/ps5upload/releases
-- **Direct Download (Mirror):** https://github.com/PSPackForge/ps5-payload-repo/releases/download/payloads-mirror/ps5upload_v14.0.21.elf
-- **Upstream Release Asset:** https://github.com/phantomptr/ps5upload/releases/download/v14.0.21/ps5upload-14.0.21.elf
+- **Direct Download (Mirror):** https://github.com/PSPackForge/ps5-payload-repo/releases/download/payloads-mirror/ps5upload_v14.0.22.elf
+- **Upstream Release Asset:** https://github.com/phantomptr/ps5upload/releases/download/v14.0.22/ps5upload-14.0.22.elf
 
 #### zftpd (PS4) (`v1.9.0`)
 
