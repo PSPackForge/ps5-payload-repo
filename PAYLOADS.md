@@ -9,7 +9,8 @@
 
 | Payload | Version | Description | Last Updated | Source | Direct Download |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| **ps5upload** | `v14.0.23` | Fast, reliable transfers from your computer or phone to your PS5 (requires companion app) | `2027-01-01` | [Source](https://github.com/phantomptr/ps5upload/releases) | [Download `.elf`](https://github.com/PSPackForge/ps5-payload-repo/releases/download/payloads-mirror/ps5upload_v14.0.23.elf) |
+| **ps5upload** | `v14.0.25` | Fast, reliable transfers from your computer or phone to your PS5 (requires companion app) | `2027-01-01` | [Source](https://github.com/phantomptr/ps5upload/releases) | [Download `.elf`](https://github.com/PSPackForge/ps5-payload-repo/releases/download/payloads-mirror/ps5upload_v14.0.25.elf) |
+| **PS5 Dump Forge** | `v0.7.4` | Converts and edits PS5 game dumps (folders, exFAT, FPKG, archives) with a web UI on port 8095 | `2027-01-01` | [Source](https://github.com/quer3q/ps5-dump-forge/releases) | [Download `.elf`](https://github.com/PSPackForge/ps5-payload-repo/releases/download/payloads-mirror/ps5-dump-forge_v0.7.4.elf) |
 | **kstuff-ng (14.xx)** | `v0.2.0` | Next-generation kstuff payload for jailbroken PS5 consoles (FW 14.xx) | `2026-12-31` | [Source](https://github.com/Fenix46/kstuff-ng-14.xx/releases) | [Download `.elf`](https://github.com/PSPackForge/ps5-payload-repo/releases/download/payloads-mirror/kstuff-ng-14xx_v0.2.0.elf) |
 | **zftpd (PS4)** | `v1.9.0` | Zero-copy FTP daemon for jailbroken PS4 consoles (port 2120) | `2026-12-30` | [Source](https://github.com/seregonwar/zftpd/releases) | [Download `.elf`](https://github.com/PSPackForge/ps5-payload-repo/releases/download/payloads-mirror/zftpd-ps4_v1.9.0.elf) |
 | **zftpd** | `v1.9.0` | Zero-copy FTP daemon for jailbroken PS5 consoles (port 2120) | `2026-12-30` | [Source](https://github.com/seregonwar/zftpd/releases) | [Download `.elf`](https://github.com/PSPackForge/ps5-payload-repo/releases/download/payloads-mirror/zftpd_v1.9.0.elf) |
@@ -19,7 +20,6 @@
 | **PSPackForge-Helper** | `v0.5.1` | PSPackForge companion daemon (port 7773) for HTTP Range Stream & Install, on-console title uninstall, power control, account probing, cross-mount Delete/Copy with cancel, and SHA-256 verification | `2026-12-28` | [Source](https://pspackforge.com) | [Download `.elf`](https://github.com/PSPackForge/ps5-payload-repo/releases/download/payloads-mirror/PSPackForge-Helper_v0.5.1.elf) |
 | **ps5-linux-loader** | `v2.6` | Linux payload implementing HV exploits to run a custom bootloader | `2026-12-28` | [Source](https://github.com/ps5-linux/ps5-linux-loader/releases) | [Download `.elf`](https://github.com/PSPackForge/ps5-payload-repo/releases/download/payloads-mirror/ps5-linux-loader_v2.6.elf) |
 | **RecompStore** | `v4.0.3` | Homebrew app store for jailbroken PS5: installs and updates recompiled game ports, emulators, apps, and tools | `2026-12-27` | [Source](https://github.com/elripalda/RecompStore/releases) | [Download `.elf`](https://github.com/PSPackForge/ps5-payload-repo/releases/download/payloads-mirror/recompstore_v4.0.3.elf) |
-| **PS5 Dump Forge** | `v0.7.3` | Converts and edits PS5 game dumps (folders, exFAT, FPKG, archives) with a web UI on port 8095 | `2026-12-27` | [Source](https://github.com/quer3q/ps5-dump-forge/releases) | [Download `.elf`](https://github.com/PSPackForge/ps5-payload-repo/releases/download/payloads-mirror/ps5-dump-forge_v0.7.3.elf) |
 | **PrefBar** | `v0.4.2` | On-screen performance overlay: FPS, CPU/GPU usage, temperatures, fan speed, and memory | `2026-12-26` | [Source](https://github.com/X1NONs/PrefBar/releases) | [Download `.elf`](https://github.com/PSPackForge/ps5-payload-repo/releases/download/payloads-mirror/prefbar_v0.4.2.elf) |
 | **kstuff-ng** | `v1.06` | Next-generation kstuff payload for jailbroken PS5 consoles (FW 1.00-13.60) | `2026-12-26` | [Source](https://github.com/EchoStretch/kstuff-ng/releases) | [Download `.elf`](https://github.com/PSPackForge/ps5-payload-repo/releases/download/payloads-mirror/kstuff-ng_v1.06.elf) |
 | **PS5 Medic** | `v0.7.1` | System check-up, plain-language diagnosis, and safe repair app with backup and undo for jailbroken PS5 | `2026-12-25` | [Source](https://github.com/strongt1me/ps5-medic-ui-tool/releases) | [Download `.elf`](https://github.com/PSPackForge/ps5-payload-repo/releases/download/payloads-mirror/ps5-medic_v0.7.1.elf) |
@@ -319,19 +319,19 @@ Lets you sideload system libraries into PS5 games
 
 ### Networking & Servers
 
-#### ps5upload (`v14.0.23`)
+#### ps5upload (`v14.0.25`)
 
 Fast, reliable transfers from your computer or phone to your PS5 (requires companion app)
 
 - **Payload ID:** `ps5upload`
 - **Author:** `phantomptr`
-- **Version:** `v14.0.23`
+- **Version:** `v14.0.25`
 - **Last Updated:** `2027-01-01`
-- **Mirrored Filename:** `ps5upload_v14.0.23.elf`
-- **SHA-256 Checksum:** `2cc487c0492fe9c7d3a7ec2a248316f24e576c56d82c7159fcd8e1c21bcf0fae`
+- **Mirrored Filename:** `ps5upload_v14.0.25.elf`
+- **SHA-256 Checksum:** `a44529c230d455c837d1d706c5f3f2ea48ad5a2265906343bb185c9c41b9ec78`
 - **Source Repository:** https://github.com/phantomptr/ps5upload/releases
-- **Direct Download (Mirror):** https://github.com/PSPackForge/ps5-payload-repo/releases/download/payloads-mirror/ps5upload_v14.0.23.elf
-- **Upstream Release Asset:** https://github.com/phantomptr/ps5upload/releases/download/v14.0.23/ps5upload-14.0.23.elf
+- **Direct Download (Mirror):** https://github.com/PSPackForge/ps5-payload-repo/releases/download/payloads-mirror/ps5upload_v14.0.25.elf
+- **Upstream Release Asset:** https://github.com/phantomptr/ps5upload/releases/download/v14.0.25/ps5upload-14.0.25.elf
 
 #### zftpd (PS4) (`v1.9.0`)
 
@@ -591,19 +591,19 @@ Background cooling health monitor comparing fan speed, temperature, and power ag
 
 ### Utilities & Tools
 
-#### PS5 Dump Forge (`v0.7.3`)
+#### PS5 Dump Forge (`v0.7.4`)
 
 Converts and edits PS5 game dumps (folders, exFAT, FPKG, archives) with a web UI on port 8095
 
 - **Payload ID:** `ps5-dump-forge`
 - **Author:** `quer3q`
-- **Version:** `v0.7.3`
-- **Last Updated:** `2026-12-27`
-- **Mirrored Filename:** `ps5-dump-forge_v0.7.3.elf`
-- **SHA-256 Checksum:** `a68ceb3d5f9774c907e95bea5aff601c6c438669f9ebcdf4a7f7ddb1c1e914c8`
+- **Version:** `v0.7.4`
+- **Last Updated:** `2027-01-01`
+- **Mirrored Filename:** `ps5-dump-forge_v0.7.4.elf`
+- **SHA-256 Checksum:** `fd1e790fe693349f082da0985e7df93c4ab446002007ecebde8cc577967cfc88`
 - **Source Repository:** https://github.com/quer3q/ps5-dump-forge/releases
-- **Direct Download (Mirror):** https://github.com/PSPackForge/ps5-payload-repo/releases/download/payloads-mirror/ps5-dump-forge_v0.7.3.elf
-- **Upstream Release Asset:** https://github.com/quer3q/ps5-dump-forge/releases/download/v0.7.3/ps5-dump-forge-0.7.3-ps5.elf
+- **Direct Download (Mirror):** https://github.com/PSPackForge/ps5-payload-repo/releases/download/payloads-mirror/ps5-dump-forge_v0.7.4.elf
+- **Upstream Release Asset:** https://github.com/quer3q/ps5-dump-forge/releases/download/v0.7.4/ps5-dump-forge-0.7.4-ps5.elf
 
 #### PS5 Themes (Stop) (`v2.05`)
 
