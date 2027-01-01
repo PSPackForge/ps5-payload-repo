@@ -9,11 +9,11 @@
 
 | Payload | Version | Description | Last Updated | Source | Direct Download |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| **ps5upload** | `v14.0.22` | Fast, reliable transfers from your computer or phone to your PS5 (requires companion app) | `2026-12-31` | [Source](https://github.com/phantomptr/ps5upload/releases) | [Download `.elf`](https://github.com/PSPackForge/ps5-payload-repo/releases/download/payloads-mirror/ps5upload_v14.0.22.elf) |
+| **ps5upload** | `v14.0.23` | Fast, reliable transfers from your computer or phone to your PS5 (requires companion app) | `2027-01-01` | [Source](https://github.com/phantomptr/ps5upload/releases) | [Download `.elf`](https://github.com/PSPackForge/ps5-payload-repo/releases/download/payloads-mirror/ps5upload_v14.0.23.elf) |
+| **kstuff-ng (14.xx)** | `v0.2.0` | Next-generation kstuff payload for jailbroken PS5 consoles (FW 14.xx) | `2026-12-31` | [Source](https://github.com/Fenix46/kstuff-ng-14.xx/releases) | [Download `.elf`](https://github.com/PSPackForge/ps5-payload-repo/releases/download/payloads-mirror/kstuff-ng-14xx_v0.2.0.elf) |
 | **zftpd (PS4)** | `v1.9.0` | Zero-copy FTP daemon for jailbroken PS4 consoles (port 2120) | `2026-12-30` | [Source](https://github.com/seregonwar/zftpd/releases) | [Download `.elf`](https://github.com/PSPackForge/ps5-payload-repo/releases/download/payloads-mirror/zftpd-ps4_v1.9.0.elf) |
 | **zftpd** | `v1.9.0` | Zero-copy FTP daemon for jailbroken PS5 consoles (port 2120) | `2026-12-30` | [Source](https://github.com/seregonwar/zftpd/releases) | [Download `.elf`](https://github.com/PSPackForge/ps5-payload-repo/releases/download/payloads-mirror/zftpd_v1.9.0.elf) |
 | **PS5 Web File Manager** | `v1.19` | PS5 file manager with HTTP web UI (port 8888) for copying dumps, uploading/downloading files, and launching payloads | `2026-12-30` | [Source](https://github.com/owendswang/ps5-web-file-manager/releases) | [Download `.elf`](https://github.com/PSPackForge/ps5-payload-repo/releases/download/payloads-mirror/ps5-web-file-manager_v1.19.elf) |
-| **kstuff-ng (14.xx)** | `v0.1.9` | Next-generation kstuff payload for jailbroken PS5 consoles (FW 14.xx) | `2026-12-30` | [Source](https://github.com/Fenix46/kstuff-ng-14.xx/releases) | [Download `.elf`](https://github.com/PSPackForge/ps5-payload-repo/releases/download/payloads-mirror/kstuff-ng-14xx_v0.1.9.elf) |
 | **PS5 WebKit Autoloader** | `v0.9.1` | Automated payload loader installer for exploited PS5 consoles (FW 3.00-13.60) | `2026-12-29` | [Source](https://github.com/itsPLK/ps5-webkit-autoloader/releases) | [Download `.elf`](https://github.com/PSPackForge/ps5-payload-repo/releases/download/payloads-mirror/ps5-webkit-autoloader_v0.9.1.elf) |
 | **PSPackForge-Helper (PS4)** | `v0.5.1` | PSPackForge PS4 companion daemon (port 7773) with built-in yield-safe RPI (:12800) compatibility, HTTP Range Stream & Install, on-console title uninstall, power control, account lookup, cross-mount Delete/Copy with cancel, and SHA-256 verification | `2026-12-28` | [Source](https://pspackforge.com) | [Download `.elf`](https://github.com/PSPackForge/ps5-payload-repo/releases/download/payloads-mirror/PSPackForge-Helper-PS4_v0.5.1.elf) |
 | **PSPackForge-Helper** | `v0.5.1` | PSPackForge companion daemon (port 7773) for HTTP Range Stream & Install, on-console title uninstall, power control, account probing, cross-mount Delete/Copy with cancel, and SHA-256 verification | `2026-12-28` | [Source](https://pspackforge.com) | [Download `.elf`](https://github.com/PSPackForge/ps5-payload-repo/releases/download/payloads-mirror/PSPackForge-Helper_v0.5.1.elf) |
@@ -61,19 +61,19 @@
 
 ### System & Jailbreak
 
-#### kstuff-ng (14.xx) (`v0.1.9`)
+#### kstuff-ng (14.xx) (`v0.2.0`)
 
 Next-generation kstuff payload for jailbroken PS5 consoles (FW 14.xx)
 
 - **Payload ID:** `kstuff-ng-14xx`
 - **Author:** `Fenix46`
-- **Version:** `v0.1.9`
-- **Last Updated:** `2026-12-30`
-- **Mirrored Filename:** `kstuff-ng-14xx_v0.1.9.elf`
-- **SHA-256 Checksum:** `c5bcd8141fb73ff896644a597ef502380f4c5a3631ca7032f7b27b13a111117b`
+- **Version:** `v0.2.0`
+- **Last Updated:** `2026-12-31`
+- **Mirrored Filename:** `kstuff-ng-14xx_v0.2.0.elf`
+- **SHA-256 Checksum:** `07805360bf759b0761520ba1f90ba7e32347a8776b5739edc49318e1af162e68`
 - **Source Repository:** https://github.com/Fenix46/kstuff-ng-14.xx/releases
-- **Direct Download (Mirror):** https://github.com/PSPackForge/ps5-payload-repo/releases/download/payloads-mirror/kstuff-ng-14xx_v0.1.9.elf
-- **Upstream Release Asset:** https://github.com/Fenix46/kstuff-ng-14.xx/releases/download/v0.1.9/kstuff.elf
+- **Direct Download (Mirror):** https://github.com/PSPackForge/ps5-payload-repo/releases/download/payloads-mirror/kstuff-ng-14xx_v0.2.0.elf
+- **Upstream Release Asset:** https://github.com/Fenix46/kstuff-ng-14.xx/releases/download/v0.2.0/kstuff.elf
 
 #### kstuff-ng (`v1.06`)
 
@@ -319,19 +319,19 @@ Lets you sideload system libraries into PS5 games
 
 ### Networking & Servers
 
-#### ps5upload (`v14.0.22`)
+#### ps5upload (`v14.0.23`)
 
 Fast, reliable transfers from your computer or phone to your PS5 (requires companion app)
 
 - **Payload ID:** `ps5upload`
 - **Author:** `phantomptr`
-- **Version:** `v14.0.22`
-- **Last Updated:** `2026-12-31`
-- **Mirrored Filename:** `ps5upload_v14.0.22.elf`
-- **SHA-256 Checksum:** `f86e3c8f85964f105003bba343457b43890cb2ed99760a65c52ebf49049a49cb`
+- **Version:** `v14.0.23`
+- **Last Updated:** `2027-01-01`
+- **Mirrored Filename:** `ps5upload_v14.0.23.elf`
+- **SHA-256 Checksum:** `2cc487c0492fe9c7d3a7ec2a248316f24e576c56d82c7159fcd8e1c21bcf0fae`
 - **Source Repository:** https://github.com/phantomptr/ps5upload/releases
-- **Direct Download (Mirror):** https://github.com/PSPackForge/ps5-payload-repo/releases/download/payloads-mirror/ps5upload_v14.0.22.elf
-- **Upstream Release Asset:** https://github.com/phantomptr/ps5upload/releases/download/v14.0.22/ps5upload-14.0.22.elf
+- **Direct Download (Mirror):** https://github.com/PSPackForge/ps5-payload-repo/releases/download/payloads-mirror/ps5upload_v14.0.23.elf
+- **Upstream Release Asset:** https://github.com/phantomptr/ps5upload/releases/download/v14.0.23/ps5upload-14.0.23.elf
 
 #### zftpd (PS4) (`v1.9.0`)
 
