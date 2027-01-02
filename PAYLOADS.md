@@ -9,6 +9,8 @@
 
 | Payload | Version | Description | Last Updated | Source | Direct Download |
 | :--- | :--- | :--- | :--- | :--- | :--- |
+| **nexHEN (PS4)** | `v2.00` | Homebrew enabler for jailbroken PS4 consoles with built-in plugins and utilities | `2027-01-02` | [Source](https://github.com/ItsJokerZz/nexHEN/releases) | [Download `.elf`](https://github.com/PSPackForge/ps5-payload-repo/releases/download/payloads-mirror/nexhen-ps4_v2.00.elf) |
+| **nexHEN** | `v2.00` | Homebrew enabler for jailbroken PS5 consoles with built-in plugins and utilities | `2027-01-02` | [Source](https://github.com/ItsJokerZz/nexHEN/releases) | [Download `.elf`](https://github.com/PSPackForge/ps5-payload-repo/releases/download/payloads-mirror/nexhen_v2.00.elf) |
 | **ps5upload** | `v14.0.26` | Fast, reliable transfers from your computer or phone to your PS5 (requires companion app) | `2027-01-01` | [Source](https://github.com/phantomptr/ps5upload/releases) | [Download `.elf`](https://github.com/PSPackForge/ps5-payload-repo/releases/download/payloads-mirror/ps5upload_v14.0.26.elf) |
 | **PS5 Dump Forge** | `v0.7.4` | Converts and edits PS5 game dumps (folders, exFAT, FPKG, archives) with a web UI on port 8095 | `2027-01-01` | [Source](https://github.com/quer3q/ps5-dump-forge/releases) | [Download `.elf`](https://github.com/PSPackForge/ps5-payload-repo/releases/download/payloads-mirror/ps5-dump-forge_v0.7.4.elf) |
 | **kstuff-ng (14.xx)** | `v0.2.0` | Next-generation kstuff payload for jailbroken PS5 consoles (FW 14.xx) | `2026-12-31` | [Source](https://github.com/Fenix46/kstuff-ng-14.xx/releases) | [Download `.elf`](https://github.com/PSPackForge/ps5-payload-repo/releases/download/payloads-mirror/kstuff-ng-14xx_v0.2.0.elf) |
@@ -24,8 +26,6 @@
 | **kstuff-ng** | `v1.06` | Next-generation kstuff payload for jailbroken PS5 consoles (FW 1.00-13.60) | `2026-12-26` | [Source](https://github.com/EchoStretch/kstuff-ng/releases) | [Download `.elf`](https://github.com/PSPackForge/ps5-payload-repo/releases/download/payloads-mirror/kstuff-ng_v1.06.elf) |
 | **PS5 Medic** | `v0.7.1` | System check-up, plain-language diagnosis, and safe repair app with backup and undo for jailbroken PS5 | `2026-12-25` | [Source](https://github.com/strongt1me/ps5-medic-ui-tool/releases) | [Download `.elf`](https://github.com/PSPackForge/ps5-payload-repo/releases/download/payloads-mirror/ps5-medic_v0.7.1.elf) |
 | **ps5-discord-ng** | `1.0.7` | Native Discord Game Base voice chat and Go Live streaming (up to 4K60) on jailbroken PS5 with no PSN required (FW 11.00-13.60) | `2026-12-25` | [Source](https://github.com/geodox/ps5-discord-ng/releases) | [Download `.elf`](https://github.com/PSPackForge/ps5-payload-repo/releases/download/payloads-mirror/ps5-discord-ng_1.0.7.elf) |
-| **nexHEN (PS4)** | `v1.50` | Homebrew enabler for jailbroken PS4 consoles with built-in plugins and utilities | `2026-12-25` | [Source](https://github.com/ItsJokerZz/nexHEN/releases) | [Download `.elf`](https://github.com/PSPackForge/ps5-payload-repo/releases/download/payloads-mirror/nexhen-ps4_v1.50.elf) |
-| **nexHEN** | `v1.50` | Homebrew enabler for jailbroken PS5 consoles with built-in plugins and utilities | `2026-12-25` | [Source](https://github.com/ItsJokerZz/nexHEN/releases) | [Download `.elf`](https://github.com/PSPackForge/ps5-payload-repo/releases/download/payloads-mirror/nexhen_v1.50.elf) |
 | **ps5-ddd-bypass** | `v1.0.0` | Bypass the detachable disc drive pairing requirement on PS5 firmware 7.00-13.60 | `2026-12-24` | [Source](https://github.com/Gl0ttis/ps5-ddd-bypass/releases) | [Download `.elf`](https://github.com/PSPackForge/ps5-payload-repo/releases/download/payloads-mirror/ps5-ddd-bypass_v1.0.0.elf) |
 | **nanoDNS (PS4)** | `0.4a` | Local DNS proxy server for PS4 | `2026-12-24` | [Source](https://github.com/drakmor/nanoDNS/releases) | [Download `.elf`](https://github.com/PSPackForge/ps5-payload-repo/releases/download/payloads-mirror/nanodns-ps4_0.4a.elf) |
 | **nanoDNS** | `0.4a` | Local DNS proxy server for PS5 | `2026-12-24` | [Source](https://github.com/drakmor/nanoDNS/releases) | [Download `.elf`](https://github.com/PSPackForge/ps5-payload-repo/releases/download/payloads-mirror/nanodns_0.4a.elf) |
@@ -61,6 +61,34 @@
 
 ### System & Jailbreak
 
+#### nexHEN (PS4) (`v2.00`)
+
+Homebrew enabler for jailbroken PS4 consoles with built-in plugins and utilities
+
+- **Payload ID:** `nexhen-ps4`
+- **Author:** `ItsJokerZz`
+- **Version:** `v2.00`
+- **Last Updated:** `2027-01-02`
+- **Mirrored Filename:** `nexhen-ps4_v2.00.elf`
+- **SHA-256 Checksum:** `f840b4c615c1c63ec1e13cf3b6c75137a3621183a8fbfae91644f2cd023a3b6a`
+- **Source Repository:** https://github.com/ItsJokerZz/nexHEN/releases
+- **Direct Download (Mirror):** https://github.com/PSPackForge/ps5-payload-repo/releases/download/payloads-mirror/nexhen-ps4_v2.00.elf
+- **Upstream Release Asset:** https://github.com/ItsJokerZz/nexHEN/releases/download/v2.00/nexHEN-PS4.elf
+
+#### nexHEN (`v2.00`)
+
+Homebrew enabler for jailbroken PS5 consoles with built-in plugins and utilities
+
+- **Payload ID:** `nexhen`
+- **Author:** `ItsJokerZz`
+- **Version:** `v2.00`
+- **Last Updated:** `2027-01-02`
+- **Mirrored Filename:** `nexhen_v2.00.elf`
+- **SHA-256 Checksum:** `68c074a08ac87c850c8e875e790798c7efc0d2e5a5e39e26e298f558e4e0aa8e`
+- **Source Repository:** https://github.com/ItsJokerZz/nexHEN/releases
+- **Direct Download (Mirror):** https://github.com/PSPackForge/ps5-payload-repo/releases/download/payloads-mirror/nexhen_v2.00.elf
+- **Upstream Release Asset:** https://github.com/ItsJokerZz/nexHEN/releases/download/v2.00/nexHEN-PS5.elf
+
 #### kstuff-ng (14.xx) (`v0.2.0`)
 
 Next-generation kstuff payload for jailbroken PS5 consoles (FW 14.xx)
@@ -88,34 +116,6 @@ Next-generation kstuff payload for jailbroken PS5 consoles (FW 1.00-13.60)
 - **Source Repository:** https://github.com/EchoStretch/kstuff-ng/releases
 - **Direct Download (Mirror):** https://github.com/PSPackForge/ps5-payload-repo/releases/download/payloads-mirror/kstuff-ng_v1.06.elf
 - **Upstream Release Asset:** https://github.com/EchoStretch/kstuff-ng/releases/download/v1.06/kstuff.elf
-
-#### nexHEN (PS4) (`v1.50`)
-
-Homebrew enabler for jailbroken PS4 consoles with built-in plugins and utilities
-
-- **Payload ID:** `nexhen-ps4`
-- **Author:** `ItsJokerZz`
-- **Version:** `v1.50`
-- **Last Updated:** `2026-12-25`
-- **Mirrored Filename:** `nexhen-ps4_v1.50.elf`
-- **SHA-256 Checksum:** `a8630dcc7d72191fd598a46402e600adb823461d4195cd947c1ebce933508a90`
-- **Source Repository:** https://github.com/ItsJokerZz/nexHEN/releases
-- **Direct Download (Mirror):** https://github.com/PSPackForge/ps5-payload-repo/releases/download/payloads-mirror/nexhen-ps4_v1.50.elf
-- **Upstream Release Asset:** https://github.com/ItsJokerZz/nexHEN/releases/download/v1.50/nexHEN-PS4.elf
-
-#### nexHEN (`v1.50`)
-
-Homebrew enabler for jailbroken PS5 consoles with built-in plugins and utilities
-
-- **Payload ID:** `nexhen`
-- **Author:** `ItsJokerZz`
-- **Version:** `v1.50`
-- **Last Updated:** `2026-12-25`
-- **Mirrored Filename:** `nexhen_v1.50.elf`
-- **SHA-256 Checksum:** `90696a2dbda2ba57f0bdc970d88da053cec2b0da5e3f30972ebf9c6ad87caf04`
-- **Source Repository:** https://github.com/ItsJokerZz/nexHEN/releases
-- **Direct Download (Mirror):** https://github.com/PSPackForge/ps5-payload-repo/releases/download/payloads-mirror/nexhen_v1.50.elf
-- **Upstream Release Asset:** https://github.com/ItsJokerZz/nexHEN/releases/download/v1.50/nexHEN-PS5.elf
 
 #### ps5-ddd-bypass (`v1.0.0`)
 

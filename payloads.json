@@ -3,6 +3,34 @@
   "icons_url": "icons.json",
   "payloads": [
     {
+      "id": "nexhen-ps4",
+      "name": "nexHEN (PS4)",
+      "filename": "nexhen-ps4_v2.00.elf",
+      "url": "https://github.com/PSPackForge/ps5-payload-repo/releases/download/payloads-mirror/nexhen-ps4_v2.00.elf",
+      "version": "v2.00",
+      "last_update": "2027-01-02",
+      "checksum": "f840b4c615c1c63ec1e13cf3b6c75137a3621183a8fbfae91644f2cd023a3b6a",
+      "category": "System & Jailbreak",
+      "description": "Homebrew enabler for jailbroken PS4 consoles with built-in plugins and utilities",
+      "author": "ItsJokerZz",
+      "source": "https://github.com/ItsJokerZz/nexHEN/releases",
+      "source_direct": "https://github.com/ItsJokerZz/nexHEN/releases/download/v2.00/nexHEN-PS4.elf"
+    },
+    {
+      "id": "nexhen",
+      "name": "nexHEN",
+      "filename": "nexhen_v2.00.elf",
+      "url": "https://github.com/PSPackForge/ps5-payload-repo/releases/download/payloads-mirror/nexhen_v2.00.elf",
+      "version": "v2.00",
+      "last_update": "2027-01-02",
+      "checksum": "68c074a08ac87c850c8e875e790798c7efc0d2e5a5e39e26e298f558e4e0aa8e",
+      "category": "System & Jailbreak",
+      "description": "Homebrew enabler for jailbroken PS5 consoles with built-in plugins and utilities",
+      "author": "ItsJokerZz",
+      "source": "https://github.com/ItsJokerZz/nexHEN/releases",
+      "source_direct": "https://github.com/ItsJokerZz/nexHEN/releases/download/v2.00/nexHEN-PS5.elf"
+    },
+    {
       "id": "ps5upload",
       "name": "ps5upload",
       "filename": "ps5upload_v14.0.26.elf",
@@ -224,34 +252,6 @@
       "source": "https://github.com/geodox/ps5-discord-ng/releases",
       "source_direct": "https://github.com/geodox/ps5-discord-ng/releases/download/1.0.7/ps5-discord-ng.elf",
       "icon_key": "0fa1d61fee19d5e98c4fa19a102dbb91d660dd3f103056e18709b061d07a11b8"
-    },
-    {
-      "id": "nexhen-ps4",
-      "name": "nexHEN (PS4)",
-      "filename": "nexhen-ps4_v1.50.elf",
-      "url": "https://github.com/PSPackForge/ps5-payload-repo/releases/download/payloads-mirror/nexhen-ps4_v1.50.elf",
-      "version": "v1.50",
-      "last_update": "2026-12-25",
-      "checksum": "a8630dcc7d72191fd598a46402e600adb823461d4195cd947c1ebce933508a90",
-      "category": "System & Jailbreak",
-      "description": "Homebrew enabler for jailbroken PS4 consoles with built-in plugins and utilities",
-      "author": "ItsJokerZz",
-      "source": "https://github.com/ItsJokerZz/nexHEN/releases",
-      "source_direct": "https://github.com/ItsJokerZz/nexHEN/releases/download/v1.50/nexHEN-PS4.elf"
-    },
-    {
-      "id": "nexhen",
-      "name": "nexHEN",
-      "filename": "nexhen_v1.50.elf",
-      "url": "https://github.com/PSPackForge/ps5-payload-repo/releases/download/payloads-mirror/nexhen_v1.50.elf",
-      "version": "v1.50",
-      "last_update": "2026-12-25",
-      "checksum": "90696a2dbda2ba57f0bdc970d88da053cec2b0da5e3f30972ebf9c6ad87caf04",
-      "category": "System & Jailbreak",
-      "description": "Homebrew enabler for jailbroken PS5 consoles with built-in plugins and utilities",
-      "author": "ItsJokerZz",
-      "source": "https://github.com/ItsJokerZz/nexHEN/releases",
-      "source_direct": "https://github.com/ItsJokerZz/nexHEN/releases/download/v1.50/nexHEN-PS5.elf"
     },
     {
       "id": "ps5-ddd-bypass",
